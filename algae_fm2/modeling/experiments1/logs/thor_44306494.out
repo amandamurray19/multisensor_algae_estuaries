@@ -1,0 +1,10 @@
+Starting job on dcc-carlsonlab-gpu-ferc-s-h36-23
+Time: Wed Mar 18 02:39:23 PM EDT 2026
+Using python: /hpc/dctrl/alm75/storage/conda_envs/thor/bin/python
+True
+NVIDIA GeForce RTX 2080 Ti
+tensor([1.], device='cuda:0')
+Using device: cuda
+Train size: 2922
+Val size: 643
+Finished at: Wed Mar 18 02:41:39 PM EDT 2026

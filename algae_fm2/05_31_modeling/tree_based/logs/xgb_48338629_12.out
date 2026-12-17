@@ -1,0 +1,5 @@
+Starting task 12 on dcc-carlsonlab-gpu-ferc-s-h36-15
+Time: Tue Jun 16 02:12:48 PM EDT 2026
+Input: /hpc/home/alm75/ondemand/algae_fm2/05_31_modeling/tree_based/embeddings_10pct_proposalC.csv
+Using python: /hpc/dctrl/alm75/storage/conda_envs/thor/bin/python
+Finished at: Tue Jun 16 02:12:50 PM EDT 2026

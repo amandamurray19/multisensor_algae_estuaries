@@ -1,0 +1,125 @@
+Got token (len) — 2518
+Running with 6 parallel workers — total rows: 31
+[4] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/4  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(27a37431-c6db-39bf-860c-bb1113ce9955)/$value)
+[1] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/1  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(df6622a5-ea0c-3f6c-bce0-33dce67ed23c)/$value)
+[3] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/3  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(337a2ea3-67f9-4a64-a463-797122fac9a4)/$value)
+[2] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/2  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(0e1a6193-f36e-44f8-9f86-389e9d2aa9fa)/$value)
+[6] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/6  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(56d21e88-2308-439b-b6f6-b8a083f55a03)/$value)
+[5] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/5  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(6b9af159-900b-3b82-9ec0-41148abae57b)/$value)
+[4] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/4/S3B_OL_1_EFR____20250704T154023_20250704T154323_20250705T154730_0179_108_225_2340_ESA_O_NT_004.zip — Content-Type: application/zip
+[4] Done — downloaded 1 files into /work/alm75/algae_052826/missingness/sentinel_3_official/4
+[7] STAC search failed: 500 Internal Server Error
+[7] Body (first 800 chars): {"code":"ConnectionDoesNotExistError","description":"connection was closed in the middle of operation"}
+[8] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/8  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(6793bd33-a6d8-306c-9dbc-a34a609968bb)/$value)
+[1] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/1/S3B_OL_1_EFR____20250701T151756_20250701T152056_20250702T160329_0179_108_182_2340_ESA_O_NT_004.zip — Content-Type: application/zip
+[1] Done — downloaded 1 files into /work/alm75/algae_052826/missingness/sentinel_3_official/1
+[9] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/9  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(674faa93-e6d3-3ac6-8378-71be2849a08a)/$value)
+[3] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/3/S3A_OL_1_EFR____20250703T150417_20250703T150717_20250704T155404_0179_127_353_2340_PS1_O_NT_004.zip — Content-Type: application/zip
+[3] Done — downloaded 1 files into /work/alm75/algae_052826/missingness/sentinel_3_official/3
+[10] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/10  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(b6b7ed6b-7489-448b-b3e5-c5e9f330e018)/$value)
+[2] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/2/S3A_OL_1_EFR____20250702T153028_20250702T153328_20250703T162235_0179_127_339_2340_PS1_O_NT_004.zip — Content-Type: application/zip
+[2] Downloading item 1 -> /work/alm75/algae_052826/missingness/sentinel_3_official/2  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(de859a1e-8725-34e8-b309-5576606bceaf)/$value)
+[6] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/6/S3A_OL_1_EFR____20250706T152643_20250706T152943_20250707T161033_0179_128_011_2340_PS1_O_NT_004.zip — Content-Type: application/zip
+[6] Downloading item 1 -> /work/alm75/algae_052826/missingness/sentinel_3_official/6  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(23a272ee-e9d3-3cd7-b719-40edfe0a5e09)/$value)
+[5] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/5/S3B_OL_1_EFR____20250705T151413_20250705T151713_20250706T150609_0179_108_239_2340_ESA_O_NT_004.zip — Content-Type: application/zip
+[5] Done — downloaded 1 files into /work/alm75/algae_052826/missingness/sentinel_3_official/5
+[11] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/11  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(689c033e-4f81-4a90-8685-09fa1d6b9412)/$value)
+[8] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/8/S3B_OL_1_EFR____20250708T153639_20250708T153939_20250709T164124_0179_108_282_2340_ESA_O_NT_004.zip — Content-Type: application/zip
+[8] Done — downloaded 1 files into /work/alm75/algae_052826/missingness/sentinel_3_official/8
+[12] STAC search failed: 500 Internal Server Error
+[12] Body (first 800 chars): {"code":"ConnectionDoesNotExistError","description":"connection was closed in the middle of operation"}
+[13] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/13  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(c5c253fb-85d8-467e-afe8-6be445d20862)/$value)
+[9] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/9/S3B_OL_1_EFR____20250709T151029_20250709T151329_20250710T154532_0179_108_296_2340_ESA_O_NT_004.zip — Content-Type: application/zip
+[9] Done — downloaded 1 files into /work/alm75/algae_052826/missingness/sentinel_3_official/9
+[14] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/14  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(1d97537e-d9b3-4717-b970-f79889b21075)/$value)
+[10] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/10/S3A_OL_1_EFR____20250710T152258_20250710T152558_20250711T161029_0179_128_068_2340_PS1_O_NT_004.zip — Content-Type: application/zip
+[10] Done — downloaded 1 files into /work/alm75/algae_052826/missingness/sentinel_3_official/10
+[15] STAC search failed: 500 Internal Server Error
+[15] Body (first 800 chars): {"code":"ConnectionDoesNotExistError","description":"connection was closed in the middle of operation"}
+[16] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/16  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(09be169c-332e-3245-938e-8cbd9f7c908f)/$value)
+[2] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/2/S3B_OL_1_EFR____20250702T145146_20250702T145446_20250703T153350_0179_108_196_2340_ESA_O_NT_004.zip — Content-Type: application/zip
+[2] Done — downloaded 2 files into /work/alm75/algae_052826/missingness/sentinel_3_official/2
+[6] Received 401 — refreshing token and retrying item 1
+[11] Received 401 — refreshing token and retrying item 0
+[13] Received 401 — refreshing token and retrying item 0
+[11] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/11  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(689c033e-4f81-4a90-8685-09fa1d6b9412)/$value)
+[14] Received 401 — refreshing token and retrying item 0
+[13] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/13  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(c5c253fb-85d8-467e-afe8-6be445d20862)/$value)
+[16] Received 401 — refreshing token and retrying item 0
+[14] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/14  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(1d97537e-d9b3-4717-b970-f79889b21075)/$value)
+[16] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/16  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(09be169c-332e-3245-938e-8cbd9f7c908f)/$value)
+[6] Downloading item 1 -> /work/alm75/algae_052826/missingness/sentinel_3_official/6  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(23a272ee-e9d3-3cd7-b719-40edfe0a5e09)/$value)
+[17] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/17  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(22c009ae-2e8e-48e5-b32f-6250517f63e7)/$value)
+[11] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/11/S3A_OL_1_EFR____20250711T145648_20250711T145948_20250712T154727_0179_128_082_2340_PS1_O_NT_004.zip — Content-Type: application/zip
+[11] Done — downloaded 1 files into /work/alm75/algae_052826/missingness/sentinel_3_official/11
+[18] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/18  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(a9db9e3b-bc9e-4e51-999f-9146a694852f)/$value)
+[13] Unexpected error for https://download.dataspace.copernicus.eu/odata/v1/Products(c5c253fb-85d8-467e-afe8-6be445d20862)/$value: HTTPSConnectionPool(host='download.dataspace.copernicus.eu', port=443): Read timed out. (read timeout=300)
+[13] Downloading item 1 -> /work/alm75/algae_052826/missingness/sentinel_3_official/13  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(a86d7114-bd97-38e8-9564-394a2f11aefa)/$value)
+[14] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/14/S3A_OL_1_EFR____20250714T151915_20250714T152215_20250715T160959_0180_128_125_2340_PS1_O_NT_004.zip — Content-Type: application/zip
+[14] Done — downloaded 1 files into /work/alm75/algae_052826/missingness/sentinel_3_official/14
+[19] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/19  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(0dbdc5e6-3caa-46f7-a073-db03e5cf8173)/$value)
+[16] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/16/S3B_OL_1_EFR____20250716T152911_20250716T153211_20250717T160617_0179_109_011_2340_ESA_O_NT_004.zip — Content-Type: application/zip
+[16] Done — downloaded 1 files into /work/alm75/algae_052826/missingness/sentinel_3_official/16
+[6] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/6/S3B_OL_1_EFR____20250706T144802_20250706T145102_20250707T162425_0179_108_253_2340_ESA_O_NT_004.zip — Content-Type: application/zip
+[6] Done — downloaded 2 files into /work/alm75/algae_052826/missingness/sentinel_3_official/6
+[17] Received 401 — refreshing token and retrying item 0
+[18] Received 401 — refreshing token and retrying item 0
+[17] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/17  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(22c009ae-2e8e-48e5-b32f-6250517f63e7)/$value)
+[18] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/18  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(a9db9e3b-bc9e-4e51-999f-9146a694852f)/$value)
+Row task error: HTTPSConnectionPool(host='stac.dataspace.copernicus.eu', port=443): Read timed out. (read timeout=60)
+[21] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/21  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(e34f255b-fd5e-4e0d-b785-9a6775e6a09a)/$value)
+[22] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/22  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(f22b7093-7784-4076-b7fa-dc6938a8d8f3)/$value)
+[13] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/13/S3B_OL_1_EFR____20250713T150644_20250713T150944_20250714T162026_0180_108_353_2340_ESA_O_NT_004.zip — Content-Type: application/zip
+[19] Received 401 — refreshing token and retrying item 0
+[13] Done — downloaded 1 files into /work/alm75/algae_052826/missingness/sentinel_3_official/13
+[23] No STAC items found for 36.0558,-76.6104 on 2025-07-23
+[19] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/19  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(0dbdc5e6-3caa-46f7-a073-db03e5cf8173)/$value)
+[24] Done — downloaded 0 files into /work/alm75/algae_052826/missingness/sentinel_3_official/24
+[25] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/25  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(8cae6e6f-db6f-405e-8f11-c54760fa9a81)/$value)
+[17] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/17/S3A_OL_1_EFR____20250717T154142_20250717T154442_20250718T163545_0180_128_168_2340_PS1_O_NT_004.zip — Content-Type: application/zip
+[17] Downloading item 1 -> /work/alm75/algae_052826/missingness/sentinel_3_official/17  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(0929fe88-ac4f-37af-b8a7-47b0c9c1f175)/$value)
+[18] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/18/S3A_OL_1_EFR____20250718T151531_20250718T151831_20250719T160316_0179_128_182_2340_PS1_O_NT_004.zip — Content-Type: application/zip
+[21] Received 401 — refreshing token and retrying item 0
+[18] Done — downloaded 1 files into /work/alm75/algae_052826/missingness/sentinel_3_official/18
+[21] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/21  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(e34f255b-fd5e-4e0d-b785-9a6775e6a09a)/$value)
+[26] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/26  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(7a87f60c-1495-46a9-baa2-fe348334ca55)/$value)
+[22] Unexpected error for https://download.dataspace.copernicus.eu/odata/v1/Products(f22b7093-7784-4076-b7fa-dc6938a8d8f3)/$value: HTTPSConnectionPool(host='download.dataspace.copernicus.eu', port=443): Read timed out. (read timeout=300)
+[22] Done — downloaded 0 files into /work/alm75/algae_052826/missingness/sentinel_3_official/22
+[27] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/27  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(691c624b-6c33-33b8-b62a-086de4cbdb7a)/$value)
+[19] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/19/S3A_OL_1_EFR____20250719T144920_20250719T145220_20250720T153708_0180_128_196_2340_PS1_O_NT_004.zip — Content-Type: application/zip
+[19] Done — downloaded 1 files into /work/alm75/algae_052826/missingness/sentinel_3_official/19
+[25] Received 401 — refreshing token and retrying item 0
+[25] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/25  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(8cae6e6f-db6f-405e-8f11-c54760fa9a81)/$value)
+[28] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/28  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(9c6a9c2c-7172-3e27-9067-e7cc829df661)/$value)
+[17] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/17/S3B_OL_1_EFR____20250717T150300_20250717T150600_20250718T153908_0180_109_025_2340_ESA_O_NT_004.zip — Content-Type: application/zip
+[17] Done — downloaded 2 files into /work/alm75/algae_052826/missingness/sentinel_3_official/17
+[29] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/29  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(40417b41-847e-43e8-b91c-1f836d28e346)/$value)
+[21] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/21/S3A_OL_1_EFR____20250721T153757_20250721T154057_20250722T162701_0179_128_225_2340_PS1_O_NT_004.zip — Content-Type: application/zip
+[21] Downloading item 1 -> /work/alm75/algae_052826/missingness/sentinel_3_official/21  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(c2bf5511-6af0-3551-9815-c2617e6a8b89)/$value)
+[26] Unexpected error for https://download.dataspace.copernicus.eu/odata/v1/Products(7a87f60c-1495-46a9-baa2-fe348334ca55)/$value: HTTPSConnectionPool(host='download.dataspace.copernicus.eu', port=443): Read timed out. (read timeout=300)
+[26] Done — downloaded 0 files into /work/alm75/algae_052826/missingness/sentinel_3_official/26
+[27] Received 401 — refreshing token and retrying item 0
+[27] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/27  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(691c624b-6c33-33b8-b62a-086de4cbdb7a)/$value)
+[30] Done — downloaded 0 files into /work/alm75/algae_052826/missingness/sentinel_3_official/30
+[31] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/31  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(9cf0188d-3f6a-3675-b5bf-226381a81b03)/$value)
+[25] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/25/S3A_OL_1_EFR____20250725T153413_20250725T153713_20250726T162013_0179_128_282_2340_PS1_O_NT_004.zip — Content-Type: application/zip
+[25] Downloading item 1 -> /work/alm75/algae_052826/missingness/sentinel_3_official/25  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(f788e7f4-4e92-3b4e-8f28-2bdc74087a2e)/$value)
+[28] Unexpected error for https://download.dataspace.copernicus.eu/odata/v1/Products(9c6a9c2c-7172-3e27-9067-e7cc829df661)/$value: HTTPSConnectionPool(host='download.dataspace.copernicus.eu', port=443): Read timed out. (read timeout=300)
+[28] Done — downloaded 0 files into /work/alm75/algae_052826/missingness/sentinel_3_official/28
+[29] Received 401 — refreshing token and retrying item 0
+[29] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/29  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(40417b41-847e-43e8-b91c-1f836d28e346)/$value)
+[21] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/21/S3B_OL_1_EFR____20250721T145915_20250721T150215_20250722T162633_0179_109_082_2340_ESA_O_NT_004.zip — Content-Type: application/zip
+[21] Done — downloaded 2 files into /work/alm75/algae_052826/missingness/sentinel_3_official/21
+[27] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/27/S3B_OL_1_EFR____20250727T154408_20250727T154708_20250728T172157_0179_109_168_2340_ESA_O_NT_004.zip — Content-Type: application/zip
+[27] Done — downloaded 1 files into /work/alm75/algae_052826/missingness/sentinel_3_official/27
+[31] Received 401 — refreshing token and retrying item 0
+[31] Downloading item 0 -> /work/alm75/algae_052826/missingness/sentinel_3_official/31  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(9cf0188d-3f6a-3675-b5bf-226381a81b03)/$value)
+[25] Unexpected error for https://download.dataspace.copernicus.eu/odata/v1/Products(f788e7f4-4e92-3b4e-8f28-2bdc74087a2e)/$value: HTTPSConnectionPool(host='download.dataspace.copernicus.eu', port=443): Read timed out. (read timeout=300)
+[25] Done — downloaded 1 files into /work/alm75/algae_052826/missingness/sentinel_3_official/25
+[29] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/29/S3A_OL_1_EFR____20250729T153028_20250729T153328_20250730T161729_0179_128_339_2340_PS1_O_NT_004.zip — Content-Type: application/zip
+[29] Downloading item 1 -> /work/alm75/algae_052826/missingness/sentinel_3_official/29  (href: https://download.dataspace.copernicus.eu/odata/v1/Products(33c6d527-984a-34e0-9437-c6728c776578)/$value)
+[31] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/31/S3B_OL_1_EFR____20250731T154024_20250731T154324_20250801T161839_0179_109_225_2340_ESA_O_NT_004.zip — Content-Type: application/zip
+[31] Done — downloaded 1 files into /work/alm75/algae_052826/missingness/sentinel_3_official/31
+[29] Saved -> /work/alm75/algae_052826/missingness/sentinel_3_official/29/S3B_OL_1_EFR____20250729T145147_20250729T145447_20250730T154532_0179_109_196_2340_ESA_O_NT_004.zip — Content-Type: application/zip
+[29] Done — downloaded 2 files into /work/alm75/algae_052826/missingness/sentinel_3_official/29
+Done — processed 30, skipped 0 (of 31 rows)

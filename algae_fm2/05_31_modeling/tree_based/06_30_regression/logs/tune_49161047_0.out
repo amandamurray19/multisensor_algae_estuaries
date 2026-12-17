@@ -1,0 +1,17 @@
+Starting task 0 on dcc-core-ferc-u-ab39-5-7
+Time: Wed Jul  1 05:02:31 PM EDT 2026
+Target: cell_count_log_fin
+Data path: /hpc/home/alm75/ondemand/algae_fm2/05_31_modeling/tree_based/embeddings_50pct_proposalB_3.csv
+Using python: /hpc/dctrl/alm75/storage/conda_envs/thor/bin/python
+Target: cell_count_log_fin
+Rows with target: 3260 / 4971
+
+Best trial: 293
+Best combined score: 3.2170
+  OOF RMSE: 3.1158
+  OOF R2:   0.1918
+  Mean region RMSE: 3.3182
+Best params: {'n_estimators': 1427, 'learning_rate': 0.007106930248392571, 'max_depth': 8, 'min_child_weight': 32, 'subsample': 0.5792009057054553, 'colsample_bytree': 0.7119177821924373, 'reg_alpha': 7.92611534056583, 'reg_lambda': 4.612848615061199, 'gamma': 0.11671168378163718, 'max_bin': 221, 'bef_weight': 0.9207323901685959, 'balance_power': 0.08391500071210072, 'weight_cap': 2.0543614185487624}
+Saved OOF predictions (2299 rows) → /hpc/home/alm75/ondemand/algae_fm2/05_31_modeling/tree_based/06_30_regression/results/xgb_regression_cell_count_log_fin_best_non_norm_oof_predictions.csv
+Saved report → /hpc/home/alm75/ondemand/algae_fm2/05_31_modeling/tree_based/06_30_regression/results/xgb_regression_cell_count_log_fin_best_non_norm.txt
+Finished at: Thu Jul  2 09:41:19 AM EDT 2026

@@ -1,0 +1,29 @@
+Submitting exp01_frozen_nodense (CV)...
+Submitted batch job 47939015
+  Submitted exp01_frozen_nodense
+Submitting exp02_frozen_dense (CV)...
+Submitted batch job 47939023
+  Submitted exp02_frozen_dense
+Submitting exp03_frozen_dense_uncertainty (CV)...
+Submitted batch job 47939024
+  Submitted exp03_frozen_dense_uncertainty
+Submitting exp04_frozen_nodense_sensor_emb (CV)...
+Submitted batch job 47939025
+  Submitted exp04_frozen_nodense_sensor_emb
+Submitting exp05_unfrozen_nodense (CV)...
+Submitted batch job 47939026
+  Submitted exp05_unfrozen_nodense
+Submitting exp06_unfrozen_dense (CV)...
+Submitted batch job 47939027
+  Submitted exp06_unfrozen_dense
+Submitting exp07_unfrozen_dense_uncertainty (CV)...
+Submitted batch job 47939028
+  Submitted exp07_unfrozen_dense_uncertainty
+Submitting exp08_unfrozen_dense_downweight_reg (CV)...
+Submitted batch job 47939029
+  Submitted exp08_unfrozen_dense_downweight_reg
+Submitting exp09_unfrozen_dense_sensor_emb (CV)...
+Submitted batch job 47939030
+  Submitted exp09_unfrozen_dense_sensor_emb
+
+All CV jobs submitted. Check with: squeue -u $USER

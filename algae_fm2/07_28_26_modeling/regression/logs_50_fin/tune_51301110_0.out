@@ -1,0 +1,28 @@
+Starting task 0 on dcc-dhvimdcore-gpu-ferc-s-o15-3
+Time: Tue Aug  4 07:05:01 AM EDT 2026
+Target:   cell_count_log_fin
+Dataset:  native_0729_C (/hpc/home/alm75/ondemand/algae_fm2/07_28_26_download/embeddings_50pct_native_0729_C.csv)
+Using python: /hpc/dctrl/alm75/storage/conda_envs/thor/bin/python
+Target: cell_count_log_fin
+Rows with target: 3563 / 5239
+
+Best trial: 359
+Best combined score: 3.2450
+  OOF RMSE: 3.1242
+  OOF R2:   0.1891
+  Mean region RMSE: 3.3658
+Best params: {'n_estimators': 1160, 'learning_rate': 0.005251048435966201, 'max_depth': 8, 'min_child_weight': 29, 'subsample': 0.5109567670347034, 'colsample_bytree': 0.9327052613988275, 'reg_alpha': 0.018717403787380706, 'reg_lambda': 0.004843546500295172, 'gamma': 0.04606239175238502, 'max_bin': 86, 'bef_weight': 0.32611117998277633, 'balance_power': 0.05926498757320024, 'weight_cap': 1.984206265508766}
+  weighting cells for cell_count_log_fin (raw cutoff 20,000):
+                        size   mean
+region            flag             
+Albemarle_Pamlico 0      181  0.760
+                  1      168  0.768
+Chesapeake_Bay    0     2246  0.634
+                  1      119  0.794
+Chesapeake_Upper  0      332  0.714
+                  1       67  0.772
+Other             0       56  0.872
+                  1       30  0.899
+Saved OOF predictions (2373 rows) → /hpc/home/alm75/ondemand/algae_fm2/07_28_26_modeling/regression/results_50_fin/xgb_regression_cell_count_log_fin_native_0729_C_best_non_norm_oof_predictions.csv
+Saved report → /hpc/home/alm75/ondemand/algae_fm2/07_28_26_modeling/regression/results_50_fin/xgb_regression_cell_count_log_fin_native_0729_C_best_non_norm.txt
+Finished at: Tue Aug  4 07:06:30 PM EDT 2026

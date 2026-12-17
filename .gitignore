@@ -1,0 +1,8 @@
+# Local data files
+*.csv
+*.txt
+
+# Keep common project text files versioned
+!README.txt
+!LICENSE.txt
+!requirements.txt

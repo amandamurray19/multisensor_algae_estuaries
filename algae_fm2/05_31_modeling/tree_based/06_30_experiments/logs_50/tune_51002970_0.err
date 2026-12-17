@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "/hpc/home/alm75/ondemand/algae_fm2/07_28_26_modeling/classification/tune_xgb_with_sensor_50.py", line 180, in <module>
+    main()
+  File "/hpc/home/alm75/ondemand/algae_fm2/07_28_26_modeling/classification/tune_xgb_with_sensor_50.py", line 113, in main
+    df, emb_cols = load_data(path=args.data_path)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpc/home/alm75/ondemand/algae_fm2/07_28_26_modeling/classification/hab_cv_common_50_withraw.py", line 77, in load_data
+    df = pd.read_csv(path)
+         ^^^^^^^^^^^^^^^^^
+  File "/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 873, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 300, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1645, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1904, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/pandas/io/common.py", line 926, in get_handle
+    handle = open(
+             ^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/hpc/home/alm75/ondemand/algae_fm2/07_28_26_download/tree_based/embeddings_50pct_native_0729_A.csv'

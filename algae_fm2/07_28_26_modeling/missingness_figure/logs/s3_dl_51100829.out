@@ -1,0 +1,39 @@
+note: 'ortho_analytic_8b_sr' not a column in the manifest, selecting on 'ortho_analytic_8b' instead
+Processing 31 samples with 8 workers -> {50: '/work/alm75/algae_052826/missingness/model_img_50pct'}
+
+[1/31] SKIPPED 14 — already_processed
+[2/31] SKIPPED 13 — bad 52.7%
+[3/31] SKIPPED 10 — bad 99.7%
+[4/31] SAVED 16 — bad 26.6%
+[5/31] SAVED 17 — bad 0.0%
+[6/31] SKIPPED 20 — already_processed
+[7/31] SKIPPED 18 — bad 66.3%
+[8/31] SKIPPED 22 — already_processed
+[9/31] SAVED 11 — bad 2.4%
+[10/31] SKIPPED 24 — already_processed
+[11/31] SKIPPED 25 — already_processed
+[12/31] SAVED 15 — bad 0.0%
+[13/31] SKIPPED 27 — already_processed
+[14/31] SKIPPED 28 — already_processed
+[15/31] SKIPPED 29 — already_processed
+[16/31] SAVED 19 — bad 0.0%
+[17/31] SKIPPED 30 — already_processed
+[18/31] SAVED 12 — bad 15.1%
+[19/31] SKIPPED 4 — already_processed
+[20/31] SKIPPED 31 — bad 99.8%
+[21/31] SAVED 2 — bad 0.0%
+[22/31] SKIPPED 7 — already_processed
+[23/31] SAVED 1 — bad 39.6%
+[24/31] SAVED 21 — bad 34.3%
+[25/31] SAVED 23 — bad 0.0%
+[26/31] SAVED 26 — bad 0.0%
+[27/31] SAVED 5 — bad 0.0%
+[28/31] SAVED 9 — bad 0.0%
+[29/31] SAVED 8 — bad 33.0%
+[30/31] SAVED 3 — bad 0.0%
+[31/31] SAVED 6 — bad 0.0%
+
+Saved CSV: /work/alm75/algae_052826/missingness/pl_cloud_summary_0729.csv
+  saved: 16
+  skipped: 15
+  error: 0

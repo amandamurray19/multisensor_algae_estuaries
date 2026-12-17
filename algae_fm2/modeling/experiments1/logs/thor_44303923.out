@@ -1,0 +1,1210 @@
+Starting job on dcc-carlsonlab-gpu-ferc-s-o15-10
+Time: Wed Mar 18 02:27:47 PM EDT 2026
+Using python: /hpc/dctrl/alm75/storage/conda_envs/thor/bin/python
+True
+NVIDIA GeForce RTX 2080 Ti
+tensor([1.], device='cuda:0')
+Using device: cuda
+Train size: 1969
+Val size: 433
+
+Epoch 1
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.6652
+Val Loss: 0.6682
+AUC: 0.6444
+MAE reg1: 0.7359 | R2 reg1: 0.0509
+
+Epoch 2
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.6058
+Val Loss: 0.6920
+AUC: 0.6714
+MAE reg1: 0.7280 | R2 reg1: 0.0484
+
+Epoch 3
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.5672
+Val Loss: 0.6957
+AUC: 0.6649
+MAE reg1: 0.7282 | R2 reg1: 0.0270
+
+Epoch 4
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.5303
+Val Loss: 0.6825
+AUC: 0.6777
+MAE reg1: 0.7198 | R2 reg1: 0.0595
+
+Epoch 5
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.5433
+Val Loss: 0.7083
+AUC: 0.6866
+MAE reg1: 0.7382 | R2 reg1: 0.0663
+
+Epoch 6
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.5113
+Val Loss: 0.6735
+AUC: 0.6890
+MAE reg1: 0.7077 | R2 reg1: 0.0618
+
+Epoch 7
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.4993
+Val Loss: 0.6770
+AUC: 0.6886
+MAE reg1: 0.7073 | R2 reg1: 0.0762
+
+Epoch 8
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.4894
+Val Loss: 0.6849
+AUC: 0.6875
+MAE reg1: 0.7143 | R2 reg1: 0.0818
+
+Epoch 9
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.4762
+Val Loss: 0.7154
+AUC: 0.7013
+MAE reg1: 0.7261 | R2 reg1: 0.0011
+
+Epoch 10
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.4935
+Val Loss: 0.6684
+AUC: 0.7046
+MAE reg1: 0.7003 | R2 reg1: 0.0904
+
+Epoch 11
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.4637
+Val Loss: 0.6972
+AUC: 0.7034
+MAE reg1: 0.7046 | R2 reg1: 0.0737
+
+Epoch 12
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.4531
+Val Loss: 0.6911
+AUC: 0.7046
+MAE reg1: 0.7102 | R2 reg1: 0.0557
+
+Epoch 13
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.4562
+Val Loss: 0.6938
+AUC: 0.7053
+MAE reg1: 0.7121 | R2 reg1: 0.0600
+
+Epoch 14
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.4351
+Val Loss: 0.6934
+AUC: 0.7121
+MAE reg1: 0.7081 | R2 reg1: 0.0770
+
+Epoch 15
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.4190
+Val Loss: 0.6914
+AUC: 0.7092
+MAE reg1: 0.7088 | R2 reg1: 0.0711
+
+Epoch 16
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.4593
+Val Loss: 0.6934
+AUC: 0.7143
+MAE reg1: 0.7135 | R2 reg1: 0.0739
+
+Epoch 17
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.4112
+Val Loss: 0.7119
+AUC: 0.7142
+MAE reg1: 0.7213 | R2 reg1: 0.0551
+
+Epoch 18
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.4338
+Val Loss: 0.6757
+AUC: 0.7188
+MAE reg1: 0.7137 | R2 reg1: 0.1212
+
+Epoch 19
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.4135
+Val Loss: 0.6926
+AUC: 0.7239
+MAE reg1: 0.7107 | R2 reg1: 0.0976
+
+Epoch 20
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3977
+Val Loss: 0.6958
+AUC: 0.7250
+MAE reg1: 0.7146 | R2 reg1: 0.0546
+
+Epoch 21
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.4026
+Val Loss: 0.6881
+AUC: 0.7142
+MAE reg1: 0.7097 | R2 reg1: 0.0968
+
+Epoch 22
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3756
+Val Loss: 0.7203
+AUC: 0.7288
+MAE reg1: 0.7214 | R2 reg1: 0.0709
+
+Epoch 23
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3736
+Val Loss: 0.7046
+AUC: 0.7283
+MAE reg1: 0.7195 | R2 reg1: 0.0659
+
+Epoch 24
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3774
+Val Loss: 0.7075
+AUC: 0.7217
+MAE reg1: 0.7155 | R2 reg1: 0.0725
+
+Epoch 25
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3888
+Val Loss: 0.7178
+AUC: 0.7304
+MAE reg1: 0.7375 | R2 reg1: 0.0603
+
+Epoch 26
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3837
+Val Loss: 0.7020
+AUC: 0.7262
+MAE reg1: 0.7111 | R2 reg1: 0.0839
+
+Epoch 27
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3704
+Val Loss: 0.7374
+AUC: 0.7286
+MAE reg1: 0.7375 | R2 reg1: 0.0503
+
+Epoch 28
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3632
+Val Loss: 0.7156
+AUC: 0.7280
+MAE reg1: 0.7132 | R2 reg1: 0.0804
+
+Epoch 29
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3464
+Val Loss: 0.7417
+AUC: 0.7277
+MAE reg1: 0.7334 | R2 reg1: 0.0234
+
+Epoch 30
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3670
+Val Loss: 0.7183
+AUC: 0.7309
+MAE reg1: 0.7315 | R2 reg1: 0.0476
+
+Epoch 31
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3689
+Val Loss: 0.7119
+AUC: 0.7367
+MAE reg1: 0.7251 | R2 reg1: 0.0506
+
+Epoch 32
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3421
+Val Loss: 0.7159
+AUC: 0.7398
+MAE reg1: 0.7235 | R2 reg1: 0.0559
+
+Epoch 33
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3361
+Val Loss: 0.6987
+AUC: 0.7334
+MAE reg1: 0.7130 | R2 reg1: 0.0913
+
+Epoch 34
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3566
+Val Loss: 0.7259
+AUC: 0.7390
+MAE reg1: 0.7290 | R2 reg1: 0.0367
+
+Epoch 35
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3218
+Val Loss: 0.7060
+AUC: 0.7328
+MAE reg1: 0.7086 | R2 reg1: 0.0917
+
+Epoch 36
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3328
+Val Loss: 0.7229
+AUC: 0.7348
+MAE reg1: 0.7127 | R2 reg1: 0.0808
+
+Epoch 37
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3309
+Val Loss: 0.7265
+AUC: 0.7328
+MAE reg1: 0.7139 | R2 reg1: 0.0837
+
+Epoch 38
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3210
+Val Loss: 0.7220
+AUC: 0.7366
+MAE reg1: 0.7207 | R2 reg1: 0.0424
+
+Epoch 39
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3140
+Val Loss: 0.7246
+AUC: 0.7417
+MAE reg1: 0.7235 | R2 reg1: 0.0518
+
+Epoch 40
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2978
+Val Loss: 0.7290
+AUC: 0.7330
+MAE reg1: 0.7145 | R2 reg1: 0.0932
+
+Epoch 41
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3088
+Val Loss: 0.7213
+AUC: 0.7350
+MAE reg1: 0.7127 | R2 reg1: 0.0870
+
+Epoch 42
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3252
+Val Loss: 0.7150
+AUC: 0.7294
+MAE reg1: 0.7139 | R2 reg1: 0.0880
+
+Epoch 43
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2816
+Val Loss: 0.7246
+AUC: 0.7310
+MAE reg1: 0.7111 | R2 reg1: 0.0795
+
+Epoch 44
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3134
+Val Loss: 0.7544
+AUC: 0.7345
+MAE reg1: 0.7464 | R2 reg1: -0.0155
+
+Epoch 45
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3194
+Val Loss: 0.7290
+AUC: 0.7355
+MAE reg1: 0.7141 | R2 reg1: 0.0854
+
+Epoch 46
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2976
+Val Loss: 0.7275
+AUC: 0.7376
+MAE reg1: 0.7230 | R2 reg1: 0.0663
+
+Epoch 47
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2898
+Val Loss: 0.7358
+AUC: 0.7317
+MAE reg1: 0.7316 | R2 reg1: 0.0494
+
+Epoch 48
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2987
+Val Loss: 0.7241
+AUC: 0.7367
+MAE reg1: 0.7138 | R2 reg1: 0.0930
+
+Epoch 49
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3212
+Val Loss: 0.7668
+AUC: 0.7358
+MAE reg1: 0.7450 | R2 reg1: 0.0047
+
+Epoch 50
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2903
+Val Loss: 0.7214
+AUC: 0.7447
+MAE reg1: 0.7177 | R2 reg1: 0.0657
+
+Epoch 51
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3059
+Val Loss: 0.7322
+AUC: 0.7309
+MAE reg1: 0.7179 | R2 reg1: 0.0903
+
+Epoch 52
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.3047
+Val Loss: 0.7233
+AUC: 0.7400
+MAE reg1: 0.7247 | R2 reg1: 0.0726
+
+Epoch 53
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2708
+Val Loss: 0.7248
+AUC: 0.7335
+MAE reg1: 0.7160 | R2 reg1: 0.0878
+
+Epoch 54
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2640
+Val Loss: 0.7428
+AUC: 0.7314
+MAE reg1: 0.7189 | R2 reg1: 0.0372
+
+Epoch 55
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2749
+Val Loss: 0.7519
+AUC: 0.7291
+MAE reg1: 0.7231 | R2 reg1: 0.0425
+
+Epoch 56
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2751
+Val Loss: 0.7433
+AUC: 0.7266
+MAE reg1: 0.7235 | R2 reg1: 0.0606
+
+Epoch 57
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2771
+Val Loss: 0.7615
+AUC: 0.7405
+MAE reg1: 0.7231 | R2 reg1: 0.0494
+
+Epoch 58
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2868
+Val Loss: 0.7570
+AUC: 0.7328
+MAE reg1: 0.7363 | R2 reg1: 0.0232
+
+Epoch 59
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2521
+Val Loss: 0.7650
+AUC: 0.7383
+MAE reg1: 0.7326 | R2 reg1: 0.0174
+
+Epoch 60
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2610
+Val Loss: 0.7461
+AUC: 0.7336
+MAE reg1: 0.7161 | R2 reg1: 0.0615
+
+Epoch 61
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2629
+Val Loss: 0.7481
+AUC: 0.7352
+MAE reg1: 0.7151 | R2 reg1: 0.0825
+
+Epoch 62
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2574
+Val Loss: 0.7346
+AUC: 0.7408
+MAE reg1: 0.7212 | R2 reg1: 0.0614
+
+Epoch 63
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2599
+Val Loss: 0.7375
+AUC: 0.7326
+MAE reg1: 0.7270 | R2 reg1: 0.0413
+
+Epoch 64
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2663
+Val Loss: 0.7582
+AUC: 0.7399
+MAE reg1: 0.7247 | R2 reg1: 0.0627
+
+Epoch 65
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2679
+Val Loss: 0.7462
+AUC: 0.7431
+MAE reg1: 0.7157 | R2 reg1: 0.0716
+
+Epoch 66
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2707
+Val Loss: 0.7639
+AUC: 0.7389
+MAE reg1: 0.7247 | R2 reg1: 0.0224
+
+Epoch 67
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2455
+Val Loss: 0.7412
+AUC: 0.7425
+MAE reg1: 0.7249 | R2 reg1: 0.0544
+
+Epoch 68
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2610
+Val Loss: 0.7534
+AUC: 0.7379
+MAE reg1: 0.7260 | R2 reg1: 0.0504
+
+Epoch 69
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2205
+Val Loss: 0.7803
+AUC: 0.7373
+MAE reg1: 0.7384 | R2 reg1: 0.0149
+
+Epoch 70
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2313
+Val Loss: 0.7818
+AUC: 0.7389
+MAE reg1: 0.7253 | R2 reg1: 0.0373
+
+Epoch 71
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2486
+Val Loss: 0.7602
+AUC: 0.7303
+MAE reg1: 0.7346 | R2 reg1: 0.0359
+
+Epoch 72
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2358
+Val Loss: 0.7681
+AUC: 0.7265
+MAE reg1: 0.7198 | R2 reg1: 0.0506
+
+Epoch 73
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2256
+Val Loss: 0.7765
+AUC: 0.7372
+MAE reg1: 0.7292 | R2 reg1: 0.0312
+
+Epoch 74
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2037
+Val Loss: 0.7806
+AUC: 0.7289
+MAE reg1: 0.7318 | R2 reg1: 0.0436
+
+Epoch 75
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2439
+Val Loss: 0.7823
+AUC: 0.7475
+MAE reg1: 0.7506 | R2 reg1: -0.0184
+
+Epoch 76
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2367
+Val Loss: 0.7864
+AUC: 0.7382
+MAE reg1: 0.7357 | R2 reg1: 0.0377
+
+Epoch 77
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2382
+Val Loss: 0.7704
+AUC: 0.7386
+MAE reg1: 0.7241 | R2 reg1: 0.0548
+
+Epoch 78
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2362
+Val Loss: 0.7660
+AUC: 0.7303
+MAE reg1: 0.7234 | R2 reg1: 0.0822
+
+Epoch 79
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2442
+Val Loss: 0.7751
+AUC: 0.7378
+MAE reg1: 0.7299 | R2 reg1: 0.0616
+
+Epoch 80
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2185
+Val Loss: 0.7834
+AUC: 0.7394
+MAE reg1: 0.7421 | R2 reg1: 0.0179
+
+Epoch 81
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2276
+Val Loss: 0.7854
+AUC: 0.7390
+MAE reg1: 0.7428 | R2 reg1: 0.0358
+
+Epoch 82
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2230
+Val Loss: 0.8118
+AUC: 0.7331
+MAE reg1: 0.7395 | R2 reg1: 0.0234
+
+Epoch 83
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2025
+Val Loss: 0.7597
+AUC: 0.7408
+MAE reg1: 0.7130 | R2 reg1: 0.0917
+
+Epoch 84
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2318
+Val Loss: 0.8051
+AUC: 0.7389
+MAE reg1: 0.7447 | R2 reg1: 0.0342
+
+Epoch 85
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1855
+Val Loss: 0.7827
+AUC: 0.7401
+MAE reg1: 0.7181 | R2 reg1: 0.0595
+
+Epoch 86
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2446
+Val Loss: 0.7764
+AUC: 0.7409
+MAE reg1: 0.7273 | R2 reg1: 0.0442
+
+Epoch 87
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2425
+Val Loss: 0.7766
+AUC: 0.7358
+MAE reg1: 0.7232 | R2 reg1: 0.0553
+
+Epoch 88
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2118
+Val Loss: 0.7780
+AUC: 0.7364
+MAE reg1: 0.7145 | R2 reg1: 0.0850
+
+Epoch 89
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2075
+Val Loss: 0.8093
+AUC: 0.7442
+MAE reg1: 0.7628 | R2 reg1: -0.0042
+
+Epoch 90
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2132
+Val Loss: 0.8032
+AUC: 0.7361
+MAE reg1: 0.7405 | R2 reg1: 0.0230
+
+Epoch 91
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1785
+Val Loss: 0.7993
+AUC: 0.7411
+MAE reg1: 0.7398 | R2 reg1: 0.0460
+
+Epoch 92
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2011
+Val Loss: 0.8057
+AUC: 0.7333
+MAE reg1: 0.7372 | R2 reg1: 0.0182
+
+Epoch 93
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1896
+Val Loss: 0.8108
+AUC: 0.7376
+MAE reg1: 0.7375 | R2 reg1: 0.0386
+
+Epoch 94
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2029
+Val Loss: 0.7902
+AUC: 0.7393
+MAE reg1: 0.7258 | R2 reg1: 0.0548
+
+Epoch 95
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1880
+Val Loss: 0.7952
+AUC: 0.7414
+MAE reg1: 0.7146 | R2 reg1: 0.0629
+
+Epoch 96
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2053
+Val Loss: 0.7793
+AUC: 0.7354
+MAE reg1: 0.7291 | R2 reg1: 0.0823
+
+Epoch 97
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1939
+Val Loss: 0.7950
+AUC: 0.7354
+MAE reg1: 0.7333 | R2 reg1: 0.0400
+
+Epoch 98
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2128
+Val Loss: 0.8006
+AUC: 0.7452
+MAE reg1: 0.7450 | R2 reg1: 0.0102
+
+Epoch 99
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2020
+Val Loss: 0.8239
+AUC: 0.7419
+MAE reg1: 0.7411 | R2 reg1: 0.0125
+
+Epoch 100
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1900
+Val Loss: 0.7912
+AUC: 0.7486
+MAE reg1: 0.7211 | R2 reg1: 0.0776
+
+Epoch 101
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2145
+Val Loss: 0.8009
+AUC: 0.7477
+MAE reg1: 0.7184 | R2 reg1: 0.0565
+
+Epoch 102
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2053
+Val Loss: 0.8111
+AUC: 0.7405
+MAE reg1: 0.7309 | R2 reg1: 0.0232
+
+Epoch 103
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1772
+Val Loss: 0.7994
+AUC: 0.7517
+MAE reg1: 0.7252 | R2 reg1: 0.0756
+
+Epoch 104
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1662
+Val Loss: 0.8604
+AUC: 0.7476
+MAE reg1: 0.7740 | R2 reg1: -0.0777
+
+Epoch 105
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1934
+Val Loss: 0.7865
+AUC: 0.7425
+MAE reg1: 0.7238 | R2 reg1: 0.0657
+
+Epoch 106
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1857
+Val Loss: 0.8215
+AUC: 0.7453
+MAE reg1: 0.7438 | R2 reg1: -0.0024
+
+Epoch 107
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2065
+Val Loss: 0.8265
+AUC: 0.7427
+MAE reg1: 0.7560 | R2 reg1: -0.0283
+
+Epoch 108
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2057
+Val Loss: 0.8396
+AUC: 0.7465
+MAE reg1: 0.7530 | R2 reg1: -0.0253
+
+Epoch 109
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1948
+Val Loss: 0.8207
+AUC: 0.7458
+MAE reg1: 0.7289 | R2 reg1: 0.0334
+
+Epoch 110
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1785
+Val Loss: 0.8219
+AUC: 0.7381
+MAE reg1: 0.7320 | R2 reg1: 0.0203
+
+Epoch 111
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1962
+Val Loss: 0.8214
+AUC: 0.7377
+MAE reg1: 0.7335 | R2 reg1: 0.0381
+
+Epoch 112
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1757
+Val Loss: 0.8304
+AUC: 0.7306
+MAE reg1: 0.7413 | R2 reg1: 0.0087
+
+Epoch 113
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1681
+Val Loss: 0.8423
+AUC: 0.7313
+MAE reg1: 0.7604 | R2 reg1: 0.0014
+
+Epoch 114
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.2035
+Val Loss: 0.8676
+AUC: 0.7335
+MAE reg1: 0.7674 | R2 reg1: -0.0485
+
+Epoch 115
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1792
+Val Loss: 0.8196
+AUC: 0.7459
+MAE reg1: 0.7389 | R2 reg1: 0.0351
+
+Epoch 116
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1888
+Val Loss: 0.8641
+AUC: 0.7373
+MAE reg1: 0.7843 | R2 reg1: -0.0590
+
+Epoch 117
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1692
+Val Loss: 0.8464
+AUC: 0.7377
+MAE reg1: 0.7474 | R2 reg1: 0.0253
+
+Epoch 118
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1910
+Val Loss: 0.8230
+AUC: 0.7371
+MAE reg1: 0.7423 | R2 reg1: 0.0472
+
+Epoch 119
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1589
+Val Loss: 0.8681
+AUC: 0.7471
+MAE reg1: 0.7641 | R2 reg1: -0.0256
+
+Epoch 120
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1616
+Val Loss: 0.8415
+AUC: 0.7431
+MAE reg1: 0.7442 | R2 reg1: 0.0102
+
+Epoch 121
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1822
+Val Loss: 0.8481
+AUC: 0.7375
+MAE reg1: 0.7333 | R2 reg1: 0.0405
+
+Epoch 122
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1743
+Val Loss: 0.8372
+AUC: 0.7384
+MAE reg1: 0.7379 | R2 reg1: 0.0469
+
+Epoch 123
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1590
+Val Loss: 0.8581
+AUC: 0.7437
+MAE reg1: 0.7409 | R2 reg1: 0.0198
+
+Epoch 124
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1798
+Val Loss: 0.8325
+AUC: 0.7451
+MAE reg1: 0.7278 | R2 reg1: 0.0576
+
+Epoch 125
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1597
+Val Loss: 0.8632
+AUC: 0.7399
+MAE reg1: 0.7566 | R2 reg1: -0.0324
+
+Epoch 126
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1795
+Val Loss: 0.8230
+AUC: 0.7390
+MAE reg1: 0.7232 | R2 reg1: 0.0573
+
+Epoch 127
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1596
+Val Loss: 0.8565
+AUC: 0.7418
+MAE reg1: 0.7403 | R2 reg1: 0.0209
+
+Epoch 128
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1805
+Val Loss: 0.8480
+AUC: 0.7435
+MAE reg1: 0.7291 | R2 reg1: 0.0451
+
+Epoch 129
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1474
+Val Loss: 0.8779
+AUC: 0.7455
+MAE reg1: 0.7662 | R2 reg1: -0.0139
+
+Epoch 130
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1776
+Val Loss: 0.8706
+AUC: 0.7430
+MAE reg1: 0.7626 | R2 reg1: -0.0175
+
+Epoch 131
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1359
+Val Loss: 0.8785
+AUC: 0.7435
+MAE reg1: 0.7662 | R2 reg1: -0.0443
+
+Epoch 132
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1708
+Val Loss: 0.8597
+AUC: 0.7377
+MAE reg1: 0.7478 | R2 reg1: 0.0063
+
+Epoch 133
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1701
+Val Loss: 0.8844
+AUC: 0.7423
+MAE reg1: 0.7594 | R2 reg1: -0.0359
+
+Epoch 134
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1395
+Val Loss: 0.8971
+AUC: 0.7216
+MAE reg1: 0.7678 | R2 reg1: -0.0377
+
+Epoch 135
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1648
+Val Loss: 0.8710
+AUC: 0.7403
+MAE reg1: 0.7601 | R2 reg1: -0.0309
+
+Epoch 136
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1639
+Val Loss: 0.8702
+AUC: 0.7436
+MAE reg1: 0.7575 | R2 reg1: -0.0116
+
+Epoch 137
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1653
+Val Loss: 0.8543
+AUC: 0.7280
+MAE reg1: 0.7324 | R2 reg1: 0.0621
+
+Epoch 138
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1741
+Val Loss: 0.8628
+AUC: 0.7408
+MAE reg1: 0.7505 | R2 reg1: -0.0002
+
+Epoch 139
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1931
+Val Loss: 0.8701
+AUC: 0.7346
+MAE reg1: 0.7413 | R2 reg1: 0.0237
+
+Epoch 140
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1523
+Val Loss: 0.8704
+AUC: 0.7336
+MAE reg1: 0.7532 | R2 reg1: 0.0117
+
+Epoch 141
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1516
+Val Loss: 0.8903
+AUC: 0.7449
+MAE reg1: 0.7545 | R2 reg1: -0.0346
+
+Epoch 142
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1480
+Val Loss: 0.8609
+AUC: 0.7404
+MAE reg1: 0.7350 | R2 reg1: 0.0404
+
+Epoch 143
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1404
+Val Loss: 0.8752
+AUC: 0.7384
+MAE reg1: 0.7534 | R2 reg1: 0.0064
+
+Epoch 144
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1380
+Val Loss: 0.9064
+AUC: 0.7335
+MAE reg1: 0.7446 | R2 reg1: 0.0089
+
+Epoch 145
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1622
+Val Loss: 0.8791
+AUC: 0.7260
+MAE reg1: 0.7462 | R2 reg1: 0.0157
+
+Epoch 146
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1589
+Val Loss: 0.8724
+AUC: 0.7345
+MAE reg1: 0.7686 | R2 reg1: -0.0330
+
+Epoch 147
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1344
+Val Loss: 0.9303
+AUC: 0.7375
+MAE reg1: 0.7880 | R2 reg1: -0.0958
+
+Epoch 148
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1500
+Val Loss: 0.9115
+AUC: 0.7365
+MAE reg1: 0.7687 | R2 reg1: -0.0490
+
+Epoch 149
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1425
+Val Loss: 0.8827
+AUC: 0.7336
+MAE reg1: 0.7429 | R2 reg1: 0.0341
+
+Epoch 150
+LR group 0: 2e-05
+LR group 1: 0.0003
+Train Loss: 0.1539
+Val Loss: 0.8754
+AUC: 0.7398
+MAE reg1: 0.7320 | R2 reg1: 0.0514
+Finished at: Wed Mar 18 05:38:24 PM EDT 2026

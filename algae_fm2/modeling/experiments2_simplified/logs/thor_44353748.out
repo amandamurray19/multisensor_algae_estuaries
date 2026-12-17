@@ -1,0 +1,763 @@
+Starting job on dcc-carlsonlab-gpu-ferc-s-o15-11
+Time: Thu Mar 19 01:38:25 PM EDT 2026
+Using python: /hpc/dctrl/alm75/storage/conda_envs/thor/bin/python
+True
+NVIDIA GeForce RTX 2080 Ti
+tensor([1.], device='cuda:0')
+True
+NVIDIA GeForce RTX 2080 Ti
+tensor([1.], device='cuda:0')
+Using device: cuda
+Train size: 895
+Val size: 197
+
+Epoch 1
+Train Loss: 0.6870
+Val Loss: 0.6811
+AUC: 0.6703 | Bal Acc: 0.6171 | F1: 0.3168
+
+Epoch 2
+Train Loss: 0.6764
+Val Loss: 0.6667
+AUC: 0.6684 | Bal Acc: 0.6171 | F1: 0.3168
+
+Epoch 3
+Train Loss: 0.6690
+Val Loss: 0.6585
+AUC: 0.6454 | Bal Acc: 0.6082 | F1: 0.3077
+
+Epoch 4
+Train Loss: 0.6634
+Val Loss: 0.6628
+AUC: 0.6359 | Bal Acc: 0.5845 | F1: 0.2857
+
+Epoch 5
+Train Loss: 0.6469
+Val Loss: 0.6722
+AUC: 0.6323 | Bal Acc: 0.6114 | F1: 0.3077
+
+Epoch 6
+Train Loss: 0.6326
+Val Loss: 0.6447
+AUC: 0.6323 | Bal Acc: 0.5964 | F1: 0.2963
+
+Epoch 7
+Train Loss: 0.6236
+Val Loss: 0.6488
+AUC: 0.6350 | Bal Acc: 0.5904 | F1: 0.2909
+
+Epoch 8
+Train Loss: 0.6104
+Val Loss: 0.6769
+AUC: 0.6312 | Bal Acc: 0.5966 | F1: 0.2951
+
+Epoch 9
+Train Loss: 0.6075
+Val Loss: 0.6369
+AUC: 0.6333 | Bal Acc: 0.5964 | F1: 0.2963
+
+Epoch 10
+Train Loss: 0.5964
+Val Loss: 0.6510
+AUC: 0.6378 | Bal Acc: 0.6173 | F1: 0.3130
+
+Epoch 11
+Train Loss: 0.5747
+Val Loss: 0.6551
+AUC: 0.6380 | Bal Acc: 0.5697 | F1: 0.2735
+
+Epoch 12
+Train Loss: 0.5744
+Val Loss: 0.6619
+AUC: 0.6338 | Bal Acc: 0.6084 | F1: 0.3051
+
+Epoch 13
+Train Loss: 0.5769
+Val Loss: 0.6281
+AUC: 0.6333 | Bal Acc: 0.5964 | F1: 0.2963
+
+Epoch 14
+Train Loss: 0.5613
+Val Loss: 0.5958
+AUC: 0.6395 | Bal Acc: 0.6230 | F1: 0.3232
+
+Epoch 15
+Train Loss: 0.5633
+Val Loss: 0.6254
+AUC: 0.6295 | Bal Acc: 0.6141 | F1: 0.3137
+
+Epoch 16
+Train Loss: 0.5544
+Val Loss: 0.6258
+AUC: 0.6312 | Bal Acc: 0.6082 | F1: 0.3077
+
+Epoch 17
+Train Loss: 0.5565
+Val Loss: 0.6113
+AUC: 0.6359 | Bal Acc: 0.6141 | F1: 0.3137
+
+Epoch 18
+Train Loss: 0.5421
+Val Loss: 0.6376
+AUC: 0.6367 | Bal Acc: 0.5845 | F1: 0.2857
+
+Epoch 19
+Train Loss: 0.5452
+Val Loss: 0.5894
+AUC: 0.6374 | Bal Acc: 0.6260 | F1: 0.3265
+
+Epoch 20
+Train Loss: 0.5322
+Val Loss: 0.6170
+AUC: 0.6424 | Bal Acc: 0.5993 | F1: 0.2991
+
+Epoch 21
+Train Loss: 0.5450
+Val Loss: 0.6256
+AUC: 0.6448 | Bal Acc: 0.6232 | F1: 0.3186
+
+Epoch 22
+Train Loss: 0.5319
+Val Loss: 0.6157
+AUC: 0.6477 | Bal Acc: 0.6380 | F1: 0.3333
+
+Epoch 23
+Train Loss: 0.5103
+Val Loss: 0.5896
+AUC: 0.6464 | Bal Acc: 0.5784 | F1: 0.2800
+
+Epoch 24
+Train Loss: 0.5198
+Val Loss: 0.5871
+AUC: 0.6412 | Bal Acc: 0.5843 | F1: 0.2857
+
+Epoch 25
+Train Loss: 0.5143
+Val Loss: 0.6214
+AUC: 0.6424 | Bal Acc: 0.6350 | F1: 0.3303
+
+Epoch 26
+Train Loss: 0.5220
+Val Loss: 0.6169
+AUC: 0.6437 | Bal Acc: 0.6232 | F1: 0.3186
+
+Epoch 27
+Train Loss: 0.5017
+Val Loss: 0.5955
+AUC: 0.6454 | Bal Acc: 0.5666 | F1: 0.2692
+
+Epoch 28
+Train Loss: 0.4779
+Val Loss: 0.5825
+AUC: 0.6431 | Bal Acc: 0.5902 | F1: 0.2917
+
+Epoch 29
+Train Loss: 0.4736
+Val Loss: 0.5642
+AUC: 0.6441 | Bal Acc: 0.5723 | F1: 0.2727
+
+Epoch 30
+Train Loss: 0.4804
+Val Loss: 0.5828
+AUC: 0.6433 | Bal Acc: 0.5814 | F1: 0.2828
+
+Epoch 31
+Train Loss: 0.4863
+Val Loss: 0.6010
+AUC: 0.6369 | Bal Acc: 0.5666 | F1: 0.2692
+
+Epoch 32
+Train Loss: 0.4856
+Val Loss: 0.6093
+AUC: 0.6431 | Bal Acc: 0.5993 | F1: 0.2991
+
+Epoch 33
+Train Loss: 0.4960
+Val Loss: 0.5903
+AUC: 0.6460 | Bal Acc: 0.5843 | F1: 0.2857
+
+Epoch 34
+Train Loss: 0.4836
+Val Loss: 0.5924
+AUC: 0.6469 | Bal Acc: 0.6171 | F1: 0.3168
+
+Epoch 35
+Train Loss: 0.4558
+Val Loss: 0.6089
+AUC: 0.6538 | Bal Acc: 0.5934 | F1: 0.2936
+
+Epoch 36
+Train Loss: 0.4573
+Val Loss: 0.5786
+AUC: 0.6519 | Bal Acc: 0.6348 | F1: 0.3368
+
+Epoch 37
+Train Loss: 0.4690
+Val Loss: 0.6052
+AUC: 0.6530 | Bal Acc: 0.5964 | F1: 0.2963
+
+Epoch 38
+Train Loss: 0.4741
+Val Loss: 0.5751
+AUC: 0.6526 | Bal Acc: 0.6319 | F1: 0.3333
+
+Epoch 39
+Train Loss: 0.4429
+Val Loss: 0.6060
+AUC: 0.6534 | Bal Acc: 0.6052 | F1: 0.3048
+
+Epoch 40
+Train Loss: 0.4399
+Val Loss: 0.5851
+AUC: 0.6500 | Bal Acc: 0.6319 | F1: 0.3333
+
+Epoch 41
+Train Loss: 0.4537
+Val Loss: 0.5540
+AUC: 0.6579 | Bal Acc: 0.6109 | F1: 0.3146
+
+Epoch 42
+Train Loss: 0.4274
+Val Loss: 0.5873
+AUC: 0.6634 | Bal Acc: 0.6112 | F1: 0.3107
+
+Epoch 43
+Train Loss: 0.4292
+Val Loss: 0.5678
+AUC: 0.6678 | Bal Acc: 0.6319 | F1: 0.3333
+
+Epoch 44
+Train Loss: 0.4125
+Val Loss: 0.5633
+AUC: 0.6638 | Bal Acc: 0.6319 | F1: 0.3333
+
+Epoch 45
+Train Loss: 0.4455
+Val Loss: 0.5878
+AUC: 0.6657 | Bal Acc: 0.6112 | F1: 0.3107
+
+Epoch 46
+Train Loss: 0.4488
+Val Loss: 0.5624
+AUC: 0.6672 | Bal Acc: 0.6319 | F1: 0.3333
+
+Epoch 47
+Train Loss: 0.4348
+Val Loss: 0.5804
+AUC: 0.6665 | Bal Acc: 0.6379 | F1: 0.3366
+
+Epoch 48
+Train Loss: 0.4305
+Val Loss: 0.5355
+AUC: 0.6631 | Bal Acc: 0.6674 | F1: 0.3810
+
+Epoch 49
+Train Loss: 0.4269
+Val Loss: 0.5425
+AUC: 0.6638 | Bal Acc: 0.6644 | F1: 0.3765
+
+Epoch 50
+Train Loss: 0.4135
+Val Loss: 0.5478
+AUC: 0.6646 | Bal Acc: 0.6585 | F1: 0.3678
+
+Epoch 51
+Train Loss: 0.4211
+Val Loss: 0.5748
+AUC: 0.6674 | Bal Acc: 0.6586 | F1: 0.3617
+
+Epoch 52
+Train Loss: 0.4206
+Val Loss: 0.5403
+AUC: 0.6686 | Bal Acc: 0.6526 | F1: 0.3596
+
+Epoch 53
+Train Loss: 0.4213
+Val Loss: 0.5358
+AUC: 0.6672 | Bal Acc: 0.6615 | F1: 0.3721
+
+Epoch 54
+Train Loss: 0.4138
+Val Loss: 0.5446
+AUC: 0.6712 | Bal Acc: 0.6585 | F1: 0.3678
+
+Epoch 55
+Train Loss: 0.4034
+Val Loss: 0.5397
+AUC: 0.6697 | Bal Acc: 0.6615 | F1: 0.3721
+
+Epoch 56
+Train Loss: 0.4267
+Val Loss: 0.5660
+AUC: 0.6663 | Bal Acc: 0.6527 | F1: 0.3542
+
+Epoch 57
+Train Loss: 0.4170
+Val Loss: 0.5185
+AUC: 0.6705 | Bal Acc: 0.6703 | F1: 0.3855
+
+Epoch 58
+Train Loss: 0.4122
+Val Loss: 0.5320
+AUC: 0.6729 | Bal Acc: 0.6615 | F1: 0.3721
+
+Epoch 59
+Train Loss: 0.4047
+Val Loss: 0.5498
+AUC: 0.6813 | Bal Acc: 0.6347 | F1: 0.3409
+
+Epoch 60
+Train Loss: 0.3780
+Val Loss: 0.5534
+AUC: 0.6820 | Bal Acc: 0.6229 | F1: 0.3261
+
+Epoch 61
+Train Loss: 0.4209
+Val Loss: 0.5418
+AUC: 0.6790 | Bal Acc: 0.6347 | F1: 0.3409
+
+Epoch 62
+Train Loss: 0.3940
+Val Loss: 0.5301
+AUC: 0.6817 | Bal Acc: 0.6525 | F1: 0.3659
+
+Epoch 63
+Train Loss: 0.4115
+Val Loss: 0.5119
+AUC: 0.6828 | Bal Acc: 0.6554 | F1: 0.3704
+
+Epoch 64
+Train Loss: 0.3780
+Val Loss: 0.5172
+AUC: 0.6874 | Bal Acc: 0.6466 | F1: 0.3571
+
+Epoch 65
+Train Loss: 0.3940
+Val Loss: 0.5230
+AUC: 0.6872 | Bal Acc: 0.6406 | F1: 0.3488
+
+Epoch 66
+Train Loss: 0.3919
+Val Loss: 0.5146
+AUC: 0.6858 | Bal Acc: 0.6525 | F1: 0.3659
+
+Epoch 67
+Train Loss: 0.3705
+Val Loss: 0.5391
+AUC: 0.6891 | Bal Acc: 0.6526 | F1: 0.3596
+
+Epoch 68
+Train Loss: 0.4097
+Val Loss: 0.5627
+AUC: 0.6858 | Bal Acc: 0.6496 | F1: 0.3556
+
+Epoch 69
+Train Loss: 0.3890
+Val Loss: 0.5404
+AUC: 0.6879 | Bal Acc: 0.6585 | F1: 0.3678
+
+Epoch 70
+Train Loss: 0.3931
+Val Loss: 0.5157
+AUC: 0.6830 | Bal Acc: 0.6525 | F1: 0.3659
+
+Epoch 71
+Train Loss: 0.3928
+Val Loss: 0.5505
+AUC: 0.6860 | Bal Acc: 0.6467 | F1: 0.3516
+
+Epoch 72
+Train Loss: 0.4141
+Val Loss: 0.5193
+AUC: 0.6896 | Bal Acc: 0.6584 | F1: 0.3750
+
+Epoch 73
+Train Loss: 0.3608
+Val Loss: 0.5260
+AUC: 0.6942 | Bal Acc: 0.6644 | F1: 0.3765
+
+Epoch 74
+Train Loss: 0.3615
+Val Loss: 0.5319
+AUC: 0.6940 | Bal Acc: 0.6644 | F1: 0.3765
+
+Epoch 75
+Train Loss: 0.3609
+Val Loss: 0.5337
+AUC: 0.6970 | Bal Acc: 0.6615 | F1: 0.3721
+
+Epoch 76
+Train Loss: 0.3742
+Val Loss: 0.5133
+AUC: 0.6932 | Bal Acc: 0.6525 | F1: 0.3659
+
+Epoch 77
+Train Loss: 0.3949
+Val Loss: 0.5135
+AUC: 0.6906 | Bal Acc: 0.6466 | F1: 0.3571
+
+Epoch 78
+Train Loss: 0.3592
+Val Loss: 0.5219
+AUC: 0.6997 | Bal Acc: 0.6466 | F1: 0.3571
+
+Epoch 79
+Train Loss: 0.3760
+Val Loss: 0.5094
+AUC: 0.6976 | Bal Acc: 0.6584 | F1: 0.3750
+
+Epoch 80
+Train Loss: 0.3636
+Val Loss: 0.5244
+AUC: 0.6999 | Bal Acc: 0.6585 | F1: 0.3678
+
+Epoch 81
+Train Loss: 0.3656
+Val Loss: 0.5223
+AUC: 0.6999 | Bal Acc: 0.6733 | F1: 0.3902
+
+Epoch 82
+Train Loss: 0.3670
+Val Loss: 0.5076
+AUC: 0.7003 | Bal Acc: 0.6613 | F1: 0.3797
+
+Epoch 83
+Train Loss: 0.3524
+Val Loss: 0.5508
+AUC: 0.7001 | Bal Acc: 0.6555 | F1: 0.3636
+
+Epoch 84
+Train Loss: 0.3643
+Val Loss: 0.4927
+AUC: 0.7003 | Bal Acc: 0.6761 | F1: 0.4054
+
+Epoch 85
+Train Loss: 0.3488
+Val Loss: 0.4912
+AUC: 0.6991 | Bal Acc: 0.6821 | F1: 0.4167
+
+Epoch 86
+Train Loss: 0.3845
+Val Loss: 0.5112
+AUC: 0.7020 | Bal Acc: 0.6525 | F1: 0.3659
+
+Epoch 87
+Train Loss: 0.3410
+Val Loss: 0.5217
+AUC: 0.6951 | Bal Acc: 0.6495 | F1: 0.3614
+
+Epoch 88
+Train Loss: 0.3477
+Val Loss: 0.5256
+AUC: 0.6972 | Bal Acc: 0.6495 | F1: 0.3614
+
+Epoch 89
+Train Loss: 0.3619
+Val Loss: 0.5046
+AUC: 0.6963 | Bal Acc: 0.6613 | F1: 0.3797
+
+Epoch 90
+Train Loss: 0.3543
+Val Loss: 0.4984
+AUC: 0.6965 | Bal Acc: 0.6821 | F1: 0.4167
+
+Epoch 91
+Train Loss: 0.3406
+Val Loss: 0.5137
+AUC: 0.6972 | Bal Acc: 0.6584 | F1: 0.3750
+
+Epoch 92
+Train Loss: 0.3470
+Val Loss: 0.5028
+AUC: 0.6982 | Bal Acc: 0.6732 | F1: 0.4000
+
+Epoch 93
+Train Loss: 0.3306
+Val Loss: 0.5176
+AUC: 0.7012 | Bal Acc: 0.6703 | F1: 0.3855
+
+Epoch 94
+Train Loss: 0.3223
+Val Loss: 0.5146
+AUC: 0.7010 | Bal Acc: 0.6792 | F1: 0.4000
+
+Epoch 95
+Train Loss: 0.3485
+Val Loss: 0.5027
+AUC: 0.7014 | Bal Acc: 0.6643 | F1: 0.3846
+
+Epoch 96
+Train Loss: 0.3344
+Val Loss: 0.5496
+AUC: 0.7048 | Bal Acc: 0.6585 | F1: 0.3678
+
+Epoch 97
+Train Loss: 0.3329
+Val Loss: 0.5038
+AUC: 0.7027 | Bal Acc: 0.6910 | F1: 0.4211
+
+Epoch 98
+Train Loss: 0.3307
+Val Loss: 0.5050
+AUC: 0.7001 | Bal Acc: 0.6791 | F1: 0.4110
+
+Epoch 99
+Train Loss: 0.3316
+Val Loss: 0.4941
+AUC: 0.7033 | Bal Acc: 0.6761 | F1: 0.4054
+
+Epoch 100
+Train Loss: 0.3393
+Val Loss: 0.5053
+AUC: 0.7063 | Bal Acc: 0.6732 | F1: 0.4000
+
+Epoch 101
+Train Loss: 0.3288
+Val Loss: 0.4777
+AUC: 0.7022 | Bal Acc: 0.6850 | F1: 0.4225
+
+Epoch 102
+Train Loss: 0.3276
+Val Loss: 0.4948
+AUC: 0.7048 | Bal Acc: 0.6761 | F1: 0.4054
+
+Epoch 103
+Train Loss: 0.3289
+Val Loss: 0.5044
+AUC: 0.7052 | Bal Acc: 0.6732 | F1: 0.4000
+
+Epoch 104
+Train Loss: 0.3108
+Val Loss: 0.5319
+AUC: 0.7058 | Bal Acc: 0.6466 | F1: 0.3571
+
+Epoch 105
+Train Loss: 0.3312
+Val Loss: 0.4938
+AUC: 0.7082 | Bal Acc: 0.6821 | F1: 0.4167
+
+Epoch 106
+Train Loss: 0.3149
+Val Loss: 0.5173
+AUC: 0.7041 | Bal Acc: 0.6584 | F1: 0.3750
+
+Epoch 107
+Train Loss: 0.3273
+Val Loss: 0.5107
+AUC: 0.7029 | Bal Acc: 0.6732 | F1: 0.4000
+
+Epoch 108
+Train Loss: 0.3009
+Val Loss: 0.4865
+AUC: 0.7065 | Bal Acc: 0.6850 | F1: 0.4225
+
+Epoch 109
+Train Loss: 0.3274
+Val Loss: 0.5144
+AUC: 0.7109 | Bal Acc: 0.6613 | F1: 0.3797
+
+Epoch 110
+Train Loss: 0.3176
+Val Loss: 0.4848
+AUC: 0.7105 | Bal Acc: 0.6493 | F1: 0.3768
+
+Epoch 111
+Train Loss: 0.3280
+Val Loss: 0.4733
+AUC: 0.7092 | Bal Acc: 0.6463 | F1: 0.3714
+
+Epoch 112
+Train Loss: 0.3431
+Val Loss: 0.4891
+AUC: 0.7141 | Bal Acc: 0.6493 | F1: 0.3768
+
+Epoch 113
+Train Loss: 0.2999
+Val Loss: 0.5025
+AUC: 0.7132 | Bal Acc: 0.6791 | F1: 0.4110
+
+Epoch 114
+Train Loss: 0.3017
+Val Loss: 0.4953
+AUC: 0.7090 | Bal Acc: 0.6345 | F1: 0.3514
+
+Epoch 115
+Train Loss: 0.3040
+Val Loss: 0.4947
+AUC: 0.7194 | Bal Acc: 0.6850 | F1: 0.4225
+
+Epoch 116
+Train Loss: 0.2759
+Val Loss: 0.5143
+AUC: 0.7126 | Bal Acc: 0.6584 | F1: 0.3750
+
+Epoch 117
+Train Loss: 0.2939
+Val Loss: 0.4859
+AUC: 0.7128 | Bal Acc: 0.6821 | F1: 0.4167
+
+Epoch 118
+Train Loss: 0.3196
+Val Loss: 0.4894
+AUC: 0.7124 | Bal Acc: 0.6850 | F1: 0.4225
+
+Epoch 119
+Train Loss: 0.3032
+Val Loss: 0.4996
+AUC: 0.7137 | Bal Acc: 0.6821 | F1: 0.4167
+
+Epoch 120
+Train Loss: 0.3078
+Val Loss: 0.5052
+AUC: 0.7153 | Bal Acc: 0.6821 | F1: 0.4167
+
+Epoch 121
+Train Loss: 0.3149
+Val Loss: 0.5084
+AUC: 0.7111 | Bal Acc: 0.6613 | F1: 0.3797
+
+Epoch 122
+Train Loss: 0.3111
+Val Loss: 0.4939
+AUC: 0.7139 | Bal Acc: 0.6463 | F1: 0.3714
+
+Epoch 123
+Train Loss: 0.3072
+Val Loss: 0.4986
+AUC: 0.7120 | Bal Acc: 0.6821 | F1: 0.4167
+
+Epoch 124
+Train Loss: 0.3023
+Val Loss: 0.4838
+AUC: 0.7158 | Bal Acc: 0.6523 | F1: 0.3824
+
+Epoch 125
+Train Loss: 0.3035
+Val Loss: 0.5065
+AUC: 0.7126 | Bal Acc: 0.6673 | F1: 0.3896
+
+Epoch 126
+Train Loss: 0.2985
+Val Loss: 0.5012
+AUC: 0.7170 | Bal Acc: 0.6702 | F1: 0.3947
+
+Epoch 127
+Train Loss: 0.2925
+Val Loss: 0.4945
+AUC: 0.7139 | Bal Acc: 0.6463 | F1: 0.3714
+
+Epoch 128
+Train Loss: 0.2958
+Val Loss: 0.4961
+AUC: 0.7147 | Bal Acc: 0.6493 | F1: 0.3768
+
+Epoch 129
+Train Loss: 0.2725
+Val Loss: 0.5134
+AUC: 0.7151 | Bal Acc: 0.6613 | F1: 0.3797
+
+Epoch 130
+Train Loss: 0.2857
+Val Loss: 0.4967
+AUC: 0.7164 | Bal Acc: 0.6673 | F1: 0.3896
+
+Epoch 131
+Train Loss: 0.2837
+Val Loss: 0.4943
+AUC: 0.7153 | Bal Acc: 0.6821 | F1: 0.4167
+
+Epoch 132
+Train Loss: 0.2974
+Val Loss: 0.4731
+AUC: 0.7208 | Bal Acc: 0.6821 | F1: 0.4167
+
+Epoch 133
+Train Loss: 0.2929
+Val Loss: 0.4765
+AUC: 0.7189 | Bal Acc: 0.6523 | F1: 0.3824
+
+Epoch 134
+Train Loss: 0.2594
+Val Loss: 0.4888
+AUC: 0.7181 | Bal Acc: 0.6523 | F1: 0.3824
+
+Epoch 135
+Train Loss: 0.2720
+Val Loss: 0.4840
+AUC: 0.7177 | Bal Acc: 0.6821 | F1: 0.4167
+
+Epoch 136
+Train Loss: 0.2653
+Val Loss: 0.4987
+AUC: 0.7177 | Bal Acc: 0.6821 | F1: 0.4167
+
+Epoch 137
+Train Loss: 0.2610
+Val Loss: 0.5166
+AUC: 0.7168 | Bal Acc: 0.6613 | F1: 0.3797
+
+Epoch 138
+Train Loss: 0.3009
+Val Loss: 0.4790
+AUC: 0.7194 | Bal Acc: 0.6880 | F1: 0.4286
+
+Epoch 139
+Train Loss: 0.2796
+Val Loss: 0.4999
+AUC: 0.7147 | Bal Acc: 0.6316 | F1: 0.3467
+
+Epoch 140
+Train Loss: 0.2602
+Val Loss: 0.4963
+AUC: 0.7166 | Bal Acc: 0.6821 | F1: 0.4167
+
+Epoch 141
+Train Loss: 0.2696
+Val Loss: 0.5167
+AUC: 0.7185 | Bal Acc: 0.6791 | F1: 0.4110
+
+Epoch 142
+Train Loss: 0.2578
+Val Loss: 0.4830
+AUC: 0.7187 | Bal Acc: 0.6880 | F1: 0.4286
+
+Epoch 143
+Train Loss: 0.2873
+Val Loss: 0.4969
+AUC: 0.7210 | Bal Acc: 0.6880 | F1: 0.4286
+
+Epoch 144
+Train Loss: 0.2920
+Val Loss: 0.4868
+AUC: 0.7221 | Bal Acc: 0.6880 | F1: 0.4286
+
+Epoch 145
+Train Loss: 0.2726
+Val Loss: 0.5107
+AUC: 0.7208 | Bal Acc: 0.6821 | F1: 0.4167
+
+Epoch 146
+Train Loss: 0.2797
+Val Loss: 0.5029
+AUC: 0.7221 | Bal Acc: 0.6791 | F1: 0.4110
+
+Epoch 147
+Train Loss: 0.2738
+Val Loss: 0.4944
+AUC: 0.7189 | Bal Acc: 0.6850 | F1: 0.4225
+
+Epoch 148
+Train Loss: 0.2751
+Val Loss: 0.5069
+AUC: 0.7196 | Bal Acc: 0.6791 | F1: 0.4110
+
+Epoch 149
+Train Loss: 0.2642
+Val Loss: 0.5017
+AUC: 0.7204 | Bal Acc: 0.6463 | F1: 0.3714
+
+Epoch 150
+Train Loss: 0.2747
+Val Loss: 0.4838
+AUC: 0.7225 | Bal Acc: 0.6880 | F1: 0.4286
+Finished at: Thu Mar 19 05:24:52 PM EDT 2026

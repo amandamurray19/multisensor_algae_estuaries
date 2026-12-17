@@ -1,0 +1,132 @@
+Starting task 20 on dcc-carlsonlab-gpu-ferc-s-h36-23
+Time: Wed Jun 17 08:16:47 AM CST 2026
+Input: /hpc/home/alm75/ondemand/algae_fm2/05_31_modeling/tree_based/embeddings_50pct_proposalB.csv
+Using python: /hpc/dctrl/alm75/storage/conda_envs/thor/bin/python
+
+Run: embeddings_50pct_proposalB
+Rows: 2075
+
+Fold/Class Composition
+binary       0   1
+cv_random         
+1          159  55
+2          199  35
+3          189  60
+4          129  48
+5          178  24
+6          173  32
+7          170  21
+8          196  37
+9          144  26
+10         145  55
+
+Embeddings: 768
+Total Features: 768
+
+CV Folds: [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10)]
+
+================================================================================
+HOLDOUT FOLD: 1
+Train=1861 Test=214
+scale_pos_weight: 4.51
+AUC=0.6146 AP=0.4046
+
+================================================================================
+HOLDOUT FOLD: 2
+Train=1841 Test=234
+scale_pos_weight: 4.14
+AUC=0.7690 AP=0.5761
+
+================================================================================
+HOLDOUT FOLD: 3
+Train=1826 Test=249
+scale_pos_weight: 4.48
+AUC=0.8519 AP=0.7005
+
+================================================================================
+HOLDOUT FOLD: 4
+Train=1898 Test=177
+scale_pos_weight: 4.50
+AUC=0.6470 AP=0.5306
+
+================================================================================
+HOLDOUT FOLD: 5
+Train=1873 Test=202
+scale_pos_weight: 4.08
+AUC=0.8724 AP=0.6959
+
+================================================================================
+HOLDOUT FOLD: 6
+Train=1870 Test=205
+scale_pos_weight: 4.18
+AUC=0.8188 AP=0.5047
+
+================================================================================
+HOLDOUT FOLD: 7
+Train=1884 Test=191
+scale_pos_weight: 4.06
+AUC=0.8580 AP=0.7202
+
+================================================================================
+HOLDOUT FOLD: 8
+Train=1842 Test=233
+scale_pos_weight: 4.17
+AUC=0.9265 AP=0.7518
+
+================================================================================
+HOLDOUT FOLD: 9
+Train=1905 Test=170
+scale_pos_weight: 4.19
+AUC=0.8429 AP=0.5168
+
+================================================================================
+HOLDOUT FOLD: 10
+Train=1875 Test=200
+scale_pos_weight: 4.55
+AUC=0.8665 AP=0.7431
+
+FOLD RESULTS
+   fold    n  n_pos       auc        ap
+0     1  214     55  0.614637  0.404593
+1     2  234     35  0.768988  0.576116
+2     3  249     60  0.851940  0.700535
+3     4  177     48  0.646964  0.530608
+4     5  202     24  0.872425  0.695917
+5     6  205     32  0.818822  0.504692
+6     7  191     21  0.857983  0.720215
+7     8  233     37  0.926503  0.751831
+8     9  170     26  0.842949  0.516776
+9    10  200     55  0.866458  0.743077
+
+Mean AUC: 0.8068  Std: 0.1012
+Mean AP:  0.6144  Std: 0.1224
+
+OOF RESULTS
+OOF AUC      : 0.8026
+OOF AP       : 0.5641
+OOF F1       : 0.5289
+OOF Bal Acc  : 0.7064
+Threshold    : 0.4996
+
+SENSOR METRICS
+  sensor      n  n_pos  ...        f1   bal_acc                         run
+1     pl  580.0  123.0  ...  0.573770  0.728754  embeddings_50pct_proposalB
+2     s2  340.0   73.0  ...  0.484375  0.667385  embeddings_50pct_proposalB
+0     ls  170.0   25.0  ...  0.523810  0.699310  embeddings_50pct_proposalB
+
+[3 rows x 10 columns]
+
+ESTUARY METRICS
+              estuary_class      n  ...   bal_acc                         run
+0     Chesapeake_Mesohaline  640.0  ...  0.581310  embeddings_50pct_proposalB
+5           NC_Transitional  251.0  ...  0.697521  embeddings_50pct_proposalB
+1    Chesapeake_Oligohaline  134.0  ...  0.514610  embeddings_50pct_proposalB
+6  SouthAtlantic_Polyhaline   30.0  ...  0.500000  embeddings_50pct_proposalB
+2           Delaware_Lagoon   27.0  ...  0.500000  embeddings_50pct_proposalB
+3     Delaware_Transitional    6.0  ...       NaN  embeddings_50pct_proposalB
+4            NC_Oligohaline    2.0  ...  1.000000  embeddings_50pct_proposalB
+
+[7 rows x 10 columns]
+
+Done. Results saved to /hpc/home/alm75/ondemand/algae_fm2/05_31_modeling/tree_based/06_16_experiments/results/
+Finished at: Wed Jun 17 08:18:04 AM CST 2026

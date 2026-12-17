@@ -1,0 +1,257 @@
+[
+  {
+    "combo": "s3",
+    "n_sensors": 1,
+    "n_rows": 2254,
+    "n_pos": 261,
+    "oof_auc": 0.8191673697484328,
+    "oof_ap": 0.4558815056719088,
+    "oof_f1": 0.5241379310344828,
+    "mean_region_auc": 0.7173331884097136,
+    "combined_score": 0.7682502790790733,
+    "region_aucs": {
+      "Albemarle_Pamlico": 0.6529846629151496,
+      "Chesapeake_Bay": 0.8136103442359583,
+      "Chesapeake_Upper": 0.5804924242424243,
+      "Other": 0.8222453222453222
+    }
+  },
+  {
+    "combo": "pl",
+    "n_sensors": 1,
+    "n_rows": 1110,
+    "n_pos": 167,
+    "oof_auc": 0.8283318585211212,
+    "oof_ap": 0.5975503488631209,
+    "oof_f1": 0.565,
+    "mean_region_auc": 0.6851726301585215,
+    "combined_score": 0.7567522443398214,
+    "region_aucs": {
+      "Albemarle_Pamlico": 0.7159786844826215,
+      "Chesapeake_Bay": 0.742995951417004,
+      "Chesapeake_Upper": 0.6903846153846154,
+      "Other": 0.5913312693498451
+    }
+  },
+  {
+    "combo": "s2",
+    "n_sensors": 1,
+    "n_rows": 579,
+    "n_pos": 115,
+    "oof_auc": 0.726799100449775,
+    "oof_ap": 0.4432328355555554,
+    "oof_f1": 0.45674740484429066,
+    "mean_region_auc": 0.5957140760477526,
+    "combined_score": 0.6612565882487638,
+    "region_aucs": {
+      "Albemarle_Pamlico": 0.5690690690690691,
+      "Chesapeake_Bay": 0.6305941845764853,
+      "Chesapeake_Upper": 0.660559305689489,
+      "Other": 0.522633744855967
+    }
+  },
+  {
+    "combo": "ls",
+    "n_sensors": 1,
+    "n_rows": 326,
+    "n_pos": 50,
+    "oof_auc": 0.8140996168582375,
+    "oof_ap": 0.610234660886106,
+    "oof_f1": 0.5740740740740741,
+    "mean_region_auc": 0.6271003363742341,
+    "combined_score": 0.7205999766162359,
+    "region_aucs": {
+      "Albemarle_Pamlico": 0.7908045977011495,
+      "Chesapeake_Bay": 0.34042553191489366,
+      "Chesapeake_Upper": 0.7617866004962779,
+      "Other": 0.6153846153846154
+    }
+  },
+  {
+    "combo": "s3+pl",
+    "n_sensors": 2,
+    "n_rows": 3364,
+    "n_pos": 322,
+    "oof_auc": 0.8215070171291022,
+    "oof_ap": 0.5092218116166177,
+    "oof_f1": 0.5449591280653951,
+    "mean_region_auc": 0.7226296484905226,
+    "combined_score": 0.7720683328098124,
+    "region_aucs": {
+      "Albemarle_Pamlico": 0.6772268135904498,
+      "Chesapeake_Bay": 0.7957065188422792,
+      "Chesapeake_Upper": 0.6213398402839396,
+      "Other": 0.7962454212454213
+    }
+  },
+  {
+    "combo": "s3+s2",
+    "n_sensors": 2,
+    "n_rows": 2833,
+    "n_pos": 301,
+    "oof_auc": 0.8035743906426983,
+    "oof_ap": 0.4499054003108545,
+    "oof_f1": 0.5106382978723404,
+    "mean_region_auc": 0.714892564044161,
+    "combined_score": 0.7592334773434297,
+    "region_aucs": {
+      "Albemarle_Pamlico": 0.6253964059196617,
+      "Chesapeake_Bay": 0.7826897538052917,
+      "Chesapeake_Upper": 0.6350389137274384,
+      "Other": 0.8164451827242525
+    }
+  },
+  {
+    "combo": "s3+ls",
+    "n_sensors": 2,
+    "n_rows": 2580,
+    "n_pos": 282,
+    "oof_auc": 0.8164017709262327,
+    "oof_ap": 0.47384846776285217,
+    "oof_f1": 0.5368421052631579,
+    "mean_region_auc": 0.7284065913322091,
+    "combined_score": 0.7724041811292208,
+    "region_aucs": {
+      "Albemarle_Pamlico": 0.6486224112426036,
+      "Chesapeake_Bay": 0.8022444913267698,
+      "Chesapeake_Upper": 0.6404151404151404,
+      "Other": 0.8223443223443223
+    }
+  },
+  {
+    "combo": "pl+s2",
+    "n_sensors": 2,
+    "n_rows": 1689,
+    "n_pos": 234,
+    "oof_auc": 0.7898295120517342,
+    "oof_ap": 0.5270807636876966,
+    "oof_f1": 0.4967948717948718,
+    "mean_region_auc": 0.6484000076671298,
+    "combined_score": 0.7191147598594321,
+    "region_aucs": {
+      "Albemarle_Pamlico": 0.6983105390185036,
+      "Chesapeake_Bay": 0.7158031649685671,
+      "Chesapeake_Upper": 0.6642424242424243,
+      "Other": 0.5152439024390244
+    }
+  },
+  {
+    "combo": "pl+ls",
+    "n_sensors": 2,
+    "n_rows": 1436,
+    "n_pos": 191,
+    "oof_auc": 0.8216484883698899,
+    "oof_ap": 0.5699315356206802,
+    "oof_f1": 0.5359477124183006,
+    "mean_region_auc": 0.6762404458406479,
+    "combined_score": 0.748944467105269,
+    "region_aucs": {
+      "Albemarle_Pamlico": 0.7178829078801332,
+      "Chesapeake_Bay": 0.7015927844943388,
+      "Chesapeake_Upper": 0.690948275862069,
+      "Other": 0.5945378151260504
+    }
+  },
+  {
+    "combo": "s2+ls",
+    "n_sensors": 2,
+    "n_rows": 905,
+    "n_pos": 144,
+    "oof_auc": 0.7610313146997929,
+    "oof_ap": 0.4742256399601329,
+    "oof_f1": 0.47058823529411764,
+    "mean_region_auc": 0.6512343564031641,
+    "combined_score": 0.7061328355514784,
+    "region_aucs": {
+      "Albemarle_Pamlico": 0.6462962962962964,
+      "Chesapeake_Bay": 0.6314657611771364,
+      "Chesapeake_Upper": 0.7243975903614458,
+      "Other": 0.6027777777777777
+    }
+  },
+  {
+    "combo": "s3+pl+s2",
+    "n_sensors": 3,
+    "n_rows": 3943,
+    "n_pos": 347,
+    "oof_auc": 0.81436040890274,
+    "oof_ap": 0.5028405279823103,
+    "oof_f1": 0.5360576923076923,
+    "mean_region_auc": 0.7183615314151525,
+    "combined_score": 0.7663609701589462,
+    "region_aucs": {
+      "Albemarle_Pamlico": 0.6810823013415892,
+      "Chesapeake_Bay": 0.7700923333256195,
+      "Chesapeake_Upper": 0.6481944444444444,
+      "Other": 0.7740770465489567
+    }
+  },
+  {
+    "combo": "s3+pl+ls",
+    "n_sensors": 3,
+    "n_rows": 3690,
+    "n_pos": 332,
+    "oof_auc": 0.8224475785813518,
+    "oof_ap": 0.5128270044585643,
+    "oof_f1": 0.5449664429530201,
+    "mean_region_auc": 0.7323680312761882,
+    "combined_score": 0.77740780492877,
+    "region_aucs": {
+      "Albemarle_Pamlico": 0.6898639455782312,
+      "Chesapeake_Bay": 0.8013667076167077,
+      "Chesapeake_Upper": 0.6472361809045226,
+      "Other": 0.791005291005291
+    }
+  },
+  {
+    "combo": "s3+s2+ls",
+    "n_sensors": 3,
+    "n_rows": 3159,
+    "n_pos": 314,
+    "oof_auc": 0.8009543165925541,
+    "oof_ap": 0.4646546902153895,
+    "oof_f1": 0.5212121212121212,
+    "mean_region_auc": 0.7152829482044589,
+    "combined_score": 0.7581186323985065,
+    "region_aucs": {
+      "Albemarle_Pamlico": 0.6283773291925465,
+      "Chesapeake_Bay": 0.7673728969328611,
+      "Chesapeake_Upper": 0.6556437389770723,
+      "Other": 0.8097378277153557
+    }
+  },
+  {
+    "combo": "pl+s2+ls",
+    "n_sensors": 3,
+    "n_rows": 2015,
+    "n_pos": 248,
+    "oof_auc": 0.8011358364519223,
+    "oof_ap": 0.5313852598083418,
+    "oof_f1": 0.5083333333333333,
+    "mean_region_auc": 0.6735411587941287,
+    "combined_score": 0.7373384976230255,
+    "region_aucs": {
+      "Albemarle_Pamlico": 0.7197133431919007,
+      "Chesapeake_Bay": 0.6997584541062802,
+      "Chesapeake_Upper": 0.6683098591549296,
+      "Other": 0.6063829787234043
+    }
+  },
+  {
+    "combo": "s3+pl+s2+ls",
+    "n_sensors": 4,
+    "n_rows": 4269,
+    "n_pos": 352,
+    "oof_auc": 0.8185478583916084,
+    "oof_ap": 0.5048304390226585,
+    "oof_f1": 0.5535248041775457,
+    "mean_region_auc": 0.7289728925025343,
+    "combined_score": 0.7737603754470713,
+    "region_aucs": {
+      "Albemarle_Pamlico": 0.692107735671782,
+      "Chesapeake_Bay": 0.769475697569757,
+      "Chesapeake_Upper": 0.6752657505833549,
+      "Other": 0.7790423861852434
+    }
+  }
+]

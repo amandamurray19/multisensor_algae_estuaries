@@ -1,0 +1,2045 @@
+Starting CV exp06_unfrozen_dense on dcc-carlsonlab-gpu-ferc-s-h36-23
+Time: Tue Jun  9 10:38:58 AM EDT 2026
+Using python: /hpc/dctrl/alm75/storage/conda_envs/thor/bin/python
+
+============================================================
+Experiment (CV): exp06_unfrozen_dense
+  unfreeze=embed_all, dense=True, uncertainty=False
+  sensor_emb=False, pool_mode=center_global
+  reg_weight=1.0, tasks=all
+============================================================
+
+Running 10 folds: [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10)]
+feat_dim: 768
+Fold 1: train=3223, val=881
+Fold 1: train=3223, val=881
+Fold 2: train=3399, val=705
+Fold 2: train=3399, val=705
+Fold 3: train=3421, val=683
+Fold 3: train=3421, val=683
+Fold 4: train=3834, val=270
+Fold 4: train=3834, val=270
+Fold 5: train=3996, val=108
+Fold 5: train=3996, val=108
+Fold 6: train=3538, val=566
+Fold 6: train=3538, val=566
+Fold 7: train=3504, val=600
+Fold 7: train=3504, val=600
+Fold 8: train=4081, val=23
+Fold 8: train=4081, val=23
+Fold 9: train=3851, val=253
+Fold 9: train=3851, val=253
+Fold 10: train=4089, val=15
+Fold 10: train=4089, val=15
+
+Saving to: /hpc/home/alm75/ondemand/algae_fm2/05_31_modeling/results_0608/cv_training_log_exp06_unfrozen_dense.csv
+
+==================================================
+EPOCH 1
+==================================================
+  Fold 1: train_loss=0.7735, val_loss=1.6626, n_val=359
+  Fold 2: train_loss=0.9003, val_loss=0.9233, n_val=450
+  Fold 3: train_loss=0.8252, val_loss=1.0298, n_val=73
+  Fold 4: train_loss=0.8542, val_loss=0.8641, n_val=195
+  Fold 5: train_loss=0.8222, val_loss=1.2643, n_val=70
+  Fold 6: train_loss=0.8921, val_loss=0.8650, n_val=378
+  Fold 7: train_loss=0.9331, val_loss=1.7040, n_val=453
+  Fold 8: train_loss=0.8194, val_loss=2.7161, n_val=17
+  Fold 9: train_loss=0.8637, val_loss=0.9275, n_val=1
+  Fold 10: train_loss=0.9028, val_loss=0.7911, n_val=11
+
+Epoch 1 aggregated:
+  Train Loss (mean): 0.8587
+  AUC:               0.3808
+  Balanced Acc:      0.3915
+  F1:                0.2216
+  R2 cell_count:     -0.3775
+  R2 microcystin:    -0.3588
+  ✅ New best classification (AUC + BalAcc)
+  ✅ New best R2 (-0.3681)
+
+==================================================
+EPOCH 2
+==================================================
+  Fold 1: train_loss=0.6439, val_loss=1.6375, n_val=359
+  Fold 2: train_loss=0.7646, val_loss=0.8064, n_val=450
+  Fold 3: train_loss=0.7555, val_loss=0.9841, n_val=73
+  Fold 4: train_loss=0.6988, val_loss=0.8676, n_val=195
+  Fold 5: train_loss=0.6622, val_loss=1.1535, n_val=70
+  Fold 6: train_loss=0.7265, val_loss=0.6858, n_val=378
+  Fold 7: train_loss=0.7112, val_loss=1.4628, n_val=453
+  Fold 8: train_loss=0.6872, val_loss=2.4604, n_val=17
+  Fold 9: train_loss=0.7515, val_loss=0.3505, n_val=1
+  Fold 10: train_loss=0.7889, val_loss=0.8593, n_val=11
+
+Epoch 2 aggregated:
+  Train Loss (mean): 0.7190
+  AUC:               0.5788
+  Balanced Acc:      0.5620
+  F1:                0.3436
+  R2 cell_count:     -0.2797
+  R2 microcystin:    -0.2305
+  ✅ New best classification (AUC + BalAcc)
+  ✅ New best R2 (-0.2551)
+
+==================================================
+EPOCH 3
+==================================================
+  Fold 1: train_loss=0.5187, val_loss=1.6128, n_val=359
+  Fold 2: train_loss=0.6287, val_loss=0.9904, n_val=450
+  Fold 3: train_loss=0.6503, val_loss=1.3607, n_val=73
+  Fold 4: train_loss=0.6473, val_loss=1.0450, n_val=195
+  Fold 5: train_loss=0.5529, val_loss=1.4810, n_val=70
+  Fold 6: train_loss=0.5935, val_loss=0.9722, n_val=378
+  Fold 7: train_loss=0.6840, val_loss=1.3434, n_val=453
+  Fold 8: train_loss=0.6114, val_loss=3.4115, n_val=17
+  Fold 9: train_loss=0.6894, val_loss=0.2414, n_val=1
+  Fold 10: train_loss=0.6985, val_loss=0.8748, n_val=11
+
+Epoch 3 aggregated:
+  Train Loss (mean): 0.6275
+  AUC:               0.6398
+  Balanced Acc:      0.5974
+  F1:                0.3783
+  R2 cell_count:     -0.3532
+  R2 microcystin:    -0.3055
+  ✅ New best classification (AUC + BalAcc)
+
+==================================================
+EPOCH 4
+==================================================
+  Fold 1: train_loss=0.4943, val_loss=1.6109, n_val=359
+  Fold 2: train_loss=0.6238, val_loss=0.9985, n_val=450
+  Fold 3: train_loss=0.6229, val_loss=0.4679, n_val=73
+  Fold 4: train_loss=0.6113, val_loss=0.8734, n_val=195
+  Fold 5: train_loss=0.5326, val_loss=1.7374, n_val=70
+  Fold 6: train_loss=0.6120, val_loss=0.8755, n_val=378
+  Fold 7: train_loss=0.6309, val_loss=1.3291, n_val=453
+  Fold 8: train_loss=0.5587, val_loss=3.2724, n_val=17
+  Fold 9: train_loss=0.6096, val_loss=0.6933, n_val=1
+  Fold 10: train_loss=0.6848, val_loss=0.8563, n_val=11
+
+Epoch 4 aggregated:
+  Train Loss (mean): 0.5981
+  AUC:               0.5159
+  Balanced Acc:      0.5098
+  F1:                0.2872
+  R2 cell_count:     -0.3083
+  R2 microcystin:    -0.2331
+  Patience: 1/40
+
+==================================================
+EPOCH 5
+==================================================
+  Fold 1: train_loss=0.4339, val_loss=1.6710, n_val=359
+  Fold 2: train_loss=0.5710, val_loss=0.8803, n_val=450
+  Fold 3: train_loss=0.5746, val_loss=0.8309, n_val=73
+  Fold 4: train_loss=0.5232, val_loss=1.1457, n_val=195
+  Fold 5: train_loss=0.5054, val_loss=1.4904, n_val=70
+  Fold 6: train_loss=0.5846, val_loss=0.7274, n_val=378
+  Fold 7: train_loss=0.5757, val_loss=1.4977, n_val=453
+  Fold 8: train_loss=0.5488, val_loss=3.7057, n_val=17
+  Fold 9: train_loss=0.5707, val_loss=0.3764, n_val=1
+  Fold 10: train_loss=0.6312, val_loss=0.9069, n_val=11
+
+Epoch 5 aggregated:
+  Train Loss (mean): 0.5519
+  AUC:               0.5395
+  Balanced Acc:      0.5223
+  F1:                0.2942
+  R2 cell_count:     -0.3693
+  R2 microcystin:    -0.3785
+  Patience: 2/40
+
+==================================================
+EPOCH 6
+==================================================
+  Fold 1: train_loss=0.4337, val_loss=1.7755, n_val=359
+  Fold 2: train_loss=0.4705, val_loss=0.9606, n_val=450
+  Fold 3: train_loss=0.5950, val_loss=0.6105, n_val=73
+  Fold 4: train_loss=0.5041, val_loss=1.0447, n_val=195
+  Fold 5: train_loss=0.4786, val_loss=1.4990, n_val=70
+  Fold 6: train_loss=0.5716, val_loss=0.7384, n_val=378
+  Fold 7: train_loss=0.5409, val_loss=1.0113, n_val=453
+  Fold 8: train_loss=0.5503, val_loss=3.4729, n_val=17
+  Fold 9: train_loss=0.5313, val_loss=0.2741, n_val=1
+  Fold 10: train_loss=0.5936, val_loss=0.6378, n_val=11
+
+Epoch 6 aggregated:
+  Train Loss (mean): 0.5270
+  AUC:               0.5882
+  Balanced Acc:      0.5641
+  F1:                0.3274
+  R2 cell_count:     -0.2282
+  R2 microcystin:    -0.3294
+  Patience: 3/40
+
+==================================================
+EPOCH 7
+==================================================
+  Fold 1: train_loss=0.4138, val_loss=1.5268, n_val=359
+  Fold 2: train_loss=0.4958, val_loss=0.9838, n_val=450
+  Fold 3: train_loss=0.5115, val_loss=0.5208, n_val=73
+  Fold 4: train_loss=0.5362, val_loss=1.0260, n_val=195
+  Fold 5: train_loss=0.4630, val_loss=1.5617, n_val=70
+  Fold 6: train_loss=0.5171, val_loss=0.9383, n_val=378
+  Fold 7: train_loss=0.5255, val_loss=1.3737, n_val=453
+  Fold 8: train_loss=0.5011, val_loss=3.2393, n_val=17
+  Fold 9: train_loss=0.5308, val_loss=0.6760, n_val=1
+  Fold 10: train_loss=0.5579, val_loss=0.5713, n_val=11
+
+Epoch 7 aggregated:
+  Train Loss (mean): 0.5053
+  AUC:               0.5422
+  Balanced Acc:      0.5273
+  F1:                0.2928
+  R2 cell_count:     -0.3720
+  R2 microcystin:    -0.3807
+  Patience: 4/40
+
+==================================================
+EPOCH 8
+==================================================
+  Fold 1: train_loss=0.3833, val_loss=1.5939, n_val=359
+  Fold 2: train_loss=0.4832, val_loss=0.8784, n_val=450
+  Fold 3: train_loss=0.5048, val_loss=0.4917, n_val=73
+  Fold 4: train_loss=0.4599, val_loss=0.9791, n_val=195
+  Fold 5: train_loss=0.4214, val_loss=1.5671, n_val=70
+  Fold 6: train_loss=0.4785, val_loss=0.9248, n_val=378
+  Fold 7: train_loss=0.5343, val_loss=1.1333, n_val=453
+  Fold 8: train_loss=0.5151, val_loss=3.8254, n_val=17
+  Fold 9: train_loss=0.5091, val_loss=0.4367, n_val=1
+  Fold 10: train_loss=0.5311, val_loss=0.6732, n_val=11
+
+Epoch 8 aggregated:
+  Train Loss (mean): 0.4821
+  AUC:               0.4928
+  Balanced Acc:      0.4826
+  F1:                0.2246
+  R2 cell_count:     -0.1883
+  R2 microcystin:    -0.3465
+  Patience: 5/40
+
+==================================================
+EPOCH 9
+==================================================
+  Fold 1: train_loss=0.3800, val_loss=1.8111, n_val=359
+  Fold 2: train_loss=0.4287, val_loss=0.9320, n_val=450
+  Fold 3: train_loss=0.5178, val_loss=0.5575, n_val=73
+  Fold 4: train_loss=0.4246, val_loss=0.9436, n_val=195
+  Fold 5: train_loss=0.4249, val_loss=1.5146, n_val=70
+  Fold 6: train_loss=0.4823, val_loss=0.8055, n_val=378
+  Fold 7: train_loss=0.4425, val_loss=1.1209, n_val=453
+  Fold 8: train_loss=0.4883, val_loss=2.9176, n_val=17
+  Fold 9: train_loss=0.4887, val_loss=0.2103, n_val=1
+  Fold 10: train_loss=0.4966, val_loss=0.5635, n_val=11
+
+Epoch 9 aggregated:
+  Train Loss (mean): 0.4574
+  AUC:               0.6242
+  Balanced Acc:      0.5908
+  F1:                0.3576
+  R2 cell_count:     -0.2907
+  R2 microcystin:    -0.2028
+  ✅ New best R2 (-0.2468)
+
+==================================================
+EPOCH 10
+==================================================
+  Fold 1: train_loss=0.3548, val_loss=1.6692, n_val=359
+  Fold 2: train_loss=0.3952, val_loss=0.8851, n_val=450
+  Fold 3: train_loss=0.4915, val_loss=0.6273, n_val=73
+  Fold 4: train_loss=0.4275, val_loss=1.0894, n_val=195
+  Fold 5: train_loss=0.3930, val_loss=1.5688, n_val=70
+  Fold 6: train_loss=0.4274, val_loss=1.2972, n_val=378
+  Fold 7: train_loss=0.4436, val_loss=1.0307, n_val=453
+  Fold 8: train_loss=0.4658, val_loss=3.5543, n_val=17
+  Fold 9: train_loss=0.4349, val_loss=0.3040, n_val=1
+  Fold 10: train_loss=0.4733, val_loss=0.5128, n_val=11
+
+Epoch 10 aggregated:
+  Train Loss (mean): 0.4307
+  AUC:               0.5286
+  Balanced Acc:      0.5248
+  F1:                0.2922
+  R2 cell_count:     -0.2465
+  R2 microcystin:    -0.3201
+  Patience: 1/40
+
+==================================================
+EPOCH 11
+==================================================
+  Fold 1: train_loss=0.3382, val_loss=1.4583, n_val=359
+  Fold 2: train_loss=0.4347, val_loss=0.9075, n_val=450
+  Fold 3: train_loss=0.4486, val_loss=0.5559, n_val=73
+  Fold 4: train_loss=0.4200, val_loss=1.2367, n_val=195
+  Fold 5: train_loss=0.4092, val_loss=1.5025, n_val=70
+  Fold 6: train_loss=0.4584, val_loss=0.7758, n_val=378
+  Fold 7: train_loss=0.4189, val_loss=1.1670, n_val=453
+  Fold 8: train_loss=0.4527, val_loss=3.6763, n_val=17
+  Fold 9: train_loss=0.4446, val_loss=0.2894, n_val=1
+  Fold 10: train_loss=0.4651, val_loss=0.5201, n_val=11
+
+Epoch 11 aggregated:
+  Train Loss (mean): 0.4290
+  AUC:               0.6113
+  Balanced Acc:      0.5893
+  F1:                0.3594
+  R2 cell_count:     -0.2461
+  R2 microcystin:    -0.3201
+  Patience: 2/40
+
+==================================================
+EPOCH 12
+==================================================
+  Fold 1: train_loss=0.2984, val_loss=1.7887, n_val=359
+  Fold 2: train_loss=0.3979, val_loss=1.0994, n_val=450
+  Fold 3: train_loss=0.4604, val_loss=0.2707, n_val=73
+  Fold 4: train_loss=0.4024, val_loss=0.9555, n_val=195
+  Fold 5: train_loss=0.3613, val_loss=1.6151, n_val=70
+  Fold 6: train_loss=0.4279, val_loss=1.0412, n_val=378
+  Fold 7: train_loss=0.4050, val_loss=1.5543, n_val=453
+  Fold 8: train_loss=0.4228, val_loss=3.4726, n_val=17
+  Fold 9: train_loss=0.4350, val_loss=2.7482, n_val=1
+  Fold 10: train_loss=0.4433, val_loss=0.6505, n_val=11
+
+Epoch 12 aggregated:
+  Train Loss (mean): 0.4054
+  AUC:               0.5372
+  Balanced Acc:      0.5232
+  F1:                0.2966
+  R2 cell_count:     -0.3764
+  R2 microcystin:    -0.2328
+  Patience: 3/40
+
+==================================================
+EPOCH 13
+==================================================
+  Fold 1: train_loss=0.3072, val_loss=1.6905, n_val=359
+  Fold 2: train_loss=0.3475, val_loss=0.9769, n_val=450
+  Fold 3: train_loss=0.4429, val_loss=0.7305, n_val=73
+  Fold 4: train_loss=0.3792, val_loss=0.9267, n_val=195
+  Fold 5: train_loss=0.3501, val_loss=1.5920, n_val=70
+  Fold 6: train_loss=0.4115, val_loss=0.7902, n_val=378
+  Fold 7: train_loss=0.4028, val_loss=1.2282, n_val=453
+  Fold 8: train_loss=0.4034, val_loss=3.3264, n_val=17
+  Fold 9: train_loss=0.3960, val_loss=0.2385, n_val=1
+  Fold 10: train_loss=0.4325, val_loss=0.5565, n_val=11
+
+Epoch 13 aggregated:
+  Train Loss (mean): 0.3873
+  AUC:               0.5797
+  Balanced Acc:      0.5448
+  F1:                0.2964
+  R2 cell_count:     -0.2677
+  R2 microcystin:    -0.2033
+  ✅ New best R2 (-0.2355)
+
+==================================================
+EPOCH 14
+==================================================
+  Fold 1: train_loss=0.3079, val_loss=1.6402, n_val=359
+  Fold 2: train_loss=0.3874, val_loss=0.9648, n_val=450
+  Fold 3: train_loss=0.4175, val_loss=0.4313, n_val=73
+  Fold 4: train_loss=0.3871, val_loss=0.9564, n_val=195
+  Fold 5: train_loss=0.3709, val_loss=1.6269, n_val=70
+  Fold 6: train_loss=0.4322, val_loss=0.8939, n_val=378
+  Fold 7: train_loss=0.3930, val_loss=0.9673, n_val=453
+  Fold 8: train_loss=0.3754, val_loss=3.5816, n_val=17
+  Fold 9: train_loss=0.4313, val_loss=0.3227, n_val=1
+  Fold 10: train_loss=0.4301, val_loss=1.0272, n_val=11
+
+Epoch 14 aggregated:
+  Train Loss (mean): 0.3933
+  AUC:               0.6069
+  Balanced Acc:      0.5874
+  F1:                0.3551
+  R2 cell_count:     -0.2157
+  R2 microcystin:    -0.3319
+  Patience: 1/40
+
+==================================================
+EPOCH 15
+==================================================
+  Fold 1: train_loss=0.2792, val_loss=1.5528, n_val=359
+  Fold 2: train_loss=0.3194, val_loss=0.9839, n_val=450
+  Fold 3: train_loss=0.4051, val_loss=0.2860, n_val=73
+  Fold 4: train_loss=0.4049, val_loss=1.1388, n_val=195
+  Fold 5: train_loss=0.3538, val_loss=1.7128, n_val=70
+  Fold 6: train_loss=0.3735, val_loss=1.0271, n_val=378
+  Fold 7: train_loss=0.3785, val_loss=0.9482, n_val=453
+  Fold 8: train_loss=0.4087, val_loss=3.3675, n_val=17
+  Fold 9: train_loss=0.3959, val_loss=0.6368, n_val=1
+  Fold 10: train_loss=0.3984, val_loss=0.9551, n_val=11
+
+Epoch 15 aggregated:
+  Train Loss (mean): 0.3717
+  AUC:               0.6290
+  Balanced Acc:      0.5970
+  F1:                0.3680
+  R2 cell_count:     -0.2422
+  R2 microcystin:    -0.2776
+  Patience: 2/40
+
+==================================================
+EPOCH 16
+==================================================
+  Fold 1: train_loss=0.2677, val_loss=1.6645, n_val=359
+  Fold 2: train_loss=0.3355, val_loss=0.9553, n_val=450
+  Fold 3: train_loss=0.4183, val_loss=0.6300, n_val=73
+  Fold 4: train_loss=0.3780, val_loss=1.0532, n_val=195
+  Fold 5: train_loss=0.3362, val_loss=2.2057, n_val=70
+  Fold 6: train_loss=0.3697, val_loss=1.0486, n_val=378
+  Fold 7: train_loss=0.3559, val_loss=0.9241, n_val=453
+  Fold 8: train_loss=0.3747, val_loss=3.6984, n_val=17
+  Fold 9: train_loss=0.3955, val_loss=0.3190, n_val=1
+  Fold 10: train_loss=0.3733, val_loss=1.0508, n_val=11
+
+Epoch 16 aggregated:
+  Train Loss (mean): 0.3605
+  AUC:               0.6168
+  Balanced Acc:      0.5936
+  F1:                0.3619
+  R2 cell_count:     -0.2709
+  R2 microcystin:    -0.2709
+  Patience: 3/40
+
+==================================================
+EPOCH 17
+==================================================
+  Fold 1: train_loss=0.2570, val_loss=1.7820, n_val=359
+  Fold 2: train_loss=0.3281, val_loss=1.0362, n_val=450
+  Fold 3: train_loss=0.3988, val_loss=0.2940, n_val=73
+  Fold 4: train_loss=0.3337, val_loss=0.8653, n_val=195
+  Fold 5: train_loss=0.3506, val_loss=1.6314, n_val=70
+  Fold 6: train_loss=0.3457, val_loss=0.8453, n_val=378
+  Fold 7: train_loss=0.3801, val_loss=1.3187, n_val=453
+  Fold 8: train_loss=0.3443, val_loss=3.6842, n_val=17
+  Fold 9: train_loss=0.3764, val_loss=0.2183, n_val=1
+  Fold 10: train_loss=0.3819, val_loss=0.8163, n_val=11
+
+Epoch 17 aggregated:
+  Train Loss (mean): 0.3497
+  AUC:               0.5767
+  Balanced Acc:      0.5451
+  F1:                0.2972
+  R2 cell_count:     -0.3248
+  R2 microcystin:    -0.2761
+  Patience: 4/40
+
+==================================================
+EPOCH 18
+==================================================
+  Fold 1: train_loss=0.2329, val_loss=1.7181, n_val=359
+  Fold 2: train_loss=0.3595, val_loss=0.9639, n_val=450
+  Fold 3: train_loss=0.3726, val_loss=0.2762, n_val=73
+  Fold 4: train_loss=0.3217, val_loss=1.0203, n_val=195
+  Fold 5: train_loss=0.3401, val_loss=1.5689, n_val=70
+  Fold 6: train_loss=0.3401, val_loss=0.8632, n_val=378
+  Fold 7: train_loss=0.3646, val_loss=0.8887, n_val=453
+  Fold 8: train_loss=0.3489, val_loss=4.0111, n_val=17
+  Fold 9: train_loss=0.3738, val_loss=0.2479, n_val=1
+  Fold 10: train_loss=0.3668, val_loss=1.5657, n_val=11
+
+Epoch 18 aggregated:
+  Train Loss (mean): 0.3421
+  AUC:               0.6579
+  Balanced Acc:      0.6130
+  F1:                0.3846
+  R2 cell_count:     -0.2290
+  R2 microcystin:    -0.3070
+  ✅ New best classification (AUC + BalAcc)
+
+==================================================
+EPOCH 19
+==================================================
+  Fold 1: train_loss=0.2296, val_loss=1.6835, n_val=359
+  Fold 2: train_loss=0.3339, val_loss=0.9919, n_val=450
+  Fold 3: train_loss=0.3880, val_loss=0.5008, n_val=73
+  Fold 4: train_loss=0.3186, val_loss=1.0269, n_val=195
+  Fold 5: train_loss=0.3392, val_loss=1.7685, n_val=70
+  Fold 6: train_loss=0.2980, val_loss=0.8664, n_val=378
+  Fold 7: train_loss=0.3540, val_loss=0.9618, n_val=453
+  Fold 8: train_loss=0.3318, val_loss=3.7706, n_val=17
+  Fold 9: train_loss=0.3558, val_loss=0.1684, n_val=1
+  Fold 10: train_loss=0.3500, val_loss=0.8403, n_val=11
+
+Epoch 19 aggregated:
+  Train Loss (mean): 0.3299
+  AUC:               0.6477
+  Balanced Acc:      0.6073
+  F1:                0.3783
+  R2 cell_count:     -0.2287
+  R2 microcystin:    -0.2479
+  Patience: 1/40
+
+==================================================
+EPOCH 20
+==================================================
+  Fold 1: train_loss=0.2429, val_loss=1.7422, n_val=359
+  Fold 2: train_loss=0.3294, val_loss=1.0623, n_val=450
+  Fold 3: train_loss=0.3531, val_loss=0.3447, n_val=73
+  Fold 4: train_loss=0.3524, val_loss=0.9881, n_val=195
+  Fold 5: train_loss=0.3136, val_loss=1.7828, n_val=70
+  Fold 6: train_loss=0.3199, val_loss=0.9012, n_val=378
+  Fold 7: train_loss=0.3575, val_loss=0.9729, n_val=453
+  Fold 8: train_loss=0.3233, val_loss=3.7760, n_val=17
+  Fold 9: train_loss=0.3143, val_loss=0.5710, n_val=1
+  Fold 10: train_loss=0.3760, val_loss=1.1218, n_val=11
+
+Epoch 20 aggregated:
+  Train Loss (mean): 0.3282
+  AUC:               0.5934
+  Balanced Acc:      0.5523
+  F1:                0.3032
+  R2 cell_count:     -0.2123
+  R2 microcystin:    -0.2640
+  Patience: 2/40
+
+==================================================
+EPOCH 21
+==================================================
+  Fold 1: train_loss=0.2256, val_loss=1.7264, n_val=359
+  Fold 2: train_loss=0.2964, val_loss=1.1114, n_val=450
+  Fold 3: train_loss=0.3490, val_loss=0.7598, n_val=73
+  Fold 4: train_loss=0.2951, val_loss=0.9140, n_val=195
+  Fold 5: train_loss=0.3066, val_loss=1.5917, n_val=70
+  Fold 6: train_loss=0.3058, val_loss=0.7976, n_val=378
+  Fold 7: train_loss=0.3300, val_loss=1.2458, n_val=453
+  Fold 8: train_loss=0.3095, val_loss=4.0321, n_val=17
+  Fold 9: train_loss=0.3259, val_loss=0.2458, n_val=1
+  Fold 10: train_loss=0.3280, val_loss=1.6007, n_val=11
+
+Epoch 21 aggregated:
+  Train Loss (mean): 0.3072
+  AUC:               0.6196
+  Balanced Acc:      0.6014
+  F1:                0.3720
+  R2 cell_count:     -0.2611
+  R2 microcystin:    -0.2413
+  Patience: 3/40
+
+==================================================
+EPOCH 22
+==================================================
+  Fold 1: train_loss=0.2316, val_loss=1.6797, n_val=359
+  Fold 2: train_loss=0.2597, val_loss=0.9005, n_val=450
+  Fold 3: train_loss=0.3310, val_loss=0.4992, n_val=73
+  Fold 4: train_loss=0.3239, val_loss=0.9013, n_val=195
+  Fold 5: train_loss=0.3069, val_loss=1.8252, n_val=70
+  Fold 6: train_loss=0.2856, val_loss=1.0188, n_val=378
+  Fold 7: train_loss=0.3071, val_loss=1.6578, n_val=453
+  Fold 8: train_loss=0.3234, val_loss=4.0174, n_val=17
+  Fold 9: train_loss=0.2999, val_loss=0.1147, n_val=1
+  Fold 10: train_loss=0.3261, val_loss=1.2551, n_val=11
+
+Epoch 22 aggregated:
+  Train Loss (mean): 0.2995
+  AUC:               0.6074
+  Balanced Acc:      0.5836
+  F1:                0.3531
+  R2 cell_count:     -0.4438
+  R2 microcystin:    -0.2914
+  Patience: 4/40
+
+==================================================
+EPOCH 23
+==================================================
+  Fold 1: train_loss=0.2127, val_loss=1.7436, n_val=359
+  Fold 2: train_loss=0.2818, val_loss=1.1193, n_val=450
+  Fold 3: train_loss=0.3279, val_loss=0.7251, n_val=73
+  Fold 4: train_loss=0.2858, val_loss=0.9461, n_val=195
+  Fold 5: train_loss=0.3090, val_loss=1.6242, n_val=70
+  Fold 6: train_loss=0.2894, val_loss=1.0388, n_val=378
+  Fold 7: train_loss=0.3116, val_loss=0.9540, n_val=453
+  Fold 8: train_loss=0.3226, val_loss=3.7940, n_val=17
+  Fold 9: train_loss=0.3456, val_loss=0.2831, n_val=1
+  Fold 10: train_loss=0.3385, val_loss=0.6840, n_val=11
+
+Epoch 23 aggregated:
+  Train Loss (mean): 0.3025
+  AUC:               0.6422
+  Balanced Acc:      0.6141
+  F1:                0.3877
+  R2 cell_count:     -0.2284
+  R2 microcystin:    -0.2573
+  Patience: 5/40
+
+==================================================
+EPOCH 24
+==================================================
+  Fold 1: train_loss=0.1883, val_loss=1.8900, n_val=359
+  Fold 2: train_loss=0.2873, val_loss=1.0612, n_val=450
+  Fold 3: train_loss=0.3616, val_loss=0.4718, n_val=73
+  Fold 4: train_loss=0.3166, val_loss=1.0918, n_val=195
+  Fold 5: train_loss=0.2877, val_loss=1.6402, n_val=70
+  Fold 6: train_loss=0.2782, val_loss=0.8642, n_val=378
+  Fold 7: train_loss=0.3211, val_loss=1.0491, n_val=453
+  Fold 8: train_loss=0.3203, val_loss=4.8796, n_val=17
+  Fold 9: train_loss=0.3262, val_loss=0.6680, n_val=1
+  Fold 10: train_loss=0.3169, val_loss=1.9657, n_val=11
+
+Epoch 24 aggregated:
+  Train Loss (mean): 0.3004
+  AUC:               0.5840
+  Balanced Acc:      0.5626
+  F1:                0.3179
+  R2 cell_count:     -0.2735
+  R2 microcystin:    -0.3599
+  Patience: 6/40
+
+==================================================
+EPOCH 25
+==================================================
+  Fold 1: train_loss=0.2197, val_loss=1.7594, n_val=359
+  Fold 2: train_loss=0.2893, val_loss=0.9321, n_val=450
+  Fold 3: train_loss=0.3272, val_loss=0.6663, n_val=73
+  Fold 4: train_loss=0.2711, val_loss=1.0191, n_val=195
+  Fold 5: train_loss=0.2908, val_loss=1.7222, n_val=70
+  Fold 6: train_loss=0.2801, val_loss=0.8736, n_val=378
+  Fold 7: train_loss=0.2864, val_loss=1.3477, n_val=453
+  Fold 8: train_loss=0.3253, val_loss=4.2607, n_val=17
+  Fold 9: train_loss=0.3037, val_loss=0.4653, n_val=1
+  Fold 10: train_loss=0.3050, val_loss=1.0544, n_val=11
+
+Epoch 25 aggregated:
+  Train Loss (mean): 0.2899
+  AUC:               0.6052
+  Balanced Acc:      0.5818
+  F1:                0.3468
+  R2 cell_count:     -0.3225
+  R2 microcystin:    -0.2941
+  Patience: 7/40
+
+==================================================
+EPOCH 26
+==================================================
+  Fold 1: train_loss=0.1964, val_loss=1.7317, n_val=359
+  Fold 2: train_loss=0.2893, val_loss=1.0713, n_val=450
+  Fold 3: train_loss=0.3371, val_loss=0.4880, n_val=73
+  Fold 4: train_loss=0.2731, val_loss=1.1616, n_val=195
+  Fold 5: train_loss=0.2516, val_loss=2.1692, n_val=70
+  Fold 6: train_loss=0.2860, val_loss=0.9058, n_val=378
+  Fold 7: train_loss=0.2602, val_loss=1.3346, n_val=453
+  Fold 8: train_loss=0.2813, val_loss=4.2454, n_val=17
+  Fold 9: train_loss=0.3152, val_loss=0.1844, n_val=1
+  Fold 10: train_loss=0.2966, val_loss=1.4203, n_val=11
+
+Epoch 26 aggregated:
+  Train Loss (mean): 0.2787
+  AUC:               0.5918
+  Balanced Acc:      0.5799
+  F1:                0.3469
+  R2 cell_count:     -0.3029
+  R2 microcystin:    -0.2794
+  Patience: 8/40
+
+==================================================
+EPOCH 27
+==================================================
+  Fold 1: train_loss=0.1979, val_loss=1.7915, n_val=359
+  Fold 2: train_loss=0.2725, val_loss=0.9364, n_val=450
+  Fold 3: train_loss=0.2887, val_loss=0.5733, n_val=73
+  Fold 4: train_loss=0.2658, val_loss=1.0608, n_val=195
+  Fold 5: train_loss=0.2869, val_loss=1.6678, n_val=70
+  Fold 6: train_loss=0.2830, val_loss=0.9340, n_val=378
+  Fold 7: train_loss=0.2907, val_loss=1.1403, n_val=453
+  Fold 8: train_loss=0.2769, val_loss=3.6914, n_val=17
+  Fold 9: train_loss=0.2909, val_loss=0.3099, n_val=1
+  Fold 10: train_loss=0.2815, val_loss=1.5576, n_val=11
+
+Epoch 27 aggregated:
+  Train Loss (mean): 0.2735
+  AUC:               0.6110
+  Balanced Acc:      0.5763
+  F1:                0.3357
+  R2 cell_count:     -0.2839
+  R2 microcystin:    -0.2733
+  Patience: 9/40
+
+==================================================
+EPOCH 28
+==================================================
+  Fold 1: train_loss=0.1806, val_loss=1.8450, n_val=359
+  Fold 2: train_loss=0.2522, val_loss=0.9147, n_val=450
+  Fold 3: train_loss=0.3072, val_loss=0.3590, n_val=73
+  Fold 4: train_loss=0.2571, val_loss=1.0165, n_val=195
+  Fold 5: train_loss=0.2756, val_loss=1.8834, n_val=70
+  Fold 6: train_loss=0.2792, val_loss=0.9844, n_val=378
+  Fold 7: train_loss=0.2592, val_loss=1.2178, n_val=453
+  Fold 8: train_loss=0.2586, val_loss=4.2691, n_val=17
+  Fold 9: train_loss=0.2998, val_loss=0.4766, n_val=1
+  Fold 10: train_loss=0.2610, val_loss=1.2268, n_val=11
+
+Epoch 28 aggregated:
+  Train Loss (mean): 0.2631
+  AUC:               0.6071
+  Balanced Acc:      0.5712
+  F1:                0.3337
+  R2 cell_count:     -0.2984
+  R2 microcystin:    -0.2485
+  Patience: 10/40
+
+==================================================
+EPOCH 29
+==================================================
+  Fold 1: train_loss=0.1735, val_loss=1.8403, n_val=359
+  Fold 2: train_loss=0.2768, val_loss=1.0475, n_val=450
+  Fold 3: train_loss=0.2971, val_loss=0.9563, n_val=73
+  Fold 4: train_loss=0.2594, val_loss=0.9737, n_val=195
+  Fold 5: train_loss=0.2738, val_loss=2.0051, n_val=70
+  Fold 6: train_loss=0.2687, val_loss=0.9098, n_val=378
+  Fold 7: train_loss=0.2642, val_loss=1.1427, n_val=453
+  Fold 8: train_loss=0.2480, val_loss=3.8681, n_val=17
+  Fold 9: train_loss=0.2973, val_loss=0.3142, n_val=1
+  Fold 10: train_loss=0.2925, val_loss=1.0842, n_val=11
+
+Epoch 29 aggregated:
+  Train Loss (mean): 0.2651
+  AUC:               0.5996
+  Balanced Acc:      0.5663
+  F1:                0.3239
+  R2 cell_count:     -0.2804
+  R2 microcystin:    -0.3109
+  Patience: 11/40
+
+==================================================
+EPOCH 30
+==================================================
+  Fold 1: train_loss=0.1800, val_loss=1.8430, n_val=359
+  Fold 2: train_loss=0.2703, val_loss=0.9981, n_val=450
+  Fold 3: train_loss=0.2848, val_loss=0.7998, n_val=73
+  Fold 4: train_loss=0.2421, val_loss=0.8253, n_val=195
+  Fold 5: train_loss=0.2650, val_loss=1.9354, n_val=70
+  Fold 6: train_loss=0.2948, val_loss=0.7963, n_val=378
+  Fold 7: train_loss=0.2652, val_loss=1.1306, n_val=453
+  Fold 8: train_loss=0.2967, val_loss=4.5682, n_val=17
+  Fold 9: train_loss=0.2565, val_loss=0.2489, n_val=1
+  Fold 10: train_loss=0.2844, val_loss=1.1406, n_val=11
+
+Epoch 30 aggregated:
+  Train Loss (mean): 0.2640
+  AUC:               0.6309
+  Balanced Acc:      0.5946
+  F1:                0.3567
+  R2 cell_count:     -0.2898
+  R2 microcystin:    -0.2505
+  Patience: 12/40
+
+==================================================
+EPOCH 31
+==================================================
+  Fold 1: train_loss=0.1526, val_loss=2.0012, n_val=359
+  Fold 2: train_loss=0.2587, val_loss=1.0419, n_val=450
+  Fold 3: train_loss=0.3073, val_loss=0.9454, n_val=73
+  Fold 4: train_loss=0.2222, val_loss=1.0124, n_val=195
+  Fold 5: train_loss=0.2375, val_loss=1.6676, n_val=70
+  Fold 6: train_loss=0.2494, val_loss=1.0028, n_val=378
+  Fold 7: train_loss=0.2773, val_loss=1.0838, n_val=453
+  Fold 8: train_loss=0.2592, val_loss=3.8363, n_val=17
+  Fold 9: train_loss=0.2740, val_loss=0.2260, n_val=1
+  Fold 10: train_loss=0.2703, val_loss=1.1534, n_val=11
+
+Epoch 31 aggregated:
+  Train Loss (mean): 0.2509
+  AUC:               0.6129
+  Balanced Acc:      0.5921
+  F1:                0.3553
+  R2 cell_count:     -0.2718
+  R2 microcystin:    -0.2668
+  Patience: 13/40
+
+==================================================
+EPOCH 32
+==================================================
+  Fold 1: train_loss=0.1803, val_loss=2.0284, n_val=359
+  Fold 2: train_loss=0.2327, val_loss=1.0334, n_val=450
+  Fold 3: train_loss=0.2771, val_loss=0.4136, n_val=73
+  Fold 4: train_loss=0.2517, val_loss=1.1102, n_val=195
+  Fold 5: train_loss=0.2618, val_loss=1.6570, n_val=70
+  Fold 6: train_loss=0.2765, val_loss=0.8955, n_val=378
+  Fold 7: train_loss=0.2619, val_loss=1.1561, n_val=453
+  Fold 8: train_loss=0.2598, val_loss=3.9419, n_val=17
+  Fold 9: train_loss=0.2724, val_loss=0.2126, n_val=1
+  Fold 10: train_loss=0.2880, val_loss=1.4242, n_val=11
+
+Epoch 32 aggregated:
+  Train Loss (mean): 0.2562
+  AUC:               0.6065
+  Balanced Acc:      0.5648
+  F1:                0.3186
+  R2 cell_count:     -0.3280
+  R2 microcystin:    -0.2554
+  Patience: 14/40
+
+==================================================
+EPOCH 33
+==================================================
+  Fold 1: train_loss=0.1539, val_loss=1.8067, n_val=359
+  Fold 2: train_loss=0.2207, val_loss=0.9746, n_val=450
+  Fold 3: train_loss=0.2828, val_loss=0.9103, n_val=73
+  Fold 4: train_loss=0.2291, val_loss=0.9897, n_val=195
+  Fold 5: train_loss=0.2432, val_loss=1.6725, n_val=70
+  Fold 6: train_loss=0.2787, val_loss=0.8832, n_val=378
+  Fold 7: train_loss=0.2636, val_loss=1.1950, n_val=453
+  Fold 8: train_loss=0.2483, val_loss=4.3313, n_val=17
+  Fold 9: train_loss=0.2885, val_loss=0.2041, n_val=1
+  Fold 10: train_loss=0.2693, val_loss=2.3948, n_val=11
+
+Epoch 33 aggregated:
+  Train Loss (mean): 0.2478
+  AUC:               0.5919
+  Balanced Acc:      0.5626
+  F1:                0.3204
+  R2 cell_count:     -0.2168
+  R2 microcystin:    -0.3134
+  Patience: 15/40
+
+==================================================
+EPOCH 34
+==================================================
+  Fold 1: train_loss=0.1651, val_loss=1.9654, n_val=359
+  Fold 2: train_loss=0.2100, val_loss=1.0685, n_val=450
+  Fold 3: train_loss=0.2713, val_loss=1.0603, n_val=73
+  Fold 4: train_loss=0.2526, val_loss=1.0479, n_val=195
+  Fold 5: train_loss=0.2468, val_loss=1.6854, n_val=70
+  Fold 6: train_loss=0.2245, val_loss=0.9039, n_val=378
+  Fold 7: train_loss=0.2559, val_loss=0.9962, n_val=453
+  Fold 8: train_loss=0.2549, val_loss=4.1269, n_val=17
+  Fold 9: train_loss=0.2858, val_loss=0.2456, n_val=1
+  Fold 10: train_loss=0.2634, val_loss=2.0517, n_val=11
+
+Epoch 34 aggregated:
+  Train Loss (mean): 0.2430
+  AUC:               0.6362
+  Balanced Acc:      0.6027
+  F1:                0.3698
+  R2 cell_count:     -0.2711
+  R2 microcystin:    -0.2175
+  Patience: 16/40
+
+==================================================
+EPOCH 35
+==================================================
+  Fold 1: train_loss=0.1723, val_loss=1.8864, n_val=359
+  Fold 2: train_loss=0.2250, val_loss=0.9680, n_val=450
+  Fold 3: train_loss=0.2436, val_loss=0.6368, n_val=73
+  Fold 4: train_loss=0.2247, val_loss=1.0005, n_val=195
+  Fold 5: train_loss=0.2347, val_loss=1.8054, n_val=70
+  Fold 6: train_loss=0.2377, val_loss=0.9557, n_val=378
+  Fold 7: train_loss=0.2457, val_loss=1.2449, n_val=453
+  Fold 8: train_loss=0.2660, val_loss=4.0461, n_val=17
+  Fold 9: train_loss=0.2655, val_loss=0.1814, n_val=1
+  Fold 10: train_loss=0.2609, val_loss=2.4540, n_val=11
+
+Epoch 35 aggregated:
+  Train Loss (mean): 0.2376
+  AUC:               0.5949
+  Balanced Acc:      0.5626
+  F1:                0.3162
+  R2 cell_count:     -0.3118
+  R2 microcystin:    -0.3067
+  Patience: 17/40
+
+==================================================
+EPOCH 36
+==================================================
+  Fold 1: train_loss=0.1665, val_loss=2.0126, n_val=359
+  Fold 2: train_loss=0.2311, val_loss=0.9554, n_val=450
+  Fold 3: train_loss=0.2629, val_loss=0.4441, n_val=73
+  Fold 4: train_loss=0.2325, val_loss=0.9439, n_val=195
+  Fold 5: train_loss=0.2326, val_loss=1.9207, n_val=70
+  Fold 6: train_loss=0.2534, val_loss=0.8659, n_val=378
+  Fold 7: train_loss=0.2505, val_loss=1.0971, n_val=453
+  Fold 8: train_loss=0.2580, val_loss=4.5342, n_val=17
+  Fold 9: train_loss=0.2448, val_loss=0.2097, n_val=1
+  Fold 10: train_loss=0.2643, val_loss=1.3171, n_val=11
+
+Epoch 36 aggregated:
+  Train Loss (mean): 0.2397
+  AUC:               0.5684
+  Balanced Acc:      0.5408
+  F1:                0.2807
+  R2 cell_count:     -0.1864
+  R2 microcystin:    -0.2757
+  ✅ New best R2 (-0.2311)
+
+==================================================
+EPOCH 37
+==================================================
+  Fold 1: train_loss=0.1533, val_loss=1.9105, n_val=359
+  Fold 2: train_loss=0.2204, val_loss=1.0062, n_val=450
+  Fold 3: train_loss=0.2856, val_loss=0.5693, n_val=73
+  Fold 4: train_loss=0.2103, val_loss=1.0228, n_val=195
+  Fold 5: train_loss=0.2486, val_loss=1.9376, n_val=70
+  Fold 6: train_loss=0.2214, val_loss=0.9661, n_val=378
+  Fold 7: train_loss=0.2467, val_loss=0.9489, n_val=453
+  Fold 8: train_loss=0.2265, val_loss=3.7600, n_val=17
+  Fold 9: train_loss=0.2578, val_loss=0.1810, n_val=1
+  Fold 10: train_loss=0.2656, val_loss=1.2337, n_val=11
+
+Epoch 37 aggregated:
+  Train Loss (mean): 0.2336
+  AUC:               0.6051
+  Balanced Acc:      0.5688
+  F1:                0.3226
+  R2 cell_count:     -0.2063
+  R2 microcystin:    -0.2911
+  Patience: 1/40
+
+==================================================
+EPOCH 38
+==================================================
+  Fold 1: train_loss=0.1516, val_loss=1.8253, n_val=359
+  Fold 2: train_loss=0.2105, val_loss=1.0665, n_val=450
+  Fold 3: train_loss=0.2596, val_loss=0.4069, n_val=73
+  Fold 4: train_loss=0.2434, val_loss=1.0177, n_val=195
+  Fold 5: train_loss=0.2019, val_loss=1.8149, n_val=70
+  Fold 6: train_loss=0.2412, val_loss=1.0017, n_val=378
+  Fold 7: train_loss=0.2254, val_loss=1.1648, n_val=453
+  Fold 8: train_loss=0.2502, val_loss=3.7929, n_val=17
+  Fold 9: train_loss=0.2478, val_loss=0.1596, n_val=1
+  Fold 10: train_loss=0.2478, val_loss=1.7904, n_val=11
+
+Epoch 38 aggregated:
+  Train Loss (mean): 0.2279
+  AUC:               0.6089
+  Balanced Acc:      0.5803
+  F1:                0.3424
+  R2 cell_count:     -0.2772
+  R2 microcystin:    -0.2651
+  Patience: 2/40
+
+==================================================
+EPOCH 39
+==================================================
+  Fold 1: train_loss=0.1522, val_loss=1.8837, n_val=359
+  Fold 2: train_loss=0.2133, val_loss=1.0159, n_val=450
+  Fold 3: train_loss=0.2645, val_loss=0.7145, n_val=73
+  Fold 4: train_loss=0.2350, val_loss=0.9941, n_val=195
+  Fold 5: train_loss=0.2360, val_loss=1.8274, n_val=70
+  Fold 6: train_loss=0.2328, val_loss=0.9018, n_val=378
+  Fold 7: train_loss=0.2223, val_loss=1.2625, n_val=453
+  Fold 8: train_loss=0.2368, val_loss=3.8090, n_val=17
+  Fold 9: train_loss=0.2330, val_loss=0.2596, n_val=1
+  Fold 10: train_loss=0.2519, val_loss=2.0518, n_val=11
+
+Epoch 39 aggregated:
+  Train Loss (mean): 0.2278
+  AUC:               0.5919
+  Balanced Acc:      0.5527
+  F1:                0.2954
+  R2 cell_count:     -0.3178
+  R2 microcystin:    -0.2427
+  Patience: 3/40
+
+==================================================
+EPOCH 40
+==================================================
+  Fold 1: train_loss=0.1439, val_loss=2.0416, n_val=359
+  Fold 2: train_loss=0.2227, val_loss=1.1545, n_val=450
+  Fold 3: train_loss=0.2358, val_loss=0.4933, n_val=73
+  Fold 4: train_loss=0.2203, val_loss=1.0405, n_val=195
+  Fold 5: train_loss=0.2198, val_loss=1.9926, n_val=70
+  Fold 6: train_loss=0.2383, val_loss=0.9213, n_val=378
+  Fold 7: train_loss=0.2329, val_loss=1.0986, n_val=453
+  Fold 8: train_loss=0.2094, val_loss=3.8870, n_val=17
+  Fold 9: train_loss=0.2142, val_loss=0.1369, n_val=1
+  Fold 10: train_loss=0.2355, val_loss=2.5334, n_val=11
+
+Epoch 40 aggregated:
+  Train Loss (mean): 0.2173
+  AUC:               0.6000
+  Balanced Acc:      0.5750
+  F1:                0.3333
+  R2 cell_count:     -0.3374
+  R2 microcystin:    -0.2377
+  Patience: 4/40
+
+==================================================
+EPOCH 41
+==================================================
+  Fold 1: train_loss=0.1564, val_loss=1.8635, n_val=359
+  Fold 2: train_loss=0.1998, val_loss=1.1405, n_val=450
+  Fold 3: train_loss=0.2522, val_loss=0.4676, n_val=73
+  Fold 4: train_loss=0.2441, val_loss=1.0501, n_val=195
+  Fold 5: train_loss=0.2280, val_loss=2.1150, n_val=70
+  Fold 6: train_loss=0.2049, val_loss=0.8175, n_val=378
+  Fold 7: train_loss=0.2681, val_loss=0.9082, n_val=453
+  Fold 8: train_loss=0.2184, val_loss=4.1407, n_val=17
+  Fold 9: train_loss=0.2264, val_loss=0.3148, n_val=1
+  Fold 10: train_loss=0.2418, val_loss=1.9502, n_val=11
+
+Epoch 41 aggregated:
+  Train Loss (mean): 0.2240
+  AUC:               0.6146
+  Balanced Acc:      0.5797
+  F1:                0.3326
+  R2 cell_count:     -0.1755
+  R2 microcystin:    -0.3094
+  Patience: 5/40
+
+==================================================
+EPOCH 42
+==================================================
+  Fold 1: train_loss=0.1319, val_loss=1.8614, n_val=359
+  Fold 2: train_loss=0.2017, val_loss=0.9768, n_val=450
+  Fold 3: train_loss=0.2413, val_loss=0.4126, n_val=73
+  Fold 4: train_loss=0.2299, val_loss=1.0726, n_val=195
+  Fold 5: train_loss=0.2132, val_loss=1.7286, n_val=70
+  Fold 6: train_loss=0.2185, val_loss=0.8635, n_val=378
+  Fold 7: train_loss=0.2080, val_loss=0.8538, n_val=453
+  Fold 8: train_loss=0.2307, val_loss=4.0990, n_val=17
+  Fold 9: train_loss=0.2491, val_loss=0.2279, n_val=1
+  Fold 10: train_loss=0.2274, val_loss=2.2050, n_val=11
+
+Epoch 42 aggregated:
+  Train Loss (mean): 0.2152
+  AUC:               0.6392
+  Balanced Acc:      0.5947
+  F1:                0.3531
+  R2 cell_count:     -0.1955
+  R2 microcystin:    -0.2871
+  Patience: 6/40
+
+==================================================
+EPOCH 43
+==================================================
+  Fold 1: train_loss=0.1359, val_loss=2.0735, n_val=359
+  Fold 2: train_loss=0.2172, val_loss=1.1746, n_val=450
+  Fold 3: train_loss=0.2420, val_loss=0.5697, n_val=73
+  Fold 4: train_loss=0.2220, val_loss=1.1552, n_val=195
+  Fold 5: train_loss=0.2259, val_loss=1.7553, n_val=70
+  Fold 6: train_loss=0.2179, val_loss=0.8466, n_val=378
+  Fold 7: train_loss=0.2379, val_loss=0.9765, n_val=453
+  Fold 8: train_loss=0.2317, val_loss=4.1744, n_val=17
+  Fold 9: train_loss=0.2217, val_loss=0.1906, n_val=1
+  Fold 10: train_loss=0.2153, val_loss=2.5506, n_val=11
+
+Epoch 43 aggregated:
+  Train Loss (mean): 0.2168
+  AUC:               0.6046
+  Balanced Acc:      0.5648
+  F1:                0.3150
+  R2 cell_count:     -0.2498
+  R2 microcystin:    -0.2821
+  Patience: 7/40
+
+==================================================
+EPOCH 44
+==================================================
+  Fold 1: train_loss=0.1492, val_loss=1.9049, n_val=359
+  Fold 2: train_loss=0.2064, val_loss=1.0958, n_val=450
+  Fold 3: train_loss=0.2339, val_loss=0.4762, n_val=73
+  Fold 4: train_loss=0.2072, val_loss=0.9391, n_val=195
+  Fold 5: train_loss=0.2072, val_loss=1.7959, n_val=70
+  Fold 6: train_loss=0.1990, val_loss=0.9200, n_val=378
+  Fold 7: train_loss=0.2187, val_loss=1.3269, n_val=453
+  Fold 8: train_loss=0.2186, val_loss=4.0083, n_val=17
+  Fold 9: train_loss=0.1950, val_loss=0.2055, n_val=1
+  Fold 10: train_loss=0.2304, val_loss=1.8483, n_val=11
+
+Epoch 44 aggregated:
+  Train Loss (mean): 0.2065
+  AUC:               0.6179
+  Balanced Acc:      0.5791
+  F1:                0.3348
+  R2 cell_count:     -0.3542
+  R2 microcystin:    -0.2707
+  Patience: 8/40
+
+==================================================
+EPOCH 45
+==================================================
+  Fold 1: train_loss=0.1178, val_loss=2.1237, n_val=359
+  Fold 2: train_loss=0.2044, val_loss=1.0543, n_val=450
+  Fold 3: train_loss=0.2703, val_loss=0.4668, n_val=73
+  Fold 4: train_loss=0.1945, val_loss=0.9395, n_val=195
+  Fold 5: train_loss=0.2239, val_loss=1.9096, n_val=70
+  Fold 6: train_loss=0.2151, val_loss=0.9386, n_val=378
+  Fold 7: train_loss=0.2349, val_loss=1.0159, n_val=453
+  Fold 8: train_loss=0.2106, val_loss=3.8578, n_val=17
+  Fold 9: train_loss=0.2378, val_loss=0.2128, n_val=1
+  Fold 10: train_loss=0.2078, val_loss=2.4695, n_val=11
+
+Epoch 45 aggregated:
+  Train Loss (mean): 0.2117
+  AUC:               0.6199
+  Balanced Acc:      0.5884
+  F1:                0.3475
+  R2 cell_count:     -0.2820
+  R2 microcystin:    -0.2687
+  Patience: 9/40
+
+==================================================
+EPOCH 46
+==================================================
+  Fold 1: train_loss=0.1324, val_loss=1.8903, n_val=359
+  Fold 2: train_loss=0.1895, val_loss=1.1043, n_val=450
+  Fold 3: train_loss=0.2378, val_loss=0.2865, n_val=73
+  Fold 4: train_loss=0.2089, val_loss=1.0784, n_val=195
+  Fold 5: train_loss=0.1936, val_loss=2.0490, n_val=70
+  Fold 6: train_loss=0.2107, val_loss=0.9352, n_val=378
+  Fold 7: train_loss=0.2026, val_loss=0.9779, n_val=453
+  Fold 8: train_loss=0.2225, val_loss=3.9797, n_val=17
+  Fold 9: train_loss=0.2185, val_loss=0.1756, n_val=1
+  Fold 10: train_loss=0.2247, val_loss=2.8814, n_val=11
+
+Epoch 46 aggregated:
+  Train Loss (mean): 0.2041
+  AUC:               0.6317
+  Balanced Acc:      0.5950
+  F1:                0.3546
+  R2 cell_count:     -0.2884
+  R2 microcystin:    -0.2429
+  Patience: 10/40
+
+==================================================
+EPOCH 47
+==================================================
+  Fold 1: train_loss=0.1206, val_loss=2.1176, n_val=359
+  Fold 2: train_loss=0.2007, val_loss=1.1095, n_val=450
+  Fold 3: train_loss=0.2402, val_loss=0.6563, n_val=73
+  Fold 4: train_loss=0.2056, val_loss=0.9798, n_val=195
+  Fold 5: train_loss=0.2127, val_loss=1.9700, n_val=70
+  Fold 6: train_loss=0.2113, val_loss=0.8904, n_val=378
+  Fold 7: train_loss=0.1977, val_loss=0.8514, n_val=453
+  Fold 8: train_loss=0.2370, val_loss=4.1940, n_val=17
+  Fold 9: train_loss=0.2233, val_loss=0.2300, n_val=1
+  Fold 10: train_loss=0.2164, val_loss=3.0419, n_val=11
+
+Epoch 47 aggregated:
+  Train Loss (mean): 0.2066
+  AUC:               0.6127
+  Balanced Acc:      0.5773
+  F1:                0.3203
+  R2 cell_count:     -0.1930
+  R2 microcystin:    -0.2683
+  ✅ New best R2 (-0.2306)
+
+==================================================
+EPOCH 48
+==================================================
+  Fold 1: train_loss=0.1311, val_loss=1.9130, n_val=359
+  Fold 2: train_loss=0.1791, val_loss=1.1626, n_val=450
+  Fold 3: train_loss=0.2341, val_loss=0.7145, n_val=73
+  Fold 4: train_loss=0.2200, val_loss=1.1059, n_val=195
+  Fold 5: train_loss=0.1950, val_loss=1.9042, n_val=70
+  Fold 6: train_loss=0.2041, val_loss=0.9694, n_val=378
+  Fold 7: train_loss=0.2130, val_loss=1.2764, n_val=453
+  Fold 8: train_loss=0.2276, val_loss=3.9143, n_val=17
+  Fold 9: train_loss=0.2169, val_loss=0.1391, n_val=1
+  Fold 10: train_loss=0.2096, val_loss=2.3951, n_val=11
+
+Epoch 48 aggregated:
+  Train Loss (mean): 0.2031
+  AUC:               0.5905
+  Balanced Acc:      0.5682
+  F1:                0.3251
+  R2 cell_count:     -0.3360
+  R2 microcystin:    -0.2590
+  Patience: 1/40
+
+==================================================
+EPOCH 49
+==================================================
+  Fold 1: train_loss=0.1080, val_loss=2.0794, n_val=359
+  Fold 2: train_loss=0.1841, val_loss=1.1420, n_val=450
+  Fold 3: train_loss=0.2023, val_loss=0.5399, n_val=73
+  Fold 4: train_loss=0.2042, val_loss=0.9198, n_val=195
+  Fold 5: train_loss=0.1887, val_loss=2.1243, n_val=70
+  Fold 6: train_loss=0.2202, val_loss=0.8228, n_val=378
+  Fold 7: train_loss=0.2116, val_loss=1.1459, n_val=453
+  Fold 8: train_loss=0.2210, val_loss=4.0299, n_val=17
+  Fold 9: train_loss=0.2041, val_loss=0.3921, n_val=1
+  Fold 10: train_loss=0.2064, val_loss=2.9006, n_val=11
+
+Epoch 49 aggregated:
+  Train Loss (mean): 0.1951
+  AUC:               0.5900
+  Balanced Acc:      0.5586
+  F1:                0.2977
+  R2 cell_count:     -0.2987
+  R2 microcystin:    -0.2830
+  Patience: 2/40
+
+==================================================
+EPOCH 50
+==================================================
+  Fold 1: train_loss=0.1183, val_loss=2.0575, n_val=359
+  Fold 2: train_loss=0.1897, val_loss=1.0657, n_val=450
+  Fold 3: train_loss=0.2500, val_loss=0.4760, n_val=73
+  Fold 4: train_loss=0.1767, val_loss=1.0814, n_val=195
+  Fold 5: train_loss=0.1912, val_loss=1.9859, n_val=70
+  Fold 6: train_loss=0.1885, val_loss=0.8994, n_val=378
+  Fold 7: train_loss=0.2112, val_loss=1.1112, n_val=453
+  Fold 8: train_loss=0.2204, val_loss=4.6227, n_val=17
+  Fold 9: train_loss=0.2209, val_loss=0.1806, n_val=1
+  Fold 10: train_loss=0.2108, val_loss=2.3417, n_val=11
+
+Epoch 50 aggregated:
+  Train Loss (mean): 0.1978
+  AUC:               0.6196
+  Balanced Acc:      0.5834
+  F1:                0.3433
+  R2 cell_count:     -0.2682
+  R2 microcystin:    -0.2899
+  Patience: 3/40
+
+==================================================
+EPOCH 51
+==================================================
+  Fold 1: train_loss=0.1316, val_loss=1.9934, n_val=359
+  Fold 2: train_loss=0.2183, val_loss=1.0734, n_val=450
+  Fold 3: train_loss=0.2030, val_loss=0.4608, n_val=73
+  Fold 4: train_loss=0.1895, val_loss=1.0001, n_val=195
+  Fold 5: train_loss=0.1827, val_loss=2.1008, n_val=70
+  Fold 6: train_loss=0.2065, val_loss=0.8377, n_val=378
+  Fold 7: train_loss=0.2076, val_loss=0.9624, n_val=453
+  Fold 8: train_loss=0.2030, val_loss=4.4875, n_val=17
+  Fold 9: train_loss=0.1888, val_loss=0.4536, n_val=1
+  Fold 10: train_loss=0.1904, val_loss=2.8284, n_val=11
+
+Epoch 51 aggregated:
+  Train Loss (mean): 0.1921
+  AUC:               0.6196
+  Balanced Acc:      0.5707
+  F1:                0.3155
+  R2 cell_count:     -0.2440
+  R2 microcystin:    -0.2745
+  Patience: 4/40
+
+==================================================
+EPOCH 52
+==================================================
+  Fold 1: train_loss=0.1251, val_loss=1.9831, n_val=359
+  Fold 2: train_loss=0.1759, val_loss=1.1697, n_val=450
+  Fold 3: train_loss=0.2119, val_loss=0.4159, n_val=73
+  Fold 4: train_loss=0.1808, val_loss=1.0582, n_val=195
+  Fold 5: train_loss=0.1817, val_loss=1.9015, n_val=70
+  Fold 6: train_loss=0.1911, val_loss=0.9320, n_val=378
+  Fold 7: train_loss=0.1869, val_loss=1.0753, n_val=453
+  Fold 8: train_loss=0.2292, val_loss=4.1913, n_val=17
+  Fold 9: train_loss=0.1988, val_loss=0.2218, n_val=1
+  Fold 10: train_loss=0.2156, val_loss=2.3120, n_val=11
+
+Epoch 52 aggregated:
+  Train Loss (mean): 0.1897
+  AUC:               0.6302
+  Balanced Acc:      0.5959
+  F1:                0.3576
+  R2 cell_count:     -0.2986
+  R2 microcystin:    -0.2576
+  Patience: 5/40
+
+==================================================
+EPOCH 53
+==================================================
+  Fold 1: train_loss=0.1219, val_loss=2.0823, n_val=359
+  Fold 2: train_loss=0.1878, val_loss=1.0809, n_val=450
+  Fold 3: train_loss=0.2254, val_loss=0.5701, n_val=73
+  Fold 4: train_loss=0.1829, val_loss=0.9876, n_val=195
+  Fold 5: train_loss=0.1756, val_loss=1.9126, n_val=70
+  Fold 6: train_loss=0.1810, val_loss=0.9060, n_val=378
+  Fold 7: train_loss=0.2086, val_loss=1.1024, n_val=453
+  Fold 8: train_loss=0.2092, val_loss=4.5574, n_val=17
+  Fold 9: train_loss=0.2314, val_loss=0.3272, n_val=1
+  Fold 10: train_loss=0.2012, val_loss=3.1579, n_val=11
+
+Epoch 53 aggregated:
+  Train Loss (mean): 0.1925
+  AUC:               0.6020
+  Balanced Acc:      0.5586
+  F1:                0.2977
+  R2 cell_count:     -0.2322
+  R2 microcystin:    -0.3000
+  Patience: 6/40
+
+==================================================
+EPOCH 54
+==================================================
+  Fold 1: train_loss=0.1100, val_loss=1.9181, n_val=359
+  Fold 2: train_loss=0.1685, val_loss=1.0875, n_val=450
+  Fold 3: train_loss=0.2178, val_loss=0.6318, n_val=73
+  Fold 4: train_loss=0.1738, val_loss=1.0971, n_val=195
+  Fold 5: train_loss=0.1975, val_loss=1.8914, n_val=70
+  Fold 6: train_loss=0.1972, val_loss=0.8542, n_val=378
+  Fold 7: train_loss=0.1804, val_loss=0.9448, n_val=453
+  Fold 8: train_loss=0.1792, val_loss=4.8505, n_val=17
+  Fold 9: train_loss=0.2015, val_loss=0.1507, n_val=1
+  Fold 10: train_loss=0.2084, val_loss=3.2449, n_val=11
+
+Epoch 54 aggregated:
+  Train Loss (mean): 0.1834
+  AUC:               0.6357
+  Balanced Acc:      0.6078
+  F1:                0.3722
+  R2 cell_count:     -0.2178
+  R2 microcystin:    -0.2496
+  Patience: 7/40
+
+==================================================
+EPOCH 55
+==================================================
+  Fold 1: train_loss=0.1153, val_loss=2.1092, n_val=359
+  Fold 2: train_loss=0.1643, val_loss=1.1099, n_val=450
+  Fold 3: train_loss=0.1826, val_loss=0.6772, n_val=73
+  Fold 4: train_loss=0.1827, val_loss=1.0512, n_val=195
+  Fold 5: train_loss=0.1877, val_loss=2.1420, n_val=70
+  Fold 6: train_loss=0.1693, val_loss=0.9841, n_val=378
+  Fold 7: train_loss=0.1730, val_loss=1.0613, n_val=453
+  Fold 8: train_loss=0.1863, val_loss=4.7944, n_val=17
+  Fold 9: train_loss=0.1706, val_loss=0.1739, n_val=1
+  Fold 10: train_loss=0.1864, val_loss=2.8010, n_val=11
+
+Epoch 55 aggregated:
+  Train Loss (mean): 0.1718
+  AUC:               0.5930
+  Balanced Acc:      0.5611
+  F1:                0.3052
+  R2 cell_count:     -0.2586
+  R2 microcystin:    -0.2928
+  Patience: 8/40
+
+==================================================
+EPOCH 56
+==================================================
+  Fold 1: train_loss=0.1051, val_loss=2.0670, n_val=359
+  Fold 2: train_loss=0.1582, val_loss=1.0678, n_val=450
+  Fold 3: train_loss=0.1929, val_loss=0.5369, n_val=73
+  Fold 4: train_loss=0.1736, val_loss=1.1675, n_val=195
+  Fold 5: train_loss=0.2014, val_loss=2.1710, n_val=70
+  Fold 6: train_loss=0.1872, val_loss=0.9411, n_val=378
+  Fold 7: train_loss=0.1592, val_loss=0.9624, n_val=453
+  Fold 8: train_loss=0.2048, val_loss=4.0924, n_val=17
+  Fold 9: train_loss=0.2014, val_loss=0.3400, n_val=1
+  Fold 10: train_loss=0.1879, val_loss=2.7906, n_val=11
+
+Epoch 56 aggregated:
+  Train Loss (mean): 0.1772
+  AUC:               0.6268
+  Balanced Acc:      0.5810
+  F1:                0.3349
+  R2 cell_count:     -0.2323
+  R2 microcystin:    -0.2762
+  Patience: 9/40
+
+==================================================
+EPOCH 57
+==================================================
+  Fold 1: train_loss=0.1050, val_loss=2.0003, n_val=359
+  Fold 2: train_loss=0.1636, val_loss=1.1865, n_val=450
+  Fold 3: train_loss=0.1891, val_loss=0.5922, n_val=73
+  Fold 4: train_loss=0.1663, val_loss=1.0993, n_val=195
+  Fold 5: train_loss=0.1759, val_loss=2.0189, n_val=70
+  Fold 6: train_loss=0.1905, val_loss=0.9987, n_val=378
+  Fold 7: train_loss=0.1717, val_loss=0.9822, n_val=453
+  Fold 8: train_loss=0.1827, val_loss=4.8201, n_val=17
+  Fold 9: train_loss=0.1898, val_loss=0.1311, n_val=1
+  Fold 10: train_loss=0.1975, val_loss=3.7386, n_val=11
+
+Epoch 57 aggregated:
+  Train Loss (mean): 0.1732
+  AUC:               0.6280
+  Balanced Acc:      0.5916
+  F1:                0.3482
+  R2 cell_count:     -0.2639
+  R2 microcystin:    -0.2600
+  Patience: 10/40
+
+==================================================
+EPOCH 58
+==================================================
+  Fold 1: train_loss=0.1060, val_loss=2.0760, n_val=359
+  Fold 2: train_loss=0.1679, val_loss=1.1054, n_val=450
+  Fold 3: train_loss=0.1967, val_loss=0.5396, n_val=73
+  Fold 4: train_loss=0.1819, val_loss=1.0586, n_val=195
+  Fold 5: train_loss=0.1666, val_loss=1.9368, n_val=70
+  Fold 6: train_loss=0.1759, val_loss=0.9047, n_val=378
+  Fold 7: train_loss=0.1905, val_loss=1.1297, n_val=453
+  Fold 8: train_loss=0.1965, val_loss=4.6030, n_val=17
+  Fold 9: train_loss=0.1839, val_loss=0.2518, n_val=1
+  Fold 10: train_loss=0.1923, val_loss=2.7736, n_val=11
+
+Epoch 58 aggregated:
+  Train Loss (mean): 0.1758
+  AUC:               0.6034
+  Balanced Acc:      0.5670
+  F1:                0.3099
+  R2 cell_count:     -0.2563
+  R2 microcystin:    -0.2649
+  Patience: 11/40
+
+==================================================
+EPOCH 59
+==================================================
+  Fold 1: train_loss=0.1082, val_loss=2.0438, n_val=359
+  Fold 2: train_loss=0.1586, val_loss=1.1289, n_val=450
+  Fold 3: train_loss=0.2127, val_loss=0.5452, n_val=73
+  Fold 4: train_loss=0.1630, val_loss=1.1515, n_val=195
+  Fold 5: train_loss=0.1834, val_loss=1.9471, n_val=70
+  Fold 6: train_loss=0.1715, val_loss=0.8894, n_val=378
+  Fold 7: train_loss=0.1614, val_loss=1.0391, n_val=453
+  Fold 8: train_loss=0.1690, val_loss=4.4231, n_val=17
+  Fold 9: train_loss=0.1855, val_loss=0.1626, n_val=1
+  Fold 10: train_loss=0.1698, val_loss=2.9216, n_val=11
+
+Epoch 59 aggregated:
+  Train Loss (mean): 0.1683
+  AUC:               0.6208
+  Balanced Acc:      0.5801
+  F1:                0.3297
+  R2 cell_count:     -0.2661
+  R2 microcystin:    -0.2797
+  Patience: 12/40
+
+==================================================
+EPOCH 60
+==================================================
+  Fold 1: train_loss=0.1101, val_loss=2.2074, n_val=359
+  Fold 2: train_loss=0.1690, val_loss=1.1071, n_val=450
+  Fold 3: train_loss=0.2027, val_loss=0.5240, n_val=73
+  Fold 4: train_loss=0.1684, val_loss=1.1678, n_val=195
+  Fold 5: train_loss=0.1803, val_loss=2.1258, n_val=70
+  Fold 6: train_loss=0.1696, val_loss=0.9343, n_val=378
+  Fold 7: train_loss=0.1438, val_loss=1.0733, n_val=453
+  Fold 8: train_loss=0.1829, val_loss=4.4067, n_val=17
+  Fold 9: train_loss=0.1682, val_loss=0.1263, n_val=1
+  Fold 10: train_loss=0.1774, val_loss=3.0633, n_val=11
+
+Epoch 60 aggregated:
+  Train Loss (mean): 0.1672
+  AUC:               0.5802
+  Balanced Acc:      0.5415
+  F1:                0.2648
+  R2 cell_count:     -0.2674
+  R2 microcystin:    -0.2597
+  Patience: 13/40
+
+==================================================
+EPOCH 61
+==================================================
+  Fold 1: train_loss=0.1028, val_loss=2.2268, n_val=359
+  Fold 2: train_loss=0.1631, val_loss=1.0421, n_val=450
+  Fold 3: train_loss=0.1874, val_loss=0.4826, n_val=73
+  Fold 4: train_loss=0.1632, val_loss=1.1007, n_val=195
+  Fold 5: train_loss=0.1586, val_loss=2.1307, n_val=70
+  Fold 6: train_loss=0.1675, val_loss=1.0022, n_val=378
+  Fold 7: train_loss=0.1440, val_loss=0.9459, n_val=453
+  Fold 8: train_loss=0.1644, val_loss=4.6144, n_val=17
+  Fold 9: train_loss=0.1820, val_loss=0.2995, n_val=1
+  Fold 10: train_loss=0.1907, val_loss=3.2855, n_val=11
+
+Epoch 61 aggregated:
+  Train Loss (mean): 0.1624
+  AUC:               0.6018
+  Balanced Acc:      0.5465
+  F1:                0.2686
+  R2 cell_count:     -0.2556
+  R2 microcystin:    -0.3029
+  Patience: 14/40
+
+==================================================
+EPOCH 62
+==================================================
+  Fold 1: train_loss=0.1015, val_loss=2.1238, n_val=359
+  Fold 2: train_loss=0.1428, val_loss=1.1065, n_val=450
+  Fold 3: train_loss=0.1704, val_loss=0.5062, n_val=73
+  Fold 4: train_loss=0.1640, val_loss=1.0536, n_val=195
+  Fold 5: train_loss=0.1587, val_loss=2.2354, n_val=70
+  Fold 6: train_loss=0.1709, val_loss=0.9238, n_val=378
+  Fold 7: train_loss=0.1795, val_loss=1.0317, n_val=453
+  Fold 8: train_loss=0.1636, val_loss=4.1520, n_val=17
+  Fold 9: train_loss=0.1758, val_loss=0.3390, n_val=1
+  Fold 10: train_loss=0.1930, val_loss=3.3502, n_val=11
+
+Epoch 62 aggregated:
+  Train Loss (mean): 0.1620
+  AUC:               0.6131
+  Balanced Acc:      0.5720
+  F1:                0.3145
+  R2 cell_count:     -0.2329
+  R2 microcystin:    -0.2710
+  Patience: 15/40
+
+==================================================
+EPOCH 63
+==================================================
+  Fold 1: train_loss=0.1015, val_loss=2.0295, n_val=359
+  Fold 2: train_loss=0.1445, val_loss=1.1623, n_val=450
+  Fold 3: train_loss=0.2107, val_loss=0.4622, n_val=73
+  Fold 4: train_loss=0.1637, val_loss=1.1158, n_val=195
+  Fold 5: train_loss=0.1540, val_loss=2.1242, n_val=70
+  Fold 6: train_loss=0.1542, val_loss=0.9014, n_val=378
+  Fold 7: train_loss=0.1675, val_loss=1.0328, n_val=453
+  Fold 8: train_loss=0.1701, val_loss=3.9796, n_val=17
+  Fold 9: train_loss=0.1746, val_loss=0.3455, n_val=1
+  Fold 10: train_loss=0.1699, val_loss=3.6317, n_val=11
+
+Epoch 63 aggregated:
+  Train Loss (mean): 0.1611
+  AUC:               0.6275
+  Balanced Acc:      0.5878
+  F1:                0.3412
+  R2 cell_count:     -0.2462
+  R2 microcystin:    -0.2371
+  Patience: 16/40
+
+==================================================
+EPOCH 64
+==================================================
+  Fold 1: train_loss=0.1034, val_loss=2.1461, n_val=359
+  Fold 2: train_loss=0.1673, val_loss=1.0178, n_val=450
+  Fold 3: train_loss=0.1954, val_loss=0.2629, n_val=73
+  Fold 4: train_loss=0.1572, val_loss=1.0781, n_val=195
+  Fold 5: train_loss=0.1625, val_loss=2.0342, n_val=70
+  Fold 6: train_loss=0.1606, val_loss=0.8693, n_val=378
+  Fold 7: train_loss=0.1602, val_loss=1.0370, n_val=453
+  Fold 8: train_loss=0.1733, val_loss=4.4003, n_val=17
+  Fold 9: train_loss=0.1779, val_loss=0.2374, n_val=1
+  Fold 10: train_loss=0.1776, val_loss=3.8043, n_val=11
+
+Epoch 64 aggregated:
+  Train Loss (mean): 0.1636
+  AUC:               0.6068
+  Balanced Acc:      0.5661
+  F1:                0.3023
+  R2 cell_count:     -0.2472
+  R2 microcystin:    -0.2648
+  Patience: 17/40
+
+==================================================
+EPOCH 65
+==================================================
+  Fold 1: train_loss=0.0960, val_loss=2.1365, n_val=359
+  Fold 2: train_loss=0.1600, val_loss=1.1831, n_val=450
+  Fold 3: train_loss=0.1811, val_loss=0.5199, n_val=73
+  Fold 4: train_loss=0.1552, val_loss=1.0895, n_val=195
+  Fold 5: train_loss=0.1574, val_loss=2.0731, n_val=70
+  Fold 6: train_loss=0.1850, val_loss=0.9656, n_val=378
+  Fold 7: train_loss=0.1531, val_loss=1.0108, n_val=453
+  Fold 8: train_loss=0.1619, val_loss=4.3255, n_val=17
+  Fold 9: train_loss=0.1616, val_loss=0.2899, n_val=1
+  Fold 10: train_loss=0.1726, val_loss=4.1750, n_val=11
+
+Epoch 65 aggregated:
+  Train Loss (mean): 0.1584
+  AUC:               0.6103
+  Balanced Acc:      0.5679
+  F1:                0.3142
+  R2 cell_count:     -0.2611
+  R2 microcystin:    -0.2569
+  Patience: 18/40
+
+==================================================
+EPOCH 66
+==================================================
+  Fold 1: train_loss=0.0999, val_loss=2.0247, n_val=359
+  Fold 2: train_loss=0.1553, val_loss=1.0879, n_val=450
+  Fold 3: train_loss=0.1825, val_loss=0.9082, n_val=73
+  Fold 4: train_loss=0.1389, val_loss=1.0215, n_val=195
+  Fold 5: train_loss=0.1532, val_loss=2.0650, n_val=70
+  Fold 6: train_loss=0.1611, val_loss=0.9295, n_val=378
+  Fold 7: train_loss=0.1568, val_loss=0.9506, n_val=453
+  Fold 8: train_loss=0.1653, val_loss=4.6652, n_val=17
+  Fold 9: train_loss=0.1565, val_loss=0.1846, n_val=1
+  Fold 10: train_loss=0.1523, val_loss=3.5953, n_val=11
+
+Epoch 66 aggregated:
+  Train Loss (mean): 0.1522
+  AUC:               0.6256
+  Balanced Acc:      0.5819
+  F1:                0.3304
+  R2 cell_count:     -0.2070
+  R2 microcystin:    -0.2590
+  Patience: 19/40
+
+==================================================
+EPOCH 67
+==================================================
+  Fold 1: train_loss=0.0956, val_loss=2.2011, n_val=359
+  Fold 2: train_loss=0.1412, val_loss=1.1754, n_val=450
+  Fold 3: train_loss=0.1774, val_loss=0.6801, n_val=73
+  Fold 4: train_loss=0.1576, val_loss=1.1953, n_val=195
+  Fold 5: train_loss=0.1568, val_loss=2.3365, n_val=70
+  Fold 6: train_loss=0.1530, val_loss=0.9204, n_val=378
+  Fold 7: train_loss=0.1565, val_loss=1.1697, n_val=453
+  Fold 8: train_loss=0.1582, val_loss=4.2796, n_val=17
+  Fold 9: train_loss=0.1562, val_loss=0.2840, n_val=1
+  Fold 10: train_loss=0.1742, val_loss=3.9285, n_val=11
+
+Epoch 67 aggregated:
+  Train Loss (mean): 0.1527
+  AUC:               0.6036
+  Balanced Acc:      0.5645
+  F1:                0.3117
+  R2 cell_count:     -0.3783
+  R2 microcystin:    -0.2554
+  Patience: 20/40
+
+==================================================
+EPOCH 68
+==================================================
+  Fold 1: train_loss=0.0935, val_loss=2.0963, n_val=359
+  Fold 2: train_loss=0.1678, val_loss=1.1850, n_val=450
+  Fold 3: train_loss=0.1511, val_loss=0.4917, n_val=73
+  Fold 4: train_loss=0.1723, val_loss=1.0441, n_val=195
+  Fold 5: train_loss=0.1468, val_loss=2.1999, n_val=70
+  Fold 6: train_loss=0.1909, val_loss=0.8860, n_val=378
+  Fold 7: train_loss=0.1393, val_loss=1.0489, n_val=453
+  Fold 8: train_loss=0.1538, val_loss=4.8219, n_val=17
+  Fold 9: train_loss=0.1699, val_loss=0.1223, n_val=1
+  Fold 10: train_loss=0.1614, val_loss=3.5787, n_val=11
+
+Epoch 68 aggregated:
+  Train Loss (mean): 0.1547
+  AUC:               0.6304
+  Balanced Acc:      0.6068
+  F1:                0.3728
+  R2 cell_count:     -0.2692
+  R2 microcystin:    -0.2481
+  Patience: 21/40
+
+==================================================
+EPOCH 69
+==================================================
+  Fold 1: train_loss=0.0937, val_loss=2.1916, n_val=359
+  Fold 2: train_loss=0.1562, val_loss=1.0908, n_val=450
+  Fold 3: train_loss=0.1637, val_loss=0.5329, n_val=73
+  Fold 4: train_loss=0.1566, val_loss=1.0323, n_val=195
+  Fold 5: train_loss=0.1587, val_loss=2.1823, n_val=70
+  Fold 6: train_loss=0.1545, val_loss=0.9478, n_val=378
+  Fold 7: train_loss=0.1491, val_loss=0.9804, n_val=453
+  Fold 8: train_loss=0.1610, val_loss=4.3231, n_val=17
+  Fold 9: train_loss=0.1611, val_loss=0.1902, n_val=1
+  Fold 10: train_loss=0.1613, val_loss=4.3113, n_val=11
+
+Epoch 69 aggregated:
+  Train Loss (mean): 0.1516
+  AUC:               0.6052
+  Balanced Acc:      0.5599
+  F1:                0.2884
+  R2 cell_count:     -0.2014
+  R2 microcystin:    -0.2675
+  Patience: 22/40
+
+==================================================
+EPOCH 70
+==================================================
+  Fold 1: train_loss=0.0920, val_loss=2.1313, n_val=359
+  Fold 2: train_loss=0.1472, val_loss=1.0879, n_val=450
+  Fold 3: train_loss=0.1770, val_loss=0.4584, n_val=73
+  Fold 4: train_loss=0.1423, val_loss=1.1138, n_val=195
+  Fold 5: train_loss=0.1457, val_loss=2.0661, n_val=70
+  Fold 6: train_loss=0.1461, val_loss=0.8952, n_val=378
+  Fold 7: train_loss=0.1376, val_loss=1.1048, n_val=453
+  Fold 8: train_loss=0.1614, val_loss=4.6757, n_val=17
+  Fold 9: train_loss=0.1462, val_loss=0.2343, n_val=1
+  Fold 10: train_loss=0.1591, val_loss=3.9636, n_val=11
+
+Epoch 70 aggregated:
+  Train Loss (mean): 0.1454
+  AUC:               0.6153
+  Balanced Acc:      0.5810
+  F1:                0.3273
+  R2 cell_count:     -0.2918
+  R2 microcystin:    -0.2700
+  Patience: 23/40
+
+==================================================
+EPOCH 71
+==================================================
+  Fold 1: train_loss=0.0922, val_loss=2.1477, n_val=359
+  Fold 2: train_loss=0.1392, val_loss=1.1296, n_val=450
+  Fold 3: train_loss=0.1661, val_loss=0.6133, n_val=73
+  Fold 4: train_loss=0.1366, val_loss=1.0239, n_val=195
+  Fold 5: train_loss=0.1555, val_loss=2.3263, n_val=70
+  Fold 6: train_loss=0.1489, val_loss=1.0032, n_val=378
+  Fold 7: train_loss=0.1313, val_loss=1.0245, n_val=453
+  Fold 8: train_loss=0.1771, val_loss=4.9210, n_val=17
+  Fold 9: train_loss=0.1528, val_loss=0.1433, n_val=1
+  Fold 10: train_loss=0.1559, val_loss=3.9716, n_val=11
+
+Epoch 71 aggregated:
+  Train Loss (mean): 0.1456
+  AUC:               0.6147
+  Balanced Acc:      0.5863
+  F1:                0.3379
+  R2 cell_count:     -0.2702
+  R2 microcystin:    -0.2552
+  Patience: 24/40
+
+==================================================
+EPOCH 72
+==================================================
+  Fold 1: train_loss=0.0952, val_loss=2.1945, n_val=359
+  Fold 2: train_loss=0.1410, val_loss=1.1922, n_val=450
+  Fold 3: train_loss=0.1673, val_loss=0.4457, n_val=73
+  Fold 4: train_loss=0.1476, val_loss=1.1335, n_val=195
+  Fold 5: train_loss=0.1389, val_loss=2.2126, n_val=70
+  Fold 6: train_loss=0.1377, val_loss=0.8922, n_val=378
+  Fold 7: train_loss=0.1488, val_loss=0.9642, n_val=453
+  Fold 8: train_loss=0.1630, val_loss=4.4945, n_val=17
+  Fold 9: train_loss=0.1690, val_loss=0.1735, n_val=1
+  Fold 10: train_loss=0.1636, val_loss=3.7683, n_val=11
+
+Epoch 72 aggregated:
+  Train Loss (mean): 0.1472
+  AUC:               0.6274
+  Balanced Acc:      0.5841
+  F1:                0.3338
+  R2 cell_count:     -0.2500
+  R2 microcystin:    -0.2588
+  Patience: 25/40
+
+==================================================
+EPOCH 73
+==================================================
+  Fold 1: train_loss=0.0890, val_loss=2.1075, n_val=359
+  Fold 2: train_loss=0.1294, val_loss=1.1427, n_val=450
+  Fold 3: train_loss=0.1781, val_loss=0.5759, n_val=73
+  Fold 4: train_loss=0.1599, val_loss=1.1765, n_val=195
+  Fold 5: train_loss=0.1302, val_loss=2.4782, n_val=70
+  Fold 6: train_loss=0.1387, val_loss=0.9718, n_val=378
+  Fold 7: train_loss=0.1566, val_loss=1.0723, n_val=453
+  Fold 8: train_loss=0.1693, val_loss=4.6821, n_val=17
+  Fold 9: train_loss=0.1532, val_loss=0.2987, n_val=1
+  Fold 10: train_loss=0.1657, val_loss=4.5291, n_val=11
+
+Epoch 73 aggregated:
+  Train Loss (mean): 0.1470
+  AUC:               0.6042
+  Balanced Acc:      0.5698
+  F1:                0.3139
+  R2 cell_count:     -0.3093
+  R2 microcystin:    -0.3198
+  Patience: 26/40
+
+==================================================
+EPOCH 74
+==================================================
+  Fold 1: train_loss=0.0862, val_loss=2.2894, n_val=359
+  Fold 2: train_loss=0.1121, val_loss=1.1763, n_val=450
+  Fold 3: train_loss=0.1705, val_loss=0.8148, n_val=73
+  Fold 4: train_loss=0.1423, val_loss=1.0921, n_val=195
+  Fold 5: train_loss=0.1386, val_loss=2.0468, n_val=70
+  Fold 6: train_loss=0.1408, val_loss=1.0232, n_val=378
+  Fold 7: train_loss=0.1483, val_loss=1.1018, n_val=453
+  Fold 8: train_loss=0.1837, val_loss=4.9617, n_val=17
+  Fold 9: train_loss=0.1628, val_loss=0.1581, n_val=1
+  Fold 10: train_loss=0.1392, val_loss=4.6756, n_val=11
+
+Epoch 74 aggregated:
+  Train Loss (mean): 0.1425
+  AUC:               0.5946
+  Balanced Acc:      0.5720
+  F1:                0.3111
+  R2 cell_count:     -0.2995
+  R2 microcystin:    -0.2648
+  Patience: 27/40
+
+==================================================
+EPOCH 75
+==================================================
+  Fold 1: train_loss=0.0943, val_loss=2.2416, n_val=359
+  Fold 2: train_loss=0.1391, val_loss=1.1696, n_val=450
+  Fold 3: train_loss=0.1666, val_loss=0.5047, n_val=73
+  Fold 4: train_loss=0.1525, val_loss=1.0804, n_val=195
+  Fold 5: train_loss=0.1373, val_loss=2.2437, n_val=70
+  Fold 6: train_loss=0.1563, val_loss=1.0077, n_val=378
+  Fold 7: train_loss=0.1330, val_loss=1.1102, n_val=453
+  Fold 8: train_loss=0.1493, val_loss=4.3789, n_val=17
+  Fold 9: train_loss=0.1535, val_loss=0.1302, n_val=1
+  Fold 10: train_loss=0.1529, val_loss=3.6484, n_val=11
+
+Epoch 75 aggregated:
+  Train Loss (mean): 0.1435
+  AUC:               0.6034
+  Balanced Acc:      0.5651
+  F1:                0.3099
+  R2 cell_count:     -0.2859
+  R2 microcystin:    -0.2426
+  Patience: 28/40
+
+==================================================
+EPOCH 76
+==================================================
+  Fold 1: train_loss=0.0843, val_loss=2.2383, n_val=359
+  Fold 2: train_loss=0.1318, val_loss=1.0845, n_val=450
+  Fold 3: train_loss=0.1789, val_loss=0.6647, n_val=73
+  Fold 4: train_loss=0.1390, val_loss=1.1274, n_val=195
+  Fold 5: train_loss=0.1365, val_loss=2.2001, n_val=70
+  Fold 6: train_loss=0.1356, val_loss=1.0919, n_val=378
+  Fold 7: train_loss=0.1609, val_loss=1.0646, n_val=453
+  Fold 8: train_loss=0.1492, val_loss=4.6955, n_val=17
+  Fold 9: train_loss=0.1622, val_loss=0.2283, n_val=1
+  Fold 10: train_loss=0.1516, val_loss=4.5975, n_val=11
+
+Epoch 76 aggregated:
+  Train Loss (mean): 0.1430
+  AUC:               0.6063
+  Balanced Acc:      0.5676
+  F1:                0.3112
+  R2 cell_count:     -0.2792
+  R2 microcystin:    -0.2686
+  Patience: 29/40
+
+==================================================
+EPOCH 77
+==================================================
+  Fold 1: train_loss=0.0968, val_loss=2.0185, n_val=359
+  Fold 2: train_loss=0.1137, val_loss=1.2227, n_val=450
+  Fold 3: train_loss=0.1611, val_loss=0.5544, n_val=73
+  Fold 4: train_loss=0.1455, val_loss=1.0875, n_val=195
+  Fold 5: train_loss=0.1439, val_loss=2.2216, n_val=70
+  Fold 6: train_loss=0.1496, val_loss=1.0485, n_val=378
+  Fold 7: train_loss=0.1302, val_loss=1.2932, n_val=453
+  Fold 8: train_loss=0.1371, val_loss=4.6678, n_val=17
+  Fold 9: train_loss=0.1350, val_loss=0.2689, n_val=1
+  Fold 10: train_loss=0.1523, val_loss=4.0343, n_val=11
+
+Epoch 77 aggregated:
+  Train Loss (mean): 0.1365
+  AUC:               0.6077
+  Balanced Acc:      0.5816
+  F1:                0.3398
+  R2 cell_count:     -0.3586
+  R2 microcystin:    -0.2459
+  Patience: 30/40
+
+==================================================
+EPOCH 78
+==================================================
+  Fold 1: train_loss=0.0779, val_loss=2.3473, n_val=359
+  Fold 2: train_loss=0.1441, val_loss=1.1136, n_val=450
+  Fold 3: train_loss=0.1667, val_loss=0.6784, n_val=73
+  Fold 4: train_loss=0.1350, val_loss=1.2739, n_val=195
+  Fold 5: train_loss=0.1511, val_loss=2.2467, n_val=70
+  Fold 6: train_loss=0.1509, val_loss=1.0043, n_val=378
+  Fold 7: train_loss=0.1325, val_loss=1.0016, n_val=453
+  Fold 8: train_loss=0.1371, val_loss=4.5911, n_val=17
+  Fold 9: train_loss=0.1323, val_loss=0.2257, n_val=1
+  Fold 10: train_loss=0.1341, val_loss=4.3119, n_val=11
+
+Epoch 78 aggregated:
+  Train Loss (mean): 0.1362
+  AUC:               0.5780
+  Balanced Acc:      0.5390
+  F1:                0.2586
+  R2 cell_count:     -0.2296
+  R2 microcystin:    -0.2772
+  Patience: 31/40
+
+==================================================
+EPOCH 79
+==================================================
+  Fold 1: train_loss=0.0819, val_loss=2.2240, n_val=359
+  Fold 2: train_loss=0.1309, val_loss=1.1846, n_val=450
+  Fold 3: train_loss=0.1316, val_loss=0.5269, n_val=73
+  Fold 4: train_loss=0.1339, val_loss=1.1614, n_val=195
+  Fold 5: train_loss=0.1638, val_loss=1.9222, n_val=70
+  Fold 6: train_loss=0.1323, val_loss=0.9872, n_val=378
+  Fold 7: train_loss=0.1386, val_loss=1.0097, n_val=453
+  Fold 8: train_loss=0.1564, val_loss=4.0222, n_val=17
+  Fold 9: train_loss=0.1358, val_loss=0.1758, n_val=1
+  Fold 10: train_loss=0.1436, val_loss=4.0948, n_val=11
+
+Epoch 79 aggregated:
+  Train Loss (mean): 0.1349
+  AUC:               0.6317
+  Balanced Acc:      0.5863
+  F1:                0.3379
+  R2 cell_count:     -0.2445
+  R2 microcystin:    -0.2549
+  Patience: 32/40
+
+==================================================
+EPOCH 80
+==================================================
+  Fold 1: train_loss=0.0798, val_loss=2.1755, n_val=359
+  Fold 2: train_loss=0.1401, val_loss=1.1980, n_val=450
+  Fold 3: train_loss=0.1645, val_loss=0.6255, n_val=73
+  Fold 4: train_loss=0.1303, val_loss=1.1885, n_val=195
+  Fold 5: train_loss=0.1428, val_loss=1.9820, n_val=70
+  Fold 6: train_loss=0.1375, val_loss=0.9791, n_val=378
+  Fold 7: train_loss=0.1304, val_loss=0.9481, n_val=453
+  Fold 8: train_loss=0.1411, val_loss=5.2072, n_val=17
+  Fold 9: train_loss=0.1322, val_loss=0.1420, n_val=1
+  Fold 10: train_loss=0.1521, val_loss=3.3949, n_val=11
+
+Epoch 80 aggregated:
+  Train Loss (mean): 0.1351
+  AUC:               0.6209
+  Balanced Acc:      0.6006
+  F1:                0.3616
+  R2 cell_count:     -0.2233
+  R2 microcystin:    -0.2792
+  Patience: 33/40
+
+==================================================
+EPOCH 81
+==================================================
+  Fold 1: train_loss=0.0781, val_loss=2.3564, n_val=359
+  Fold 2: train_loss=0.1265, val_loss=1.2286, n_val=450
+  Fold 3: train_loss=0.1384, val_loss=0.7254, n_val=73
+  Fold 4: train_loss=0.1446, val_loss=1.1478, n_val=195
+  Fold 5: train_loss=0.1406, val_loss=2.5422, n_val=70
+  Fold 6: train_loss=0.1119, val_loss=0.9965, n_val=378
+  Fold 7: train_loss=0.1215, val_loss=1.1416, n_val=453
+  Fold 8: train_loss=0.1384, val_loss=4.6187, n_val=17
+  Fold 9: train_loss=0.1591, val_loss=0.2568, n_val=1
+  Fold 10: train_loss=0.1529, val_loss=3.3274, n_val=11
+
+Epoch 81 aggregated:
+  Train Loss (mean): 0.1312
+  AUC:               0.5919
+  Balanced Acc:      0.5567
+  F1:                0.2904
+  R2 cell_count:     -0.3174
+  R2 microcystin:    -0.2807
+  Patience: 34/40
+
+==================================================
+EPOCH 82
+==================================================
+  Fold 1: train_loss=0.0811, val_loss=2.2231, n_val=359
+  Fold 2: train_loss=0.1514, val_loss=1.1385, n_val=450
+  Fold 3: train_loss=0.1491, val_loss=0.5180, n_val=73
+  Fold 4: train_loss=0.1455, val_loss=1.0406, n_val=195
+  Fold 5: train_loss=0.1349, val_loss=2.1607, n_val=70
+  Fold 6: train_loss=0.1247, val_loss=0.9368, n_val=378
+  Fold 7: train_loss=0.1459, val_loss=1.0411, n_val=453
+  Fold 8: train_loss=0.1268, val_loss=5.1410, n_val=17
+  Fold 9: train_loss=0.1446, val_loss=0.1982, n_val=1
+  Fold 10: train_loss=0.1461, val_loss=4.5122, n_val=11
+
+Epoch 82 aggregated:
+  Train Loss (mean): 0.1350
+  AUC:               0.6156
+  Balanced Acc:      0.5757
+  F1:                0.3182
+  R2 cell_count:     -0.2501
+  R2 microcystin:    -0.2771
+  Patience: 35/40
+
+==================================================
+EPOCH 83
+==================================================
+  Fold 1: train_loss=0.0757, val_loss=2.2965, n_val=359
+  Fold 2: train_loss=0.1246, val_loss=1.1463, n_val=450
+  Fold 3: train_loss=0.1401, val_loss=0.5210, n_val=73
+  Fold 4: train_loss=0.1416, val_loss=1.0734, n_val=195
+  Fold 5: train_loss=0.1309, val_loss=2.3910, n_val=70
+  Fold 6: train_loss=0.1196, val_loss=1.0520, n_val=378
+  Fold 7: train_loss=0.1244, val_loss=1.0723, n_val=453
+  Fold 8: train_loss=0.1395, val_loss=5.0589, n_val=17
+  Fold 9: train_loss=0.1317, val_loss=0.1598, n_val=1
+  Fold 10: train_loss=0.1323, val_loss=4.1260, n_val=11
+
+Epoch 83 aggregated:
+  Train Loss (mean): 0.1260
+  AUC:               0.5887
+  Balanced Acc:      0.5664
+  F1:                0.3108
+  R2 cell_count:     -0.2416
+  R2 microcystin:    -0.2846
+  Patience: 36/40
+
+==================================================
+EPOCH 84
+==================================================
+  Fold 1: train_loss=0.0882, val_loss=2.0896, n_val=359
+  Fold 2: train_loss=0.1183, val_loss=1.1548, n_val=450
+  Fold 3: train_loss=0.1379, val_loss=0.4301, n_val=73
+  Fold 4: train_loss=0.1331, val_loss=1.0594, n_val=195
+  Fold 5: train_loss=0.1107, val_loss=2.2052, n_val=70
+  Fold 6: train_loss=0.1275, val_loss=0.9377, n_val=378
+  Fold 7: train_loss=0.1378, val_loss=0.9686, n_val=453
+  Fold 8: train_loss=0.1413, val_loss=5.0281, n_val=17
+  Fold 9: train_loss=0.1294, val_loss=0.1647, n_val=1
+  Fold 10: train_loss=0.1387, val_loss=4.4760, n_val=11
+
+Epoch 84 aggregated:
+  Train Loss (mean): 0.1263
+  AUC:               0.6349
+  Balanced Acc:      0.6065
+  F1:                0.3683
+  R2 cell_count:     -0.2170
+  R2 microcystin:    -0.2649
+  Patience: 37/40
+
+==================================================
+EPOCH 85
+==================================================
+  Fold 1: train_loss=0.0733, val_loss=2.2021, n_val=359
+  Fold 2: train_loss=0.1120, val_loss=1.2175, n_val=450
+  Fold 3: train_loss=0.1416, val_loss=0.5055, n_val=73
+  Fold 4: train_loss=0.1174, val_loss=1.2525, n_val=195
+  Fold 5: train_loss=0.1127, val_loss=2.3501, n_val=70
+  Fold 6: train_loss=0.1359, val_loss=1.0150, n_val=378
+  Fold 7: train_loss=0.1493, val_loss=1.0321, n_val=453
+  Fold 8: train_loss=0.1428, val_loss=4.8080, n_val=17
+  Fold 9: train_loss=0.1339, val_loss=0.1871, n_val=1
+  Fold 10: train_loss=0.1424, val_loss=4.0189, n_val=11
+
+Epoch 85 aggregated:
+  Train Loss (mean): 0.1261
+  AUC:               0.6165
+  Balanced Acc:      0.5900
+  F1:                0.3445
+  R2 cell_count:     -0.2869
+  R2 microcystin:    -0.2501
+  Patience: 38/40
+
+==================================================
+EPOCH 86
+==================================================
+  Fold 1: train_loss=0.0718, val_loss=2.3154, n_val=359
+  Fold 2: train_loss=0.1248, val_loss=1.1531, n_val=450
+  Fold 3: train_loss=0.1453, val_loss=0.4802, n_val=73
+  Fold 4: train_loss=0.1222, val_loss=1.1299, n_val=195
+  Fold 5: train_loss=0.1147, val_loss=2.0941, n_val=70
+  Fold 6: train_loss=0.1247, val_loss=0.9353, n_val=378
+  Fold 7: train_loss=0.1260, val_loss=1.0088, n_val=453
+  Fold 8: train_loss=0.1174, val_loss=4.9522, n_val=17
+  Fold 9: train_loss=0.1458, val_loss=0.2326, n_val=1
+  Fold 10: train_loss=0.1324, val_loss=4.1103, n_val=11
+
+Epoch 86 aggregated:
+  Train Loss (mean): 0.1225
+  AUC:               0.6227
+  Balanced Acc:      0.5894
+  F1:                0.3415
+  R2 cell_count:     -0.2328
+  R2 microcystin:    -0.2667
+  Patience: 39/40
+
+==================================================
+EPOCH 87
+==================================================
+  Fold 1: train_loss=0.0697, val_loss=2.3445, n_val=359
+  Fold 2: train_loss=0.1174, val_loss=1.1682, n_val=450
+  Fold 3: train_loss=0.1399, val_loss=0.6854, n_val=73
+  Fold 4: train_loss=0.1182, val_loss=1.0920, n_val=195
+  Fold 5: train_loss=0.1223, val_loss=2.1231, n_val=70
+  Fold 6: train_loss=0.1302, val_loss=0.9158, n_val=378
+  Fold 7: train_loss=0.1251, val_loss=1.1456, n_val=453
+  Fold 8: train_loss=0.1288, val_loss=4.8702, n_val=17
+  Fold 9: train_loss=0.1415, val_loss=0.1730, n_val=1
+  Fold 10: train_loss=0.1386, val_loss=3.8849, n_val=11
+
+Epoch 87 aggregated:
+  Train Loss (mean): 0.1232
+  AUC:               0.6250
+  Balanced Acc:      0.6015
+  F1:                0.3625
+  R2 cell_count:     -0.3097
+  R2 microcystin:    -0.2464
+  Patience: 40/40
+🛑 Early stopping
+
+============================================================
+CV COMPLETE — exp06_unfrozen_dense
+Best epoch: 18  AUC: 0.6579  BalAcc: 0.6130  R2_cc: -0.2290  R2_mc: -0.3070
+Checkpoints cleaned up.
+Finished CV exp06_unfrozen_dense at: Wed Jun 10 06:49:55 AM EDT 2026

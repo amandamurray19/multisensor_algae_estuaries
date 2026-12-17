@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/hpc/home/alm75/ondemand/algae_fm2/05_31_modeling/tree_based/06_16_experiments/xgb_cv.py", line 33, in <module>
+    df = pd.read_csv(args.embeddings_csv)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 873, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 300, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1645, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/pandas/io/parsers/readers.py", line 1904, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/pandas/io/common.py", line 926, in get_handle
+    handle = open(
+             ^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: ''

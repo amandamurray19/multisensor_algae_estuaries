@@ -1,0 +1,764 @@
+Starting job on dcc-carlsonlab-gpu-ferc-s-h36-24
+Time: Sun Mar 22 11:20:12 PM EDT 2026
+Using python: /hpc/dctrl/alm75/storage/conda_envs/thor/bin/python
+True
+NVIDIA GeForce RTX 2080 Ti
+tensor([1.], device='cuda:0')
+Using device: cuda
+binary
+0.0    3469
+1.0     716
+Name: count, dtype: int64
+Train size: 2304
+Val size: 473
+Pos: 204, Neg: 2100, pos_weight: 10.29
+Saving training log to: /hpc/home/alm75/ondemand/algae_fm2/modeling/experiments5/training_log_experiment1a_mdva.csv
+
+=== Epoch 1 ===
+Train Loss: 1.2651
+Val Loss: 1.2595
+AUC: 0.7144
+Accuracy: 0.4989
+Balanced Acc: 0.6336
+F1: 0.2330
+✅ Saved new best model (AUC + BalAcc improved)
+
+=== Epoch 2 ===
+Train Loss: 1.2428
+Val Loss: 1.2287
+AUC: 0.7133
+Accuracy: 0.6173
+Balanced Acc: 0.6692
+F1: 0.2672
+Patience: 1/40
+
+=== Epoch 3 ===
+Train Loss: 1.2003
+Val Loss: 1.2015
+AUC: 0.7169
+Accuracy: 0.5793
+Balanced Acc: 0.6681
+F1: 0.2602
+✅ Saved new best model (AUC + BalAcc improved)
+
+=== Epoch 4 ===
+Train Loss: 1.1550
+Val Loss: 1.1788
+AUC: 0.7206
+Accuracy: 0.6089
+Balanced Acc: 0.6745
+F1: 0.2688
+✅ Saved new best model (AUC + BalAcc improved)
+
+=== Epoch 5 ===
+Train Loss: 1.1438
+Val Loss: 1.1664
+AUC: 0.7237
+Accuracy: 0.6110
+Balanced Acc: 0.6757
+F1: 0.2698
+✅ Saved new best model (AUC + BalAcc improved)
+
+=== Epoch 6 ===
+Train Loss: 1.0982
+Val Loss: 1.1524
+AUC: 0.7277
+Accuracy: 0.6596
+Balanced Acc: 0.6727
+F1: 0.2780
+Patience: 1/40
+
+=== Epoch 7 ===
+Train Loss: 1.1154
+Val Loss: 1.1420
+AUC: 0.7370
+Accuracy: 0.6765
+Balanced Acc: 0.6920
+F1: 0.2949
+✅ Saved new best model (AUC + BalAcc improved)
+
+=== Epoch 8 ===
+Train Loss: 1.0810
+Val Loss: 1.1313
+AUC: 0.7446
+Accuracy: 0.7061
+Balanced Acc: 0.7084
+F1: 0.3153
+✅ Saved new best model (AUC + BalAcc improved)
+
+=== Epoch 9 ===
+Train Loss: 1.0697
+Val Loss: 1.1267
+AUC: 0.7485
+Accuracy: 0.7230
+Balanced Acc: 0.6978
+F1: 0.3141
+Patience: 1/40
+
+=== Epoch 10 ===
+Train Loss: 1.0843
+Val Loss: 1.1259
+AUC: 0.7521
+Accuracy: 0.5920
+Balanced Acc: 0.6850
+F1: 0.2717
+Patience: 2/40
+
+=== Epoch 11 ===
+Train Loss: 1.0483
+Val Loss: 1.1051
+AUC: 0.7632
+Accuracy: 0.7230
+Balanced Acc: 0.7177
+F1: 0.3282
+✅ Saved new best model (AUC + BalAcc improved)
+
+=== Epoch 12 ===
+Train Loss: 1.0342
+Val Loss: 1.1076
+AUC: 0.7683
+Accuracy: 0.7696
+Balanced Acc: 0.6937
+F1: 0.3313
+Patience: 1/40
+
+=== Epoch 13 ===
+Train Loss: 1.0411
+Val Loss: 1.0877
+AUC: 0.7734
+Accuracy: 0.7252
+Balanced Acc: 0.7388
+F1: 0.3434
+✅ Saved new best model (AUC + BalAcc improved)
+
+=== Epoch 14 ===
+Train Loss: 1.0028
+Val Loss: 1.0847
+AUC: 0.7799
+Accuracy: 0.7801
+Balanced Acc: 0.7294
+F1: 0.3659
+Patience: 1/40
+
+=== Epoch 15 ===
+Train Loss: 1.0053
+Val Loss: 1.0783
+AUC: 0.7802
+Accuracy: 0.7104
+Balanced Acc: 0.7505
+F1: 0.3445
+✅ Saved new best model (AUC + BalAcc improved)
+
+=== Epoch 16 ===
+Train Loss: 0.9927
+Val Loss: 1.0617
+AUC: 0.7869
+Accuracy: 0.7273
+Balanced Acc: 0.7300
+F1: 0.3385
+Patience: 1/40
+
+=== Epoch 17 ===
+Train Loss: 0.9757
+Val Loss: 1.0645
+AUC: 0.7899
+Accuracy: 0.7822
+Balanced Acc: 0.7106
+F1: 0.3522
+Patience: 2/40
+
+=== Epoch 18 ===
+Train Loss: 0.9702
+Val Loss: 1.0530
+AUC: 0.7929
+Accuracy: 0.7653
+Balanced Acc: 0.7212
+F1: 0.3509
+Patience: 3/40
+
+=== Epoch 19 ===
+Train Loss: 0.9392
+Val Loss: 1.0452
+AUC: 0.7981
+Accuracy: 0.7738
+Balanced Acc: 0.7259
+F1: 0.3593
+Patience: 4/40
+
+=== Epoch 20 ===
+Train Loss: 0.9243
+Val Loss: 1.0334
+AUC: 0.8022
+Accuracy: 0.7844
+Balanced Acc: 0.7317
+F1: 0.3704
+Patience: 5/40
+
+=== Epoch 21 ===
+Train Loss: 0.9431
+Val Loss: 1.0253
+AUC: 0.8024
+Accuracy: 0.7590
+Balanced Acc: 0.7674
+F1: 0.3804
+✅ Saved new best model (AUC + BalAcc improved)
+
+=== Epoch 22 ===
+Train Loss: 0.9448
+Val Loss: 1.0205
+AUC: 0.8037
+Accuracy: 0.7590
+Balanced Acc: 0.7575
+F1: 0.3736
+Patience: 1/40
+
+=== Epoch 23 ===
+Train Loss: 0.9138
+Val Loss: 1.0252
+AUC: 0.8055
+Accuracy: 0.7780
+Balanced Acc: 0.7481
+F1: 0.3787
+Patience: 2/40
+
+=== Epoch 24 ===
+Train Loss: 0.9088
+Val Loss: 1.0117
+AUC: 0.8107
+Accuracy: 0.7801
+Balanced Acc: 0.7592
+F1: 0.3882
+Patience: 3/40
+
+=== Epoch 25 ===
+Train Loss: 0.9045
+Val Loss: 1.0197
+AUC: 0.8079
+Accuracy: 0.7886
+Balanced Acc: 0.7539
+F1: 0.3902
+Patience: 4/40
+
+=== Epoch 26 ===
+Train Loss: 0.8912
+Val Loss: 1.0086
+AUC: 0.8080
+Accuracy: 0.7484
+Balanced Acc: 0.7715
+F1: 0.3770
+✅ Saved new best model (AUC + BalAcc improved)
+
+=== Epoch 27 ===
+Train Loss: 0.8613
+Val Loss: 0.9983
+AUC: 0.8144
+Accuracy: 0.7928
+Balanced Acc: 0.7662
+F1: 0.4024
+Patience: 1/40
+
+=== Epoch 28 ===
+Train Loss: 0.8653
+Val Loss: 1.0012
+AUC: 0.8188
+Accuracy: 0.8182
+Balanced Acc: 0.7404
+F1: 0.4028
+Patience: 2/40
+
+=== Epoch 29 ===
+Train Loss: 0.8679
+Val Loss: 0.9887
+AUC: 0.8181
+Accuracy: 0.7844
+Balanced Acc: 0.7615
+F1: 0.3929
+Patience: 3/40
+
+=== Epoch 30 ===
+Train Loss: 0.8364
+Val Loss: 0.9918
+AUC: 0.8136
+Accuracy: 0.7548
+Balanced Acc: 0.7750
+F1: 0.3830
+✅ Saved new best model (AUC + BalAcc improved)
+
+=== Epoch 31 ===
+Train Loss: 0.8575
+Val Loss: 0.9910
+AUC: 0.8138
+Accuracy: 0.7717
+Balanced Acc: 0.7744
+F1: 0.3933
+Patience: 1/40
+
+=== Epoch 32 ===
+Train Loss: 0.8308
+Val Loss: 1.0011
+AUC: 0.8139
+Accuracy: 0.7970
+Balanced Acc: 0.7487
+F1: 0.3924
+Patience: 2/40
+
+=== Epoch 33 ===
+Train Loss: 0.8105
+Val Loss: 1.0040
+AUC: 0.8112
+Accuracy: 0.7949
+Balanced Acc: 0.7574
+F1: 0.3975
+Patience: 3/40
+
+=== Epoch 34 ===
+Train Loss: 0.8166
+Val Loss: 0.9883
+AUC: 0.8158
+Accuracy: 0.7780
+Balanced Acc: 0.7381
+F1: 0.3713
+Patience: 4/40
+
+=== Epoch 35 ===
+Train Loss: 0.8202
+Val Loss: 0.9869
+AUC: 0.8112
+Accuracy: 0.7273
+Balanced Acc: 0.7499
+F1: 0.3518
+Patience: 5/40
+
+=== Epoch 36 ===
+Train Loss: 0.7823
+Val Loss: 1.0183
+AUC: 0.8131
+Accuracy: 0.7949
+Balanced Acc: 0.7276
+F1: 0.3742
+Patience: 6/40
+
+=== Epoch 37 ===
+Train Loss: 0.7571
+Val Loss: 1.0756
+AUC: 0.8189
+Accuracy: 0.8393
+Balanced Acc: 0.6925
+F1: 0.3770
+Patience: 7/40
+
+=== Epoch 38 ===
+Train Loss: 0.7690
+Val Loss: 1.0273
+AUC: 0.7960
+Accuracy: 0.7590
+Balanced Acc: 0.7177
+F1: 0.3448
+Patience: 8/40
+
+=== Epoch 39 ===
+Train Loss: 0.7737
+Val Loss: 1.0207
+AUC: 0.7957
+Accuracy: 0.7526
+Balanced Acc: 0.7142
+F1: 0.3390
+Patience: 9/40
+
+=== Epoch 40 ===
+Train Loss: 0.7609
+Val Loss: 1.0043
+AUC: 0.8013
+Accuracy: 0.7463
+Balanced Acc: 0.7405
+F1: 0.3548
+Patience: 10/40
+
+=== Epoch 41 ===
+Train Loss: 0.7437
+Val Loss: 1.0096
+AUC: 0.8203
+Accuracy: 0.8224
+Balanced Acc: 0.7130
+F1: 0.3824
+Patience: 11/40
+
+=== Epoch 42 ===
+Train Loss: 0.7550
+Val Loss: 1.0697
+AUC: 0.8021
+Accuracy: 0.8224
+Balanced Acc: 0.7229
+F1: 0.3913
+Patience: 12/40
+
+=== Epoch 43 ===
+Train Loss: 0.7377
+Val Loss: 1.0035
+AUC: 0.8139
+Accuracy: 0.7928
+Balanced Acc: 0.7861
+F1: 0.4167
+✅ Saved new best model (AUC + BalAcc improved)
+
+=== Epoch 44 ===
+Train Loss: 0.7320
+Val Loss: 1.1021
+AUC: 0.7977
+Accuracy: 0.8224
+Balanced Acc: 0.7130
+F1: 0.3824
+Patience: 1/40
+
+=== Epoch 45 ===
+Train Loss: 0.6914
+Val Loss: 1.0177
+AUC: 0.8106
+Accuracy: 0.7865
+Balanced Acc: 0.7428
+F1: 0.3804
+Patience: 2/40
+
+=== Epoch 46 ===
+Train Loss: 0.6923
+Val Loss: 1.0693
+AUC: 0.7896
+Accuracy: 0.7844
+Balanced Acc: 0.7317
+F1: 0.3704
+Patience: 3/40
+
+=== Epoch 47 ===
+Train Loss: 0.6959
+Val Loss: 1.1404
+AUC: 0.7988
+Accuracy: 0.8478
+Balanced Acc: 0.6773
+F1: 0.3684
+Patience: 4/40
+
+=== Epoch 48 ===
+Train Loss: 0.7238
+Val Loss: 1.0753
+AUC: 0.7872
+Accuracy: 0.7780
+Balanced Acc: 0.6984
+F1: 0.3396
+Patience: 5/40
+
+=== Epoch 49 ===
+Train Loss: 0.6832
+Val Loss: 1.1160
+AUC: 0.7887
+Accuracy: 0.7992
+Balanced Acc: 0.6902
+F1: 0.3448
+Patience: 6/40
+
+=== Epoch 50 ===
+Train Loss: 0.7017
+Val Loss: 1.0573
+AUC: 0.7995
+Accuracy: 0.7907
+Balanced Acc: 0.7551
+F1: 0.3926
+Patience: 7/40
+
+=== Epoch 51 ===
+Train Loss: 0.6882
+Val Loss: 1.1020
+AUC: 0.7828
+Accuracy: 0.7696
+Balanced Acc: 0.6937
+F1: 0.3313
+Patience: 8/40
+
+=== Epoch 52 ===
+Train Loss: 0.6369
+Val Loss: 1.0625
+AUC: 0.8034
+Accuracy: 0.8118
+Balanced Acc: 0.7369
+F1: 0.3946
+Patience: 9/40
+
+=== Epoch 53 ===
+Train Loss: 0.6208
+Val Loss: 1.1558
+AUC: 0.7977
+Accuracy: 0.8330
+Balanced Acc: 0.6691
+F1: 0.3471
+Patience: 10/40
+
+=== Epoch 54 ===
+Train Loss: 0.6562
+Val Loss: 1.1157
+AUC: 0.7819
+Accuracy: 0.7759
+Balanced Acc: 0.6972
+F1: 0.3375
+Patience: 11/40
+
+=== Epoch 55 ===
+Train Loss: 0.6516
+Val Loss: 1.1148
+AUC: 0.7843
+Accuracy: 0.7653
+Balanced Acc: 0.6914
+F1: 0.3273
+Patience: 12/40
+
+=== Epoch 56 ===
+Train Loss: 0.6380
+Val Loss: 1.1715
+AUC: 0.7706
+Accuracy: 0.7801
+Balanced Acc: 0.6995
+F1: 0.3418
+Patience: 13/40
+
+=== Epoch 57 ===
+Train Loss: 0.6162
+Val Loss: 1.1281
+AUC: 0.7924
+Accuracy: 0.7992
+Balanced Acc: 0.6902
+F1: 0.3448
+Patience: 14/40
+
+=== Epoch 58 ===
+Train Loss: 0.6402
+Val Loss: 1.1848
+AUC: 0.7922
+Accuracy: 0.8436
+Balanced Acc: 0.7048
+F1: 0.3934
+Patience: 15/40
+
+=== Epoch 59 ===
+Train Loss: 0.6074
+Val Loss: 1.3172
+AUC: 0.7950
+Accuracy: 0.8689
+Balanced Acc: 0.6492
+F1: 0.3542
+Patience: 16/40
+
+=== Epoch 60 ===
+Train Loss: 0.6107
+Val Loss: 1.1357
+AUC: 0.7956
+Accuracy: 0.8161
+Balanced Acc: 0.7293
+F1: 0.3916
+Patience: 17/40
+
+=== Epoch 61 ===
+Train Loss: 0.6341
+Val Loss: 1.2098
+AUC: 0.7924
+Accuracy: 0.8499
+Balanced Acc: 0.7083
+F1: 0.4034
+Patience: 18/40
+
+=== Epoch 62 ===
+Train Loss: 0.6019
+Val Loss: 1.2481
+AUC: 0.7940
+Accuracy: 0.8605
+Balanced Acc: 0.6644
+F1: 0.3654
+Patience: 19/40
+
+=== Epoch 63 ===
+Train Loss: 0.6101
+Val Loss: 1.2601
+AUC: 0.7816
+Accuracy: 0.8372
+Balanced Acc: 0.6714
+F1: 0.3529
+Patience: 20/40
+
+=== Epoch 64 ===
+Train Loss: 0.6165
+Val Loss: 1.1745
+AUC: 0.7829
+Accuracy: 0.7992
+Balanced Acc: 0.7200
+F1: 0.3709
+Patience: 21/40
+
+=== Epoch 65 ===
+Train Loss: 0.5887
+Val Loss: 1.2308
+AUC: 0.7839
+Accuracy: 0.8266
+Balanced Acc: 0.6954
+F1: 0.3692
+Patience: 22/40
+
+=== Epoch 66 ===
+Train Loss: 0.5866
+Val Loss: 1.1856
+AUC: 0.7918
+Accuracy: 0.8372
+Balanced Acc: 0.7311
+F1: 0.4122
+Patience: 23/40
+
+=== Epoch 67 ===
+Train Loss: 0.5893
+Val Loss: 1.1726
+AUC: 0.7861
+Accuracy: 0.7949
+Balanced Acc: 0.7276
+F1: 0.3742
+Patience: 24/40
+
+=== Epoch 68 ===
+Train Loss: 0.5703
+Val Loss: 1.2212
+AUC: 0.7832
+Accuracy: 0.8118
+Balanced Acc: 0.7071
+F1: 0.3688
+Patience: 25/40
+
+=== Epoch 69 ===
+Train Loss: 0.5624
+Val Loss: 1.1944
+AUC: 0.7944
+Accuracy: 0.8436
+Balanced Acc: 0.7346
+F1: 0.4219
+Patience: 26/40
+
+=== Epoch 70 ===
+Train Loss: 0.5939
+Val Loss: 1.2352
+AUC: 0.7752
+Accuracy: 0.8076
+Balanced Acc: 0.7346
+F1: 0.3893
+Patience: 27/40
+
+=== Epoch 71 ===
+Train Loss: 0.5695
+Val Loss: 1.2967
+AUC: 0.7795
+Accuracy: 0.8393
+Balanced Acc: 0.6925
+F1: 0.3770
+Patience: 28/40
+
+=== Epoch 72 ===
+Train Loss: 0.5253
+Val Loss: 1.2911
+AUC: 0.7686
+Accuracy: 0.8118
+Balanced Acc: 0.7071
+F1: 0.3688
+Patience: 29/40
+
+=== Epoch 73 ===
+Train Loss: 0.5476
+Val Loss: 1.3678
+AUC: 0.7768
+Accuracy: 0.8436
+Balanced Acc: 0.6650
+F1: 0.3509
+Patience: 30/40
+
+=== Epoch 74 ===
+Train Loss: 0.5482
+Val Loss: 1.2198
+AUC: 0.7805
+Accuracy: 0.7970
+Balanced Acc: 0.7288
+F1: 0.3766
+Patience: 31/40
+
+=== Epoch 75 ===
+Train Loss: 0.5446
+Val Loss: 1.2604
+AUC: 0.7916
+Accuracy: 0.8309
+Balanced Acc: 0.7176
+F1: 0.3939
+Patience: 32/40
+
+=== Epoch 76 ===
+Train Loss: 0.5415
+Val Loss: 1.2436
+AUC: 0.7843
+Accuracy: 0.8118
+Balanced Acc: 0.7270
+F1: 0.3862
+Patience: 33/40
+
+=== Epoch 77 ===
+Train Loss: 0.5412
+Val Loss: 1.2986
+AUC: 0.7750
+Accuracy: 0.8224
+Balanced Acc: 0.7030
+F1: 0.3731
+Patience: 34/40
+
+=== Epoch 78 ===
+Train Loss: 0.5224
+Val Loss: 1.3948
+AUC: 0.7731
+Accuracy: 0.8499
+Balanced Acc: 0.7083
+F1: 0.4034
+Patience: 35/40
+
+=== Epoch 79 ===
+Train Loss: 0.4806
+Val Loss: 1.3570
+AUC: 0.7809
+Accuracy: 0.8562
+Balanced Acc: 0.7217
+F1: 0.4237
+Patience: 36/40
+
+=== Epoch 80 ===
+Train Loss: 0.5182
+Val Loss: 1.4012
+AUC: 0.7813
+Accuracy: 0.8647
+Balanced Acc: 0.6965
+F1: 0.4074
+Patience: 37/40
+
+=== Epoch 81 ===
+Train Loss: 0.5220
+Val Loss: 1.3533
+AUC: 0.7765
+Accuracy: 0.8224
+Balanced Acc: 0.7030
+F1: 0.3731
+Patience: 38/40
+
+=== Epoch 82 ===
+Train Loss: 0.5218
+Val Loss: 1.3521
+AUC: 0.7780
+Accuracy: 0.8245
+Balanced Acc: 0.7141
+F1: 0.3852
+Patience: 39/40
+
+=== Epoch 83 ===
+Train Loss: 0.5102
+Val Loss: 1.3495
+AUC: 0.7859
+Accuracy: 0.8541
+Balanced Acc: 0.7006
+F1: 0.4000
+Patience: 40/40
+🛑 Early stopping triggered
+Finished at: Mon Mar 23 01:23:48 AM EDT 2026

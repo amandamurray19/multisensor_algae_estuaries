@@ -1,0 +1,82 @@
+Processing 75 samples with 8 workers -> {50: '/work/alm75/algae_052826/missingness/model_img_50pct'}
+
+[1/75] SKIPPED 610 — bad 100.0%
+[2/75] SAVED 609 — bad 0.0%
+[3/75] SAVED 607 — bad 0.0%
+[4/75] SAVED 603 — bad 0.0%
+[5/75] SAVED 602 — bad 0.0%
+[6/75] SKIPPED 616 — bad 100.0%
+[7/75] SKIPPED 606 — bad 99.3%
+[8/75] SKIPPED 608 — bad 100.0%
+[9/75] SKIPPED 618 — bad 69.1%
+[10/75] SAVED 615 — bad 0.0%
+[11/75] SAVED 619 — bad 18.9%
+[12/75] SAVED 611 — bad 2.4%
+[13/75] SAVED 622 — bad 0.0%
+[14/75] SAVED 612 — bad 15.5%
+[15/75] SAVED 629 — bad 0.0%
+[16/75] SAVED 620 — bad 0.0%
+[17/75] SAVED 628 — bad 0.0%
+[18/75] SAVED 630 — bad 0.0%
+[19/75] SAVED 627 — bad 0.0%
+[20/75] SAVED 701 — bad 39.8%
+[21/75] SAVED 704 — bad 0.0%
+[22/75] SAVED 702 — bad 0.0%
+[23/75] SAVED 703 — bad 22.5%
+[24/75] SAVED 626 — bad 0.0%
+[25/75] SKIPPED 712 — bad 100.0%
+[26/75] SKIPPED 706 — bad 100.0%
+[27/75] SKIPPED 713 — bad 52.7%
+[28/75] SAVED 709 — bad 0.0%
+[29/75] SKIPPED 715 — bad 93.7%
+[30/75] SKIPPED 716 — bad 100.0%
+[31/75] SKIPPED 718 — bad 90.3%
+[32/75] SAVED 719 — bad 0.0%
+[33/75] SAVED 720 — bad 0.0%
+[34/75] SAVED 724 — bad 46.7%
+[35/75] SKIPPED 721 — bad 51.6%
+[36/75] SAVED 725 — bad 12.9%
+[37/75] SAVED 714 — bad 0.0%
+[38/75] SAVED 722 — bad 0.0%
+[39/75] SAVED 707 — bad 0.0%
+[40/75] SAVED 717 — bad 0.0%
+[41/75] SAVED 727 — bad 2.0%
+[42/75] SKIPPED 810 — bad 99.7%
+[43/75] SKIPPED 805 — bad 88.9%
+[44/75] SAVED 730 — bad 4.7%
+[45/75] SKIPPED 815 — bad 84.0%
+[46/75] SKIPPED 803 — bad 99.5%
+[47/75] SAVED 729 — bad 0.0%
+[48/75] SKIPPED 819 — bad 100.0%
+[49/75] SAVED 816 — bad 26.6%
+[50/75] SKIPPED 801 — bad 100.0%
+[51/75] SAVED 728 — bad 8.4%
+[52/75] SAVED 804 — bad 0.0%
+[53/75] SAVED 822 — bad 43.3%
+[54/75] SAVED 825 — bad 0.0%
+[55/75] SKIPPED 823 — bad 99.1%
+[56/75] SKIPPED 831 — bad 99.8%
+[57/75] SKIPPED 901 — bad 99.5%
+[58/75] SKIPPED 904 — bad 95.0%
+[59/75] SAVED 830 — bad 0.0%
+[60/75] SAVED 829 — bad 0.0%
+[61/75] SKIPPED 828 — bad 99.9%
+[62/75] SKIPPED 903 — bad 94.4%
+[63/75] SAVED 827 — bad 44.1%
+[64/75] SAVED 906 — bad 0.0%
+[65/75] SAVED 905 — bad 0.0%
+[66/75] SAVED 919 — bad 0.1%
+[67/75] SKIPPED 912 — bad 97.7%
+[68/75] SAVED 908 — bad 33.0%
+[69/75] SKIPPED 921 — bad 58.0%
+[70/75] SAVED 920 — bad 0.0%
+[71/75] SAVED 926 — bad 4.4%
+[72/75] SKIPPED 924 — bad 100.0%
+[73/75] SKIPPED 930 — bad 100.0%
+[74/75] SAVED 922 — bad 0.0%
+[75/75] SAVED 923 — bad 0.0%
+
+Saved CSV: /work/alm75/algae_052826/missingness/pl_cloud_summary_0729.csv
+  saved: 47
+  skipped: 28
+  error: 0

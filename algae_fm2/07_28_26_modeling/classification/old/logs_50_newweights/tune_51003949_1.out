@@ -1,0 +1,1975 @@
+Starting task 1 on dcc-core-ferc-u-ac39-4-8
+Time: Wed Jul 29 08:17:33 PM EDT 2026
+Model script: tune_xgb_with_sensor_50.py
+Data path: /hpc/home/alm75/ondemand/algae_fm2/07_28_26_download/embeddings_50pct_native_0729_B.csv
+Run name: tune_xgb_with_sensor_50_embeddings_50pct_native_0729_B
+Using python: /hpc/dctrl/alm75/storage/conda_envs/thor/bin/python
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+
+[run_cv] RAW OOF BEFORE FINAL AGG
+rows: 4269
+unique id_dt: 2840
+unique base_id_dt: 1912
+id_dt
+False    2210
+True     2059
+Name: count, dtype: int64
+
+[run_cv] FINAL OOF AFTER AGG
+rows: 1912
+unique id_dt: 1912
+id_dt
+False    1461
+True      451
+Name: count, dtype: int64
+       id_dt sensor orig_id_dt
+0        100  pl+s3        100
+1       1000     pl       1000
+2   1001_bef     s2   1001_bef
+3       1004     pl       1004
+4       1006  pl+s2       1006
+5       1009     pl       1009
+6        101     pl        101
+7       1011     pl       1011
+8       1013     pl       1013
+9       1014     pl       1014
+10      1016     s2       1016
+11      1018     s2       1018
+12      1021     pl       1021
+13      1023     s2       1023
+14  1025_bef     pl   1025_bef
+15  1029_bef     s2   1029_bef
+16  1033_bef     ls   1033_bef
+17      1037     s2       1037
+18      1041     pl       1041
+19  1043_bef     s2   1043_bef
+20  1045_bef     s2   1045_bef
+21      1046     s2       1046
+22      1049     pl       1049
+23      1052     s2       1052
+24      1055     pl       1055
+25  1057_bef     pl   1057_bef
+26  1058_bef  pl+s2   1058_bef
+27  1059_bef     pl   1059_bef
+28       106     s3        106
+29      1060  ls+s2       1060
+Finished at: Thu Jul 30 10:35:38 AM EDT 2026

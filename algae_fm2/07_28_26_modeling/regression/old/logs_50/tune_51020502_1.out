@@ -1,0 +1,17 @@
+Starting task 1 on dcc-dhvimdcore-gpu-ferc-s-i11-12
+Time: Wed Jul 29 10:21:52 PM EDT 2026
+Target:   microcystin_log_fin
+Dataset:  native_0729_A (/hpc/home/alm75/ondemand/algae_fm2/07_28_26_download/embeddings_50pct_native_0729_A.csv)
+Using python: /hpc/dctrl/alm75/storage/conda_envs/thor/bin/python
+Target: microcystin_log_fin
+Rows with target: 1280 / 5239
+
+Best trial: 378
+Best combined score: 0.5766
+  OOF RMSE: 0.6093
+  OOF R2:   0.1301
+  Mean region RMSE: 0.5439
+Best params: {'n_estimators': 578, 'learning_rate': 0.006239647567458238, 'max_depth': 8, 'min_child_weight': 38, 'subsample': 0.9158128854065842, 'colsample_bytree': 0.9960231608698652, 'reg_alpha': 0.09319256565586975, 'reg_lambda': 0.0014551801396209295, 'gamma': 0.02377380884200439, 'max_bin': 164, 'bef_weight': 0.9606486662822168, 'balance_power': 0.4078369152251286, 'weight_cap': 8.707847824021862}
+Saved OOF predictions (2373 rows) → /hpc/home/alm75/ondemand/algae_fm2/07_28_26_modeling/regression/results/xgb_regression_microcystin_log_fin_native_0729_A_best_non_norm_oof_predictions.csv
+Saved report → /hpc/home/alm75/ondemand/algae_fm2/07_28_26_modeling/regression/results/xgb_regression_microcystin_log_fin_native_0729_A_best_non_norm.txt
+Finished at: Thu Jul 30 08:11:56 AM EDT 2026

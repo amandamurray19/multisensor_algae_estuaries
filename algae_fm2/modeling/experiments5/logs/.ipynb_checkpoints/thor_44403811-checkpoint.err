@@ -1,0 +1,212 @@
+/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+INFO:thor.models.patch_timm:Patching timm Attention and Block to use Alibi...
+INFO:thor.models.patch_timm:Using normal attention for timm Attention
+/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/terratorch/registry/registry.py:174: UserWarning: Overwriting input param ground_covers for model encoder with [2240]
+  return self._registry[name](*constructor_args, **constructor_kwargs)
+/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/terratorch/registry/registry.py:174: UserWarning: Overwriting input param flexivit_patch_size_seqs for model encoder with [16]
+  return self._registry[name](*constructor_args, **constructor_kwargs)
+INFO:thor_terratorch_ext.models.backbones.thor_vit:Using pretrained weights for model encoder
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/FM4CS/THOR-1.0-base/resolve/main/thor_v1_vit_base.pt "HTTP/1.1 302 Found"
+INFO:thor_terratorch_ext.models.backbones.thor_vit:Instantiating model encoder of type thor_vit_base_encoder_alibi_patch_size_embed_v1
+INFO:thor.models.thor_vit:Found bands: ['S2:Red', 'S2:Green', 'S2:Blue', 'S2:NIR', 'S2:RE1', 'S2:RE2', 'S2:RE3', 'S2:RE4', 'S2:SWIR1', 'S2:SWIR2', 'S2:CoastAerosal', 'S2:WaterVapor', 'S1:IW-VH', 'S1:IW-VV', 'S1:EW-VH', 'S1:EW-VV', 'S1:IW-HV', 'S1:IW-HH', 'S1:EW-HV', 'S1:EW-HH', 'S3:Oa01_reflectance', 'S3:Oa02_reflectance', 'S3:Oa03_reflectance', 'S3:Oa04_reflectance', 'S3:Oa05_reflectance', 'S3:Oa06_reflectance', 'S3:Oa07_reflectance', 'S3:Oa08_reflectance', 'S3:Oa09_reflectance', 'S3:Oa10_reflectance', 'S3:Oa11_reflectance', 'S3:Oa12_reflectance', 'S3:Oa13_reflectance', 'S3:Oa14_reflectance', 'S3:Oa15_reflectance', 'S3:Oa16_reflectance', 'S3:Oa17_reflectance', 'S3:Oa18_reflectance', 'S3:Oa19_reflectance', 'S3:Oa20_reflectance', 'S3:Oa21_reflectance', 'S3:S1_reflectance_an', 'S3:S2_reflectance_an', 'S3:S3_reflectance_an', 'S3:S4_reflectance_an', 'S3:S5_reflectance_an', 'S3:S6_reflectance_an', 'S3:S7_BT_in', 'S3:S8_BT_in', 'S3:S9_BT_in']
+INFO:thor.utils.patch_embed:Product band S1:VV already added, skipping
+INFO:thor.utils.patch_embed:Product band S1:VH already added, skipping
+INFO:thor.utils.patch_embed:Product band S1:HV already added, skipping
+INFO:thor.utils.patch_embed:Product band S1:HH already added, skipping
+INFO:thor.utils.patch_embed:product_band: S2:Red, _patch_size_seq: [16]
+
+INFO:thor.utils.patch_embed:product_band: S2:Green, _patch_size_seq: [16]
+
+INFO:thor.utils.patch_embed:product_band: S2:Blue, _patch_size_seq: [16]
+
+INFO:thor.utils.patch_embed:product_band: S2:NIR, _patch_size_seq: [16]
+
+INFO:thor.utils.patch_embed:product_band: S2:RE1, _patch_size_seq: [16]
+
+INFO:thor.utils.patch_embed:product_band: S2:RE2, _patch_size_seq: [16]
+
+INFO:thor.utils.patch_embed:product_band: S2:RE3, _patch_size_seq: [16]
+
+INFO:thor.utils.patch_embed:product_band: S2:RE4, _patch_size_seq: [16]
+
+INFO:thor.utils.patch_embed:product_band: S2:SWIR1, _patch_size_seq: [16]
+
+INFO:thor.utils.patch_embed:product_band: S2:SWIR2, _patch_size_seq: [16]
+
+INFO:thor.utils.patch_embed:product_band: S1:IW-VV, _patch_size_seq: [16]
+
+INFO:thor.utils.patch_embed:product_band: S1:IW-VH, _patch_size_seq: [16]
+
+INFO:thor.utils.patch_embed:product_band: S1:IW-HV, _patch_size_seq: [16]
+
+INFO:thor.utils.patch_embed:product_band: S1:IW-HH, _patch_size_seq: [16]
+
+INFO:thor.utils.patch_embed:product_band: S1:EW-VV, _patch_size_seq: [16]
+
+INFO:thor.utils.patch_embed:product_band: S1:EW-VH, _patch_size_seq: [16]
+
+INFO:thor.utils.patch_embed:product_band: S1:EW-HV, _patch_size_seq: [16]
+
+INFO:thor.utils.patch_embed:product_band: S1:EW-HH, _patch_size_seq: [16]
+
+INFO:thor.utils.patch_embed:Missing product bands due to no valid patch sizes: ['S2:CoastAerosal', 'S2:WaterVapor', 'S3:Oa01_reflectance', 'S3:Oa02_reflectance', 'S3:Oa03_reflectance', 'S3:Oa04_reflectance', 'S3:Oa05_reflectance', 'S3:Oa06_reflectance', 'S3:Oa07_reflectance', 'S3:Oa08_reflectance', 'S3:Oa09_reflectance', 'S3:Oa10_reflectance', 'S3:Oa11_reflectance', 'S3:Oa12_reflectance', 'S3:Oa13_reflectance', 'S3:Oa14_reflectance', 'S3:Oa15_reflectance', 'S3:Oa16_reflectance', 'S3:Oa17_reflectance', 'S3:Oa18_reflectance', 'S3:Oa19_reflectance', 'S3:Oa20_reflectance', 'S3:Oa21_reflectance', 'S3:S1_reflectance_an', 'S3:S2_reflectance_an', 'S3:S3_reflectance_an', 'S3:S4_reflectance_an', 'S3:S5_reflectance_an', 'S3:S6_reflectance_an', 'S3:S7_BT_in', 'S3:S8_BT_in', 'S3:S9_BT_in']
+INFO:thor.core.model_registry:Loading custom weight for encoder from /hpc/home/alm75/.cache/huggingface/hub/models--FM4CS--THOR-1.0-base/snapshots/823c265cbb941a3e1b9054910a65dbe190c11f11/thor_v1_vit_base.pt
+INFO:thor.core.model_registry:Key comparison for encoder:
+INFO:thor.core.model_registry:  Model has 249 parameters
+INFO:thor.core.model_registry:  Checkpoint has 249 parameters
+INFO:thor.core.model_registry:Custom weight loaded for encoder
+INFO:thor_terratorch_ext.models.backbones.thor_vit:Removed groups: ['group3', 'group4', 'group5', 'group6', 'group7', 'group8', 'group9']. Remaining groups: ['group0', 'group1', 'group2']
+INFO:thor_terratorch_ext.models.backbones.thor_vit:Groups: {'group0': ['S2:Red', 'S2:Green', 'S2:Blue', 'S2:NIR'], 'group1': ['S2:RE1', 'S2:RE2', 'S2:RE3', 'S2:RE4', 'S2:SWIR1', 'S2:SWIR2'], 'group2': ['S2:CoastAerosal', 'S2:WaterVapor']}
+INFO:thor_terratorch_ext.models.backbones.thor_vit:Bands: ['S2:CoastAerosal', 'S2:Blue', 'S2:Green', 'S2:Red', 'S2:RE1', 'S2:RE2', 'S2:RE3', 'S2:NIR', 'S2:RE4', 'S2:WaterVapor', 'S2:SWIR1', 'S2:SWIR2']
+/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/terratorch/registry/registry.py:174: UserWarning: Overwriting input param ground_covers for model encoder with [4800]
+  return self._registry[name](*constructor_args, **constructor_kwargs)
+/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/terratorch/registry/registry.py:174: UserWarning: Overwriting input param flexivit_patch_size_seqs for model encoder with [2]
+  return self._registry[name](*constructor_args, **constructor_kwargs)
+INFO:thor_terratorch_ext.models.backbones.thor_vit:Using pretrained weights for model encoder
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/FM4CS/THOR-1.0-base/resolve/main/thor_v1_vit_base.pt "HTTP/1.1 302 Found"
+INFO:thor_terratorch_ext.models.backbones.thor_vit:Instantiating model encoder of type thor_vit_base_encoder_alibi_patch_size_embed_v1
+INFO:thor.models.thor_vit:Found bands: ['S2:Red', 'S2:Green', 'S2:Blue', 'S2:NIR', 'S2:RE1', 'S2:RE2', 'S2:RE3', 'S2:RE4', 'S2:SWIR1', 'S2:SWIR2', 'S2:CoastAerosal', 'S2:WaterVapor', 'S1:IW-VH', 'S1:IW-VV', 'S1:EW-VH', 'S1:EW-VV', 'S1:IW-HV', 'S1:IW-HH', 'S1:EW-HV', 'S1:EW-HH', 'S3:Oa01_reflectance', 'S3:Oa02_reflectance', 'S3:Oa03_reflectance', 'S3:Oa04_reflectance', 'S3:Oa05_reflectance', 'S3:Oa06_reflectance', 'S3:Oa07_reflectance', 'S3:Oa08_reflectance', 'S3:Oa09_reflectance', 'S3:Oa10_reflectance', 'S3:Oa11_reflectance', 'S3:Oa12_reflectance', 'S3:Oa13_reflectance', 'S3:Oa14_reflectance', 'S3:Oa15_reflectance', 'S3:Oa16_reflectance', 'S3:Oa17_reflectance', 'S3:Oa18_reflectance', 'S3:Oa19_reflectance', 'S3:Oa20_reflectance', 'S3:Oa21_reflectance', 'S3:S1_reflectance_an', 'S3:S2_reflectance_an', 'S3:S3_reflectance_an', 'S3:S4_reflectance_an', 'S3:S5_reflectance_an', 'S3:S6_reflectance_an', 'S3:S7_BT_in', 'S3:S8_BT_in', 'S3:S9_BT_in']
+INFO:thor.utils.patch_embed:Product band S1:VV already added, skipping
+INFO:thor.utils.patch_embed:Product band S1:VH already added, skipping
+INFO:thor.utils.patch_embed:Product band S1:HV already added, skipping
+INFO:thor.utils.patch_embed:Product band S1:HH already added, skipping
+INFO:thor.utils.patch_embed:product_band: S2:Red, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S2:Green, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S2:Blue, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S2:NIR, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S2:RE1, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S2:RE2, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S2:RE3, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S2:RE4, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S2:SWIR1, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S2:SWIR2, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S2:CoastAerosal, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S2:WaterVapor, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S1:IW-VV, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S1:IW-VH, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S1:IW-HV, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S1:IW-HH, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S1:EW-VV, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S1:EW-VH, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S1:EW-HV, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S1:EW-HH, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa01_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa02_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa03_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa04_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa05_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa06_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa07_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa08_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa09_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa10_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa11_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa12_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa13_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa14_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa15_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa16_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa17_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa18_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa19_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa20_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:Oa21_reflectance, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:S1_reflectance_an, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:S2_reflectance_an, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:S3_reflectance_an, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:S4_reflectance_an, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:S5_reflectance_an, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:product_band: S3:S6_reflectance_an, _patch_size_seq: [2]
+
+INFO:thor.utils.patch_embed:Missing product bands due to no valid patch sizes: ['S3:S7_BT_in', 'S3:S8_BT_in', 'S3:S9_BT_in']
+INFO:thor.core.model_registry:Loading custom weight for encoder from /hpc/home/alm75/.cache/huggingface/hub/models--FM4CS--THOR-1.0-base/snapshots/823c265cbb941a3e1b9054910a65dbe190c11f11/thor_v1_vit_base.pt
+INFO:thor.core.model_registry:Key comparison for encoder:
+INFO:thor.core.model_registry:  Model has 249 parameters
+INFO:thor.core.model_registry:  Checkpoint has 249 parameters
+INFO:thor.core.model_registry:Custom weight loaded for encoder
+INFO:thor_terratorch_ext.models.backbones.thor_vit:Removed groups: ['group0', 'group1', 'group2', 'group3', 'group4', 'group8', 'group9']. Remaining groups: ['group5', 'group6', 'group7']
+INFO:thor_terratorch_ext.models.backbones.thor_vit:Groups: {'group5': ['S3:Oa02_reflectance', 'S3:Oa03_reflectance', 'S3:Oa04_reflectance', 'S3:Oa06_reflectance', 'S3:Oa07_reflectance'], 'group6': ['S3:Oa08_reflectance', 'S3:Oa09_reflectance', 'S3:Oa10_reflectance', 'S3:Oa11_reflectance', 'S3:Oa12_reflectance'], 'group7': ['S3:Oa16_reflectance', 'S3:Oa17_reflectance']}
+INFO:thor_terratorch_ext.models.backbones.thor_vit:Bands: ['S3:Oa02_reflectance', 'S3:Oa03_reflectance', 'S3:Oa04_reflectance', 'S3:Oa06_reflectance', 'S3:Oa07_reflectance', 'S3:Oa08_reflectance', 'S3:Oa09_reflectance', 'S3:Oa10_reflectance', 'S3:Oa11_reflectance', 'S3:Oa12_reflectance', 'S3:Oa16_reflectance', 'S3:Oa17_reflectance']
+/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/terratorch/registry/registry.py:174: UserWarning: Overwriting input param ground_covers for model encoder with [672]
+  return self._registry[name](*constructor_args, **constructor_kwargs)
+INFO:thor_terratorch_ext.models.backbones.thor_vit:Using pretrained weights for model encoder
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/FM4CS/THOR-1.0-base/resolve/main/thor_v1_vit_base.pt "HTTP/1.1 302 Found"
+INFO:thor_terratorch_ext.models.backbones.thor_vit:Instantiating model encoder of type thor_vit_base_encoder_alibi_patch_size_embed_v1
+INFO:thor.models.thor_vit:Found bands: ['S2:Red', 'S2:Green', 'S2:Blue', 'S2:NIR', 'S2:RE1', 'S2:RE2', 'S2:RE3', 'S2:RE4', 'S2:SWIR1', 'S2:SWIR2', 'S2:CoastAerosal', 'S2:WaterVapor', 'S1:IW-VH', 'S1:IW-VV', 'S1:EW-VH', 'S1:EW-VV', 'S1:IW-HV', 'S1:IW-HH', 'S1:EW-HV', 'S1:EW-HH', 'S3:Oa01_reflectance', 'S3:Oa02_reflectance', 'S3:Oa03_reflectance', 'S3:Oa04_reflectance', 'S3:Oa05_reflectance', 'S3:Oa06_reflectance', 'S3:Oa07_reflectance', 'S3:Oa08_reflectance', 'S3:Oa09_reflectance', 'S3:Oa10_reflectance', 'S3:Oa11_reflectance', 'S3:Oa12_reflectance', 'S3:Oa13_reflectance', 'S3:Oa14_reflectance', 'S3:Oa15_reflectance', 'S3:Oa16_reflectance', 'S3:Oa17_reflectance', 'S3:Oa18_reflectance', 'S3:Oa19_reflectance', 'S3:Oa20_reflectance', 'S3:Oa21_reflectance', 'S3:S1_reflectance_an', 'S3:S2_reflectance_an', 'S3:S3_reflectance_an', 'S3:S4_reflectance_an', 'S3:S5_reflectance_an', 'S3:S6_reflectance_an', 'S3:S7_BT_in', 'S3:S8_BT_in', 'S3:S9_BT_in']
+INFO:thor.utils.patch_embed:Product band S1:VV already added, skipping
+INFO:thor.utils.patch_embed:Product band S1:VH already added, skipping
+INFO:thor.utils.patch_embed:Product band S1:HV already added, skipping
+INFO:thor.utils.patch_embed:Product band S1:HH already added, skipping
+INFO:thor.utils.patch_embed:Missing product bands due to no valid patch sizes: ['S2:Red', 'S2:Green', 'S2:Blue', 'S2:NIR', 'S2:RE1', 'S2:RE2', 'S2:RE3', 'S2:RE4', 'S2:SWIR1', 'S2:SWIR2', 'S2:CoastAerosal', 'S2:WaterVapor', 'S1:IW-VV', 'S1:IW-VH', 'S1:IW-HV', 'S1:IW-HH', 'S1:EW-VV', 'S1:EW-VH', 'S1:EW-HV', 'S1:EW-HH', 'S3:Oa01_reflectance', 'S3:Oa02_reflectance', 'S3:Oa03_reflectance', 'S3:Oa04_reflectance', 'S3:Oa05_reflectance', 'S3:Oa06_reflectance', 'S3:Oa07_reflectance', 'S3:Oa08_reflectance', 'S3:Oa09_reflectance', 'S3:Oa10_reflectance', 'S3:Oa11_reflectance', 'S3:Oa12_reflectance', 'S3:Oa13_reflectance', 'S3:Oa14_reflectance', 'S3:Oa15_reflectance', 'S3:Oa16_reflectance', 'S3:Oa17_reflectance', 'S3:Oa18_reflectance', 'S3:Oa19_reflectance', 'S3:Oa20_reflectance', 'S3:Oa21_reflectance', 'S3:S1_reflectance_an', 'S3:S2_reflectance_an', 'S3:S3_reflectance_an', 'S3:S4_reflectance_an', 'S3:S5_reflectance_an', 'S3:S6_reflectance_an', 'S3:S7_BT_in', 'S3:S8_BT_in', 'S3:S9_BT_in']
+INFO:thor.core.model_registry:Loading custom weight for encoder from /hpc/home/alm75/.cache/huggingface/hub/models--FM4CS--THOR-1.0-base/snapshots/823c265cbb941a3e1b9054910a65dbe190c11f11/thor_v1_vit_base.pt
+INFO:thor.core.model_registry:Key comparison for encoder:
+INFO:thor.core.model_registry:  Model has 249 parameters
+INFO:thor.core.model_registry:  Checkpoint has 249 parameters
+INFO:thor.core.model_registry:Custom weight loaded for encoder
+INFO:thor_terratorch_ext.models.backbones.thor_vit:Removed groups: ['group3', 'group4', 'group5', 'group6', 'group7', 'group8', 'group9']. Remaining groups: ['group0', 'group1', 'group2']
+INFO:thor_terratorch_ext.models.backbones.thor_vit:Groups: {'group0': ['S2:Red', 'S2:Green', 'S2:Blue'], 'group1': ['S2:RE1', 'S2:RE4'], 'group2': ['S2:CoastAerosal']}
+INFO:thor_terratorch_ext.models.backbones.thor_vit:Bands: ['S2:CoastAerosal', 'S2:Blue', 'S2:Green', 'S2:Red', 'S2:RE1', 'S2:RE4']
+Traceback (most recent call last):
+  File "/hpc/home/alm75/ondemand/algae_fm2/modeling/experiments5/experiment1a_nopl4.py", line 790, in <module>
+    pd.DataFrame(history).to_csv(save_path, index=False)
+  File "/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/pandas/core/generic.py", line 3988, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/pandas/io/formats/format.py", line 1025, in to_csv
+    csv_formatter.save()
+  File "/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/pandas/io/formats/csvs.py", line 251, in save
+    with get_handle(
+  File "/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/pandas/io/common.py", line 151, in __exit__
+    self.close()
+  File "/hpc/dctrl/alm75/storage/conda_envs/thor/lib/python3.11/site-packages/pandas/io/common.py", line 138, in close
+    handle.close()
+OSError: [Errno 28] No space left on device
