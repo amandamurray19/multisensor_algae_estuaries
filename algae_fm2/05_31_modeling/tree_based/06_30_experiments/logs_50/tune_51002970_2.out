@@ -1,7 +1,0 @@
-Starting task 2 on dcc-dhvimdcore-gpu-ferc-s-i11-5
-Time: Wed Jul 29 08:09:20 PM EDT 2026
-Model script: tune_xgb_with_sensor_50.py
-Data path: /hpc/home/alm75/ondemand/algae_fm2/07_28_26_download/tree_based/embeddings_50pct_native_0729_C.csv
-Run name: tune_xgb_with_sensor_50_embeddings_50pct_native_0729_C
-Using python: /hpc/dctrl/alm75/storage/conda_envs/thor/bin/python
-Finished at: Wed Jul 29 08:11:04 PM EDT 2026

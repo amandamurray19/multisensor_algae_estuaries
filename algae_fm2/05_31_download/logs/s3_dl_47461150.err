@@ -1,4 +1,0 @@
-Traceback (most recent call last):
-  File "/hpc/home/alm75/ondemand/algae_fm2/05_31_download/pl3_raster_crop_pl_8b.py", line 4, in <module>
-    import rasterio
-ModuleNotFoundError: No module named 'rasterio'

@@ -1,5 +1,0 @@
-Starting task 4 on dcc-dhvimdcore-gpu-ferc-s-o15-9
-Time: Thu Jul 30 10:25:04 AM EDT 2026
-Target:   cell_count_log_fin
-Dataset:  native_0729_C (/hpc/home/alm75/ondemand/algae_fm2/07_28_26_download/embeddings_50pct_native_0729_C.csv)
-Using python: /hpc/dctrl/alm75/storage/conda_envs/thor/bin/python

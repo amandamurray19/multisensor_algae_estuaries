@@ -1,6 +1,0 @@
-/hpc/home/alm75/.local/lib/python3.11/site-packages/timm/models/helpers.py:7: FutureWarning: Importing from timm.models.helpers is deprecated, please import via timm.models
-  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
-/hpc/home/alm75/.local/lib/python3.11/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
-  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
-INFO:thor.models.patch_timm:Patching timm Attention and Block to use Alibi...
-INFO:thor.models.patch_timm:Using normal attention for timm Attention

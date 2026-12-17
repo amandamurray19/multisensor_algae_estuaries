@@ -1,7 +1,18 @@
 # Local data files
 *.csv
 *.txt
+*.csv
+*.txt
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+*.err
+*.out
 
+# Jupyter-generated files
+.ipynb_checkpoints/
 # Keep common project text files versioned
 !README.txt
 !LICENSE.txt

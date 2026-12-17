@@ -1,2 +1,0 @@
-Missing required arguments: ['user', 'password']
-Provide them via CLI or set environment variables S3_USER/S3_PASSWORD.

@@ -1,1 +1,0 @@
-/var/spool/slurmd/job51301113/slurm_script: line 41: DATA_PATHS[$(( SLURM_ARRAY_TASK_ID / N_TARGETS ))]: unbound variable
